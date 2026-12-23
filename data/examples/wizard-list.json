@@ -1,0 +1,14 @@
+{
+  "Format": 1,
+  "Edition": "V8.08",
+  "Class": "wizard",
+  "Level": 6,
+  "LookThePart": true,
+  "Name": "Warlock example",
+  "Picks": [
+    {"Row": "wizard/6/warlock"},
+    {"Row": "wizard/4/fireball", "Count": 2},
+    {"Row": "wizard/1/experienced"},
+    {"Row": "wizard/3/ravage", "Experienced": 1}
+  ]
+}

@@ -9,6 +9,7 @@ builder needs: who gets what, at what level, at what cost and how often, and wha
 | [`8.08/abilities.json`](8.08/abilities.json) | All 183 abilities: type, School, range, incantation, materials and rule text |
 | [`8.08/modifiers.json`](8.08/modifiers.json) | What each of the 28 Archetypes, and Experienced, changes: abilities, frequencies, costs, purchase bans and equipment |
 | [`schema/v1/`](schema/v1/) | JSON Schema (2020-12) for each file. Every field is described there |
+| [`examples/`](examples/) | A player's list in the [standard spell list format](schema/v1/spell-list.schema.json), for moving lists between apps and sending them to the ORK |
 
 > **Permission:** the rules and this data belong to Amtgard International. Publishing them here does not license them for use in other
 > projects. See [`LICENSE`](../LICENSE).

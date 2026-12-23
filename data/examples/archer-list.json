@@ -1,0 +1,14 @@
+{
+  "Format": 1,
+  "Edition": "V8.08",
+  "Class": "Archer",
+  "Level": 6,
+  "LookThePart": true,
+  "Name": "Archer by names",
+  "Picks": [
+    {"Ability": "Pinning Arrow", "Level": 1},
+    {"Ability": "Poison Arrow", "Level": 1},
+    {"Ability": "Destruction Arrow", "Level": "ltp"},
+    {"Ability": "Sniper"}
+  ]
+}

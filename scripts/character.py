@@ -8,6 +8,8 @@ build.json: {"class": "wizard", "level": 6, "look_the_part": true,
              "experienced": ["wizard/3/ravage"]}
 take         row ids: spells with how many are bought, or a martial class's picks (choices, Archetype, Look The Part pick)
 experienced  the Verbal each purchased Experienced applies to
+
+build.json can also be in the standard spell list format (data/schema/v1/spell-list.schema.json, examples in data/examples/).
 """
 import copy, json, os, sys
 
@@ -53,6 +55,29 @@ def change_row(row, ch):
             f["carry"]["count"] *= ch["by"]
 
 
+def from_list(data, lst):
+    """(build, problems) for a list in the standard format. A pick is named by Row, or by Ability and Level."""
+    cls = next(c for c in data["classes"]["classes"] if lst["Class"].lower() in (c["id"], c["name"].lower()))
+    names = {a["id"]: a["name"].lower() for a in data["abilities"]["abilities"]}
+    look = cls["look_the_part"]
+    rows = cls["grants"] + cls["purchases"] + look["grants"]
+    always = {r["id"] for r in cls["grants"] if r["choice"] is None} | ({r["id"] for r in look["grants"]} if not look["choose"] else set())
+    take, experienced, problems = {}, [], []
+    for p in lst["Picks"]:
+        row = p.get("Row")
+        if not row:
+            found = [r["id"] for r in rows if p["Ability"].lower() in (r["ability"], names[r["ability"]])
+                     and p.get("Level") in (None, "ltp" if r in look["grants"] else r["level"])]
+            found = [i for i in found if i not in always] or found
+            if len(found) != 1:
+                problems.append(f"{p['Ability']}: " + ("on the list more than once, Level is needed" if found else f"not on the {cls['name']} list"))
+                continue
+            row = found[0]
+        take[row] = take.get(row, 0) + p.get("Count", 1)
+        experienced += [row] * p.get("Experienced", 0)
+    return dict(**{"class": cls["id"]}, level=lst["Level"], look_the_part=lst["LookThePart"], take=take, experienced=experienced), problems
+
+
 def resolve(data, build):
     problems = []
     cls = next(c for c in data["classes"]["classes"] if c["id"] == build["class"])
@@ -81,7 +106,7 @@ def resolve(data, build):
         problems.append("a Look The Part ability was picked without Look The Part")
     have += [r for r in cls["purchases"] if r["id"] in take]
     chosen_ids = {r["id"] for r in have}
-    always = {r["id"] for r in cls["grants"] if r["choice"] is None}
+    always = {r["id"] for r in cls["grants"] if r["choice"] is None} | (set(ltp_ids) if not look["choose"] else set())
     for i in take:
         if i in always:
             problems.append(f"{i} is not a pick, the class always has it")
@@ -170,9 +195,14 @@ def resolve(data, build):
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    data = load()
+    build, unmatched = json.load(open(sys.argv[1])), []
+    data = load(build["Edition"].lstrip("V") if "Picks" in build else None)
+    if "Picks" in build:
+        build, unmatched = from_list(data, build)
     names = {a["id"]: a["name"] for a in data["abilities"]["abilities"]}
-    out = resolve(data, json.load(open(sys.argv[1])))
+    out = resolve(data, build)
+    out["problems"] = unmatched + out["problems"]
+    out["legal"] = not out["problems"]
     print("LEGAL" if out["legal"] else "NOT LEGAL")
     for p in out["problems"]:
         print("  -", p)

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amtgard-rop:schema:v1:spell-list",
+  "title": "Amtgard spell list",
+  "description": "One player's list: what they bought or chose for one class. For moving lists between apps, and what the ORK's SpellList/CheckList and SpellList/SubmitList take as request[List]. Readers ignore fields they do not know.",
+  "type": "object",
+  "required": [
+    "Format",
+    "Edition",
+    "Class",
+    "Level",
+    "LookThePart",
+    "Picks"
+  ],
+  "properties": {
+    "Format": {
+      "const": 1,
+      "description": "Version of this format."
+    },
+    "Edition": {
+      "type": "string",
+      "pattern": "^V\\d+(\\.\\d+)+$",
+      "description": "Rulebook version, such as V8.08. Always text with the V: 8.10 as a number would become 8.1."
+    },
+    "Class": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Slug (anti-paladin) or name (Anti-Paladin)."
+    },
+    "Level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6,
+      "description": "The player's level in the class."
+    },
+    "LookThePart": {
+      "type": "boolean"
+    },
+    "Name": {
+      "type": "string",
+      "description": "The player's name for the list. For moving lists between apps only: the ORK does not store it, and apps should not send it there."
+    },
+    "Picks": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "$ref": "#/$defs/pick"
+      },
+      "description": "What the player bought or chose, Archetypes and Look The Part picks included. Not what the class always has."
+    }
+  },
+  "$defs": {
+    "pick": {
+      "type": "object",
+      "description": "One line of the class. Name it by Row, or by Ability and Level.",
+      "anyOf": [
+        {
+          "required": [
+            "Row"
+          ]
+        },
+        {
+          "required": [
+            "Ability"
+          ]
+        }
+      ],
+      "properties": {
+        "Row": {
+          "type": "string",
+          "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$",
+          "description": "The id of the class line, such as wizard/4/fireball. Wins over Ability and Level."
+        },
+        "Ability": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Slug or name of the ability."
+        },
+        "Level": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            "ltp"
+          ],
+          "description": "The level the line is printed at, or ltp for Look The Part. Needed with Ability when the class has it more than once."
+        },
+        "Count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99,
+          "description": "How many were bought. 1 for a martial pick.",
+          "default": 1
+        },
+        "Experienced": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 99,
+          "description": "How many of those Experienced is used on.",
+          "default": 0
+        }
+      }
+    }
+  }
+}

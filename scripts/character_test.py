@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Tests of scripts/character.py against answers worked out by hand from the rule text. Exits non-zero on failure."""
-import itertools, sys
+import itertools, json, os, sys
+from jsonschema import Draft202012Validator
 import character as X
 
 D = X.load()
@@ -128,6 +129,22 @@ for c in CLS.values():
                 d2 = dict(D, modifiers=dict(D["modifiers"], modifiers=D["modifiers"]["modifiers"][::flip]))
                 res.append({r["id"]: r for r in X.resolve(d2, {"class": c["id"], "level": 6, "take": {**everything, **{p: 1 for p in pair}}})["abilities"]})
             check(f"{pair} in either order", res[0] == res[1], True)
+
+# the standard spell list format: the examples satisfy the schema and are legal, and naming a pick either way gives the same build
+folder = os.path.join(X.ROOT, "data", "examples")
+schema = Draft202012Validator(json.load(open(os.path.join(X.ROOT, "data", "schema", "v1", "spell-list.schema.json"))))
+Draft202012Validator.check_schema(schema.schema)
+for f in sorted(os.listdir(folder)):
+    lst = json.load(open(os.path.join(folder, f)))
+    build, problems = X.from_list(D, lst)
+    check(f"{f} satisfies the schema", [e.message for e in schema.iter_errors(lst)], [])
+    check(f"{f} is legal", problems + X.resolve(D, build)["problems"], [])
+    by_name = [dict({k: v for k, v in p.items() if k != "Row"}, Ability=p["Row"].split("/")[2], Level=int(p["Row"].split("/")[1]))
+               if "Row" in p else p for p in lst["Picks"]]
+    check(f"{f} by name", X.from_list(D, dict(lst, Picks=by_name)), (build, []))
+for bad in ({"Level": 7}, {"Edition": 8.08}, {"Picks": [{}]}, {"Picks": [{"Row": "Fireball"}]}, {"LookThePart": "yes"}):
+    check(f"schema refuses {bad}", schema.is_valid(dict(lst, **bad)), False)
+check("a name that is there twice needs a Level", len(X.from_list(D, dict(lst, Picks=[{"Ability": "Poison Arrow"}]))[1]), 1)
 
 print(f"{count - fails}/{count} pass")
 sys.exit(1 if fails else 0)
