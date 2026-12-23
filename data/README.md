@@ -81,6 +81,8 @@ field raises the major number and gets a new `schema/v2/` folder. Row and abilit
 python3 scripts/build_data.py       # rebuild from rules/ and metadata/source/
 python3 scripts/data_check.py       # schemas, references, every class row and modifier compared with the rule text (pip install jsonschema)
 python3 scripts/character_test.py   # characters worked out by hand, including the book's own examples
+python3 scripts/build_sql.py        # the same data as database tables, see ../database/ork3/
+python3 scripts/check_all.py        # every check in the repository; GitHub runs it on each push
 ```
 
 The Archetype and Experienced changes are written by hand in [`metadata/source/modifiers.json`](../metadata/source/modifiers.json), in the

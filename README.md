@@ -79,6 +79,7 @@ This repository restructures the Amtgard Rules of Play (V8.08 "Spongy") into mar
 ## Developer data set
 
 - [`data/`](data/README.md) — class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase limits, frequencies, choices, equipment and what each Archetype changes, for spell list and class builders. Built by `scripts/build_data.py`, checked by `scripts/data_check.py`; `scripts/character.py` checks a character's list with it.
+- [`database/ork3/`](database/ork3/README.md) — the same data as MariaDB tables in the style of the ORK, with example queries and what adopting it there would take. Built by `scripts/build_sql.py`, load-tested by `scripts/db_check.py`.
 
 ## Ability metadata
 
@@ -87,6 +88,7 @@ This repository restructures the Amtgard Rules of Play (V8.08 "Spongy") into mar
 
 ## Regenerating
 
+- `scripts/check_all.py` — run every check that does not need the PDF, including that all generated files are up to date. GitHub runs it on each push.
 - `scripts/gen_abilities.py --write` — regenerate the 179 ability files from the PDF.
 - `scripts/gen_interop.py` — regenerate `interoperability/`; `scripts/build_chord.py` — rebuild the chord diagram; `scripts/meta_check.py`, `scripts/meta_build.py`, `scripts/meta_acceptance.py` and `scripts/build_meta_explorer.py` — validate, rebuild, test and view `metadata/` (see [`metadata/README.md`](metadata/README.md)).
 - `scripts/gen_indexes.py` — regenerate this README and the ability index.

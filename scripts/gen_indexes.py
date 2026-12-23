@@ -158,7 +158,9 @@ def readme():
     o.append("## Developer data set\n")
     o.append("- [`data/`](data/README.md) \u2014 class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase "
              "limits, frequencies, choices, equipment and what each Archetype changes, for spell list and class builders. Built by `scripts/build_data.py`, "
-             "checked by `scripts/data_check.py`; `scripts/character.py` checks a character's list with it.\n")
+             "checked by `scripts/data_check.py`; `scripts/character.py` checks a character's list with it.")
+    o.append("- [`database/ork3/`](database/ork3/README.md) \u2014 the same data as MariaDB tables in the style of the ORK, with example queries and "
+             "what adopting it there would take. Built by `scripts/build_sql.py`, load-tested by `scripts/db_check.py`.\n")
     o.append("## Ability metadata\n")
     o.append("- [`metadata/`](metadata/README.md) \u2014 a structured description of every ability, spell, trait, archetype, Meta-Magic and "
              "Equipment trait: each effect with who it lands on, for how long and under what conditions, requirements, limits, how it ends, "
@@ -168,6 +170,8 @@ def readme():
     o.append("- [`viewer/ability-explorer.html`](viewer/ability-explorer.html) \u2014 interactive explorer for the same data (filters, look-alikes, "
              "side-by-side compare).\n")
     o.append("## Regenerating\n")
+    o.append("- `scripts/check_all.py` — run every check that does not need the PDF, including that all generated files are up to date. "
+             "GitHub runs it on each push.")
     o.append(f"- `scripts/gen_abilities.py --write` — regenerate the {n_ab} ability files from the PDF.\n"
              "- `scripts/gen_interop.py` — regenerate `interoperability/`; `scripts/build_chord.py` — rebuild the chord diagram; "
              "`scripts/meta_check.py`, `scripts/meta_build.py`, `scripts/meta_acceptance.py` and `scripts/build_meta_explorer.py` — validate, "
