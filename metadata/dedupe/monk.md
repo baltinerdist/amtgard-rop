@@ -43,7 +43,7 @@ Magic Ball: wounds the hit location; Weapon Destroying and Armor Breaking.
 | Relation | Ability | On | Differences | Wording |
 | --- | --- | --- | --- | --- |
 | does less than | [Lightning Bolt](../profiles/lightning-bolt.md) | Wizard 3rd | only Lightning Bolt: Stops (struck-player, 60 s); property only in Lightning Bolt: engulfing; school: Sorcery vs Flame | nothing vs “Player struck is Stopped for 60 seconds . Engulfing .” |
-| does less than | [Phase Bolt](../profiles/phase-bolt.md) | Wizard 5th | only Phase Bolt: Phasing (this magic ball) (struck-player, instant) | nothing vs “Phasing ,”; nothing vs “,” |
+| does less than | [Phase Bolt](../profiles/phase-bolt.md) | Monk 6th, Wizard 5th | only Phase Bolt: Phasing (this magic ball) (struck-player, instant) | nothing vs “Phasing ,”; nothing vs “,” |
 | is given by | [Mystic](../profiles/mystic.md) | Monk 6th | only Force Bolt: Weapon Destroying (this magic ball) (struck-player, instant); only Force Bolt: Armor Breaking (this magic ball) (struck-player, instant); only Force Bolt: Inflicts a wound (struck-player, instant); only Mystic: Grants Force Bolt (bearer, permanent); only Mystic: Grants Phase Bolt (bearer, permanent); only Mystic: Grants Suppression Bolt (bearer, permanent); only Mystic: May not wield heavy thrown (bearer, permanent); only Mystic: Removes Resurrect (bearer, permanent); delivery: magic-ball vs archetype; school: Sorcery vs Neutral | “This Magic” vs “Gain Force Bolt 3 Balls / Unlimited (m) , Phase Bolt 1”; “is Weapon Destroying” vs “/ Unlimited (m) ,”; “Armor Breaking” vs “Suppression Bolt 2 Balls / Unlimited (m)”; and 2 more |
 
 ## [Heal](../profiles/heal.md)
@@ -67,6 +67,16 @@ Meta-Magic: instantly Charges a single ability, named aloud, without the Charge 
 | --- | --- | --- | --- | --- |
 | same-effects | [Momentum](../profiles/momentum.md) | Archer 6th, Barbarian 6th, Warrior 6th | requirement only in Momentum: immediately-after-kill; property only in Momentum: kill-trigger; delivery: meta-magic vs verbal; school: Neutral vs Sorcery; range: - vs Self | nothing vs “Kill Trigger” |
 | overlap | [Confidence](../profiles/confidence.md) | Bard 1st | only Innate: Instantly Charges an ability (caster, instant); only Confidence: Instantly Charges an ability (target, instant); requirement only in Confidence: no-enemy-within-20ft; property only in Innate: must-declare; delivery: meta-magic vs verbal; school: Neutral vs Sorcery; range: - vs Other | “May be used to” vs “Target player may”; “by stating its name” vs nothing; nothing vs “May not be used within 20' of a living enemy .” |
+
+## [Phase Bolt](../profiles/phase-bolt.md)
+
+Magic Ball: wounds the hit location; Phasing, Weapon Destroying and Armor Breaking.
+
+| Relation | Ability | On | Differences | Wording |
+| --- | --- | --- | --- | --- |
+| does more than | [Force Bolt](../profiles/force-bolt.md) | Monk 6th, Druid 2nd, Wizard 1st | only Phase Bolt: Phasing (this magic ball) (struck-player, instant) | “Phasing ,” vs nothing; “,” vs nothing |
+| is given by | [Mystic](../profiles/mystic.md) | Monk 6th | only Phase Bolt: Phasing (this magic ball) (struck-player, instant); only Phase Bolt: Weapon Destroying (this magic ball) (struck-player, instant); only Phase Bolt: Armor Breaking (this magic ball) (struck-player, instant); only Phase Bolt: Inflicts a wound (struck-player, instant); only Mystic: Grants Force Bolt (bearer, permanent); only Mystic: Grants Phase Bolt (bearer, permanent); only Mystic: Grants Suppression Bolt (bearer, permanent); only Mystic: May not wield heavy thrown (bearer, permanent); only Mystic: Removes Resurrect (bearer, permanent); delivery: magic-ball vs archetype; school: Sorcery vs Neutral | “This Magic” vs “Gain Force Bolt 3 Balls / Unlimited (m) , Phase Bolt 1”; “is Phasing , Weapon Destroying” vs “/ Unlimited (m)”; “Armor Breaking” vs “Suppression Bolt 2 Balls / Unlimited (m)”; and 2 more |
+| overlap | [Lightning Bolt](../profiles/lightning-bolt.md) | Wizard 3rd | only Phase Bolt: Phasing (this magic ball) (struck-player, instant); only Lightning Bolt: Stops (struck-player, 60 s); property only in Lightning Bolt: engulfing; school: Sorcery vs Flame | “Phasing ,” vs nothing; “,” vs nothing; nothing vs “Player struck is Stopped for 60 seconds . Engulfing .” |
 
 ## [Resurrect](../profiles/resurrect.md)
 

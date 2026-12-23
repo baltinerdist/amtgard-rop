@@ -1,0 +1,768 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amtgard-rop:schema:v1:classes",
+  "title": "Amtgard classes",
+  "description": "Playable classes with equipment, abilities by level, choices and spell lists for one edition.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "edition",
+    "copyright",
+    "magic_points",
+    "class_levels",
+    "classes",
+    "source_conflicts"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to this schema.",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "Semantic version of the data shape, separate from the rulebook edition.",
+      "minLength": 1,
+      "pattern": "^1\\.\\d+\\.\\d+$"
+    },
+    "edition": {
+      "$ref": "#/$defs/edition"
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1
+    },
+    "magic_points": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "points_per_level",
+        "unused_points_roll_down",
+        "text"
+      ],
+      "properties": {
+        "points_per_level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unused_points_roll_down": {
+          "type": "boolean",
+          "description": "Unused points from a higher level may be spent at lower levels, never the reverse."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Rules shared by every Magic User."
+    },
+    "class_levels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "level",
+          "min_credits",
+          "max_credits"
+        ],
+        "properties": {
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Class level, 1 to 6.",
+            "maximum": 6
+          },
+          "min_credits": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "max_credits": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "Highest credit count still at this level; null at 6th."
+          }
+        }
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "classes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/class"
+      },
+      "minItems": 1
+    },
+    "source_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "class",
+          "ability",
+          "class_page_levels",
+          "ability_header_level",
+          "used"
+        ],
+        "properties": {
+          "class": {
+            "$ref": "#/$defs/class_id"
+          },
+          "ability": {
+            "$ref": "#/$defs/slug"
+          },
+          "class_page_levels": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Class level, 1 to 6.",
+              "maximum": 6
+            }
+          },
+          "ability_header_level": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Class level, 1 to 6.",
+            "maximum": 6
+          },
+          "used": {
+            "const": "class_page"
+          }
+        }
+      },
+      "description": "Where the rulebook contradicts itself, and which side the data uses."
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "class_id": {
+      "enum": [
+        "anti-paladin",
+        "archer",
+        "assassin",
+        "barbarian",
+        "bard",
+        "druid",
+        "healer",
+        "monk",
+        "paladin",
+        "scout",
+        "warrior",
+        "wizard"
+      ]
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "date"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Edition number; also the folder name under data/.",
+          "minLength": 1,
+          "pattern": "^\\d+\\.\\d+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date"
+        }
+      },
+      "description": "The rulebook edition the data describes."
+    },
+    "frequency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "per",
+        "uses",
+        "charge",
+        "carry"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "As printed.",
+          "minLength": 1
+        },
+        "per": {
+          "enum": [
+            "life",
+            "refresh",
+            "unlimited"
+          ]
+        },
+        "uses": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "Uses per life or refresh. null when per is unlimited."
+        },
+        "charge": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "The N in 'Charge xN'. null when it cannot be Charged."
+        },
+        "carry": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "count",
+                "unit"
+              ],
+              "properties": {
+                "count": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "unit": {
+                  "enum": [
+                    "ball",
+                    "arrow"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "How many balls or arrows may be brought to the field ('2 Balls / Unlimited'). This is not a number of uses."
+        }
+      }
+    },
+    "grant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "ability",
+        "level",
+        "choice",
+        "category",
+        "frequency",
+        "range",
+        "meta_magic"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$",
+          "description": "Stable within an edition: class/level/ability, or class/ltp/ability for Look The Part."
+        },
+        "ability": {
+          "$ref": "#/$defs/slug",
+          "description": "id in abilities.json"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Class level, 1 to 6.",
+          "maximum": 6
+        },
+        "choice": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "id of the choice this row belongs to; null when the class always gets it."
+        },
+        "category": {
+          "enum": [
+            "trait",
+            "extraordinary",
+            "magical",
+            "archetype"
+          ],
+          "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+        },
+        "frequency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/frequency"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "null for Traits and Archetypes, which are always on."
+        },
+        "range": {
+          "enum": [
+            "Self",
+            "Other",
+            "Touch",
+            "20'",
+            "50'",
+            "Unlimited",
+            null
+          ],
+          "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+        },
+        "meta_magic": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ambulant",
+              "swift"
+            ]
+          },
+          "description": "Meta-Magic printed after the ability, e.g. (Ambulant)."
+        }
+      }
+    },
+    "ltp_grant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "ability",
+        "level",
+        "category",
+        "frequency",
+        "range",
+        "meta_magic"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$",
+          "description": "Stable within an edition: class/level/ability, or class/ltp/ability for Look The Part."
+        },
+        "ability": {
+          "$ref": "#/$defs/slug",
+          "description": "id in abilities.json"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Class level, 1 to 6.",
+          "maximum": 6
+        },
+        "category": {
+          "enum": [
+            "trait",
+            "extraordinary",
+            "magical",
+            "archetype"
+          ],
+          "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+        },
+        "frequency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/frequency"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "null for Traits and Archetypes, which are always on."
+        },
+        "range": {
+          "enum": [
+            "Self",
+            "Other",
+            "Touch",
+            "20'",
+            "50'",
+            "Unlimited",
+            null
+          ],
+          "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+        },
+        "meta_magic": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ambulant",
+              "swift"
+            ]
+          },
+          "description": "Meta-Magic printed after the ability, e.g. (Ambulant)."
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "level",
+        "choose",
+        "optional",
+        "options"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Class level, 1 to 6.",
+          "maximum": 6
+        },
+        "choose": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "How many options to take. No duplicates."
+        },
+        "optional": {
+          "type": "boolean",
+          "description": "true when the player may take none (Archetypes)."
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "id of a row in grants",
+            "minLength": 1
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        }
+      }
+    },
+    "purchase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "ability",
+        "level",
+        "cost",
+        "max",
+        "category",
+        "frequency",
+        "range"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$",
+          "description": "Stable within an edition: class/level/ability, or class/ltp/ability for Look The Part."
+        },
+        "ability": {
+          "$ref": "#/$defs/slug",
+          "description": "id in abilities.json"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Class level, 1 to 6.",
+          "maximum": 6
+        },
+        "cost": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Magic points for one purchase."
+        },
+        "max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "Most times it may be bought. null means no limit."
+        },
+        "category": {
+          "enum": [
+            "trait",
+            "extraordinary",
+            "magical",
+            "archetype"
+          ],
+          "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+        },
+        "frequency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/frequency"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "null for Traits and Archetypes, which are always on."
+        },
+        "range": {
+          "enum": [
+            "Self",
+            "Other",
+            "Touch",
+            "20'",
+            "50'",
+            "Unlimited",
+            null
+          ],
+          "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+        }
+      }
+    },
+    "class": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "description",
+        "examples",
+        "garb",
+        "requirement",
+        "equipment",
+        "look_the_part",
+        "grants",
+        "choices",
+        "purchases",
+        "printed_pages",
+        "source_file"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/class_id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "martial",
+            "magic-user"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "examples": {
+          "type": "string",
+          "minLength": 1
+        },
+        "garb": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sash_color"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sash_color": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "requirement": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "min_level_in_any_class"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "min_level_in_any_class": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "Class level, 1 to 6.",
+                  "maximum": 6
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "What a player must have before playing the class."
+        },
+        "equipment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "armor_max_points",
+            "shield_max_size",
+            "weapons"
+          ],
+          "properties": {
+            "armor_max_points": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "0 means none."
+            },
+            "shield_max_size": {
+              "enum": [
+                "small",
+                "medium",
+                "large",
+                null
+              ],
+              "description": "Largest shield allowed; null means none."
+            },
+            "weapons": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "all-melee",
+                  "dagger",
+                  "short",
+                  "long",
+                  "magic-staff",
+                  "bow",
+                  "javelin",
+                  "light-thrown",
+                  "heavy-thrown",
+                  "rock"
+                ]
+              },
+              "description": "Weapon types as printed. 'all-melee' is the book's 'All Melee' and is left unexpanded.",
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "description": "Before any Equipment purchases or Archetype changes."
+        },
+        "look_the_part": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "magic_points",
+            "choose",
+            "grants"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "magic_points": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "description": "Extra points at the player's highest level (Magic Users)."
+            },
+            "choose": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "description": "How many of grants to take; null means all."
+            },
+            "grants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ltp_grant"
+              }
+            }
+          },
+          "description": "Bonus awarded game by game by the reeve, available from 1st level."
+        },
+        "grants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grant"
+          },
+          "description": "Martial classes: one row per printed line, so an ability gained at two levels has two rows and both apply."
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/choice"
+          }
+        },
+        "purchases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/purchase"
+          },
+          "description": "Magic Users: one row per spell table line."
+        },
+        "printed_pages": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_file": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "martial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "grants": {
+                "minItems": 1
+              },
+              "purchases": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "grants": {
+                "maxItems": 0
+              },
+              "choices": {
+                "maxItems": 0
+              },
+              "purchases": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

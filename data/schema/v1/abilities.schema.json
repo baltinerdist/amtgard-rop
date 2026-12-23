@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amtgard-rop:schema:v1:abilities",
+  "title": "Amtgard abilities",
+  "description": "Every ability, spell, trait, Archetype and Meta-Magic in one edition, as printed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "edition",
+    "copyright",
+    "abilities"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to this schema.",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "Semantic version of the data shape, separate from the rulebook edition.",
+      "minLength": 1,
+      "pattern": "^1\\.\\d+\\.\\d+$"
+    },
+    "edition": {
+      "$ref": "#/$defs/edition"
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1
+    },
+    "abilities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ability"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "class_id": {
+      "enum": [
+        "anti-paladin",
+        "archer",
+        "assassin",
+        "barbarian",
+        "bard",
+        "druid",
+        "healer",
+        "monk",
+        "paladin",
+        "scout",
+        "warrior",
+        "wizard"
+      ]
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "date"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Edition number; also the folder name under data/.",
+          "minLength": 1,
+          "pattern": "^\\d+\\.\\d+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date"
+        }
+      },
+      "description": "The rulebook edition the data describes."
+    },
+    "ability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "type",
+        "school",
+        "range",
+        "incantation",
+        "materials",
+        "effect",
+        "limitations",
+        "note",
+        "granted_by_archetypes",
+        "open_questions",
+        "printed_page",
+        "source_file"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "ability",
+            "class-trait"
+          ],
+          "description": "class-trait: an 'Immune to <School>' Trait, which has no entry of its own in the book; its text is the Immune mechanic."
+        },
+        "type": {
+          "enum": [
+            "Verbal",
+            "Enchantment",
+            "Magic Ball",
+            "Specialty Arrow",
+            "Trait",
+            "Archetype",
+            "Meta-Magic"
+          ]
+        },
+        "school": {
+          "enum": [
+            "Command",
+            "Death",
+            "Flame",
+            "Neutral",
+            "Protection",
+            "Sorcery",
+            "Spirit",
+            "Subdual",
+            null
+          ]
+        },
+        "range": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "As printed, which may list several classes. Use the range on the class row for a given class."
+        },
+        "incantation": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "repetitions",
+                "raw"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "repetitions": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "raw": {
+                  "type": "string",
+                  "description": "As printed.",
+                  "minLength": 1
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "materials": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "kind",
+                "colors"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "description": "As printed.",
+                  "minLength": 1
+                },
+                "kind": {
+                  "enum": [
+                    "strip",
+                    "magic-ball",
+                    "arrow-cover",
+                    "other"
+                  ]
+                },
+                "colors": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effect": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Rule text. Lines are separated by \\n; list items keep their marker."
+        },
+        "limitations": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "granted_by_archetypes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "class",
+              "archetype"
+            ],
+            "properties": {
+              "class": {
+                "$ref": "#/$defs/class_id"
+              },
+              "archetype": {
+                "$ref": "#/$defs/slug"
+              }
+            }
+          },
+          "description": "Archetypes that give a class this ability. The Archetype's effect text has the frequency."
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Reviewer notes on unclear rule text. Not official rulings."
+        },
+        "printed_page": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "source_file": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

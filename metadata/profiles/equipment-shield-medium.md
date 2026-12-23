@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bard | 5th | 3 | - | - | - | - | - | - | - | - |
-| Healer | 3rd | 2 | - | - | - | - | - | - | - | - |
+| Bard | 5th | 3 | 1 | - | - | - | - | - | - | - |
+| Healer | 3rd | 2 | 1 | - | - | - | - | - | - | - |
 
 ## What it does
 

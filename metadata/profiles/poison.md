@@ -27,8 +27,8 @@ generated_by: scripts/meta_build.py
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Anti-Paladin | 2nd | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Self | - |
 | Assassin | 2nd | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Self | Pick one |
+| Assassin | 1st | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Self | Look The Part |
 | Druid | 2nd | 1 | - | 1/Life | 1 | life | - | (m) | Other | - |
-| Assassin | 1st | - | - | - | - | - | - | - | - | Look The Part |
 
 ## What it does
 

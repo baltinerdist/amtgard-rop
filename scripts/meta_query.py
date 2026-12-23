@@ -111,7 +111,10 @@ def show(xs, as_json):
                                classes=[f"{a['cls']} {a['levels']}" for a in x["availability"]]) for x in xs], indent=1))
         return
     for x in sorted(xs, key=lambda z: z["title"]):
-        cl = ", ".join(f"{a['cls']} {','.join(str(l) for l in a['levels'])}" for a in x["availability"]) or ("archetype/granted" if x["kind"] == "ability" else "class trait")
+        by = {}
+        for a in x["availability"]:
+            by.setdefault(a["cls"], set()).update(a["levels"])
+        cl = ", ".join(f"{c} {','.join(str(l) for l in sorted(ls))}" for c, ls in by.items()) or ("archetype/granted" if x["kind"] == "ability" else "class trait")
         print(f"{x['title']:<26} {x['type']:<16} {x['school'] or '-':<11} {cl}\n    {x['summary']}")
     print(f"-- {len(xs)} entries")
 

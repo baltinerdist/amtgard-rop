@@ -22,7 +22,7 @@ and what it was captured as. Magic Items and Quest Abilities are out of scope.
 | Facet | Contents |
 | --- | --- |
 | Identity | type, School, range (per class), delivery, Magical (m) or Extraordinary (ex) per class |
-| Availability | every class listing: level, cost, max, frequency parsed into uses / per life, refresh or unlimited / Charge xN / balls or arrows, Look The Part, pick-one groups |
+| Availability | one row per printed class listing: level, cost, max, frequency parsed into uses / per life, refresh or unlimited / Charge xN / balls or arrows, Look The Part, pick groups, the archetype that grants it |
 | Casting | incantation text and repetitions, materials and strip colors |
 | Effects | each outcome with a plain label ("Causes death", "Freezes", "Pushes away"), who it lands on, whether that is good or bad for them (drawbacks are bad for the user), numbers, duration, timing, conditions, choices |
 | Requirements | what must be true to cast it (willing, dead, wounded, Frozen or Stopped target; no enemy within 10' or 20'; only after a kill) |
@@ -88,5 +88,5 @@ See [`PLAN.md`](PLAN.md). In short:
 
 When the rulebook changes, rerun `scripts/gen_abilities.py --write`, then `scripts/meta_check.py`. Every sentence whose wording changed, and every sentence
 added or removed, is reported as an error on its record (the check compares against `source/sentences.json`). Fix those records, run
-`scripts/meta_check.py --snapshot`, then `scripts/meta_build.py`, `scripts/meta_acceptance.py` (fails if any tested answer changed) and
-`scripts/build_meta_explorer.py`.
+`scripts/meta_check.py --snapshot`, then `scripts/meta_build.py`, `scripts/meta_acceptance.py` (fails if any tested answer changed),
+`scripts/build_meta_explorer.py`, `scripts/build_data.py` and `scripts/data_check.py` (the [developer data set](../data/README.md)).

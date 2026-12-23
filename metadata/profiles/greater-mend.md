@@ -25,9 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Archer | 6th | - | - | - | - | - | - | - | - | through Artificer |
 | Druid | 3rd | 1 | - | 1/Refresh | 1 | refresh | - | (m) | Touch | - |
 | Wizard | 3rd | 1 | - | 1/Refresh | 1 | refresh | - | (m) | Touch | - |
-| Archer | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

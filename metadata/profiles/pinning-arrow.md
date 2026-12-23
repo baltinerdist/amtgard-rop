@@ -25,9 +25,13 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Archer | 1st, 3rd, 5th | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 1st | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 3rd | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 5th | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 1st | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Look The Part |
 | Scout | 4th | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick one |
-| Scout | 5th | - | - | - | - | - | - | - | - | - |
+
+> The rulebook disagrees with itself: this ability's header says Scout 5th, the Scout page says 4th. The class page is used.
 
 ## What it does
 

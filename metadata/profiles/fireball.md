@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Anti-Paladin | 6th | - | - | - | - | - | - | - | - | through Infernal |
 | Wizard | 4th | 1 | 4 | 1 Ball / Unlimited | 1 balls | unlimited | - | (m) | - | - |
-| Anti-Paladin | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

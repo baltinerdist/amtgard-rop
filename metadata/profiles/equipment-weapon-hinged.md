@@ -25,7 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Healer | 2nd | 3 | - | - | - | - | - | - | - | - |
+| Healer | 2nd | 3 | 1 | - | - | - | - | - | - | - |
 
 ## What it does
 

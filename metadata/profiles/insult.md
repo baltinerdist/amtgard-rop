@@ -26,8 +26,8 @@ generated_by: scripts/meta_build.py
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Warrior | 4th | - | - | 1/Life | 1 | life | - | (m) | 20' | Ambulant |
+| Warrior | 1st | - | - | 1/Life | 1 | life | - | (m) | 20' | Ambulant; Look The Part |
 | Bard | 1st | 1 | - | 1/Life | 1 | life | - | (m) | 20' | - |
-| Warrior | 1st | - | - | - | - | - | - | - | - | Look The Part |
 
 ## What it does
 

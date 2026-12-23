@@ -1,0 +1,4344 @@
+{
+ "$schema": "../schema/v1/abilities.schema.json",
+ "schema_version": "1.0.0",
+ "edition": {
+  "id": "8.08",
+  "name": "V8.08 \"Spongy\"",
+  "date": "2026-07-25"
+ },
+ "copyright": "Copyright Amtgard International. All rights reserved. See LICENSE.",
+ "abilities": [
+  {
+   "id": "abeyance",
+   "name": "Abeyance",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Subdual",
+   "range": null,
+   "incantation": {
+    "text": "The strength of aether is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The strength of aether is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Green Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "green"
+    ]
+   },
+   "effect": "This Magic Ball ignores armor. Player hit is Stunned for 60 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/abeyance.md"
+  },
+  {
+   "id": "adaptive-blessing",
+   "name": "Adaptive Blessing",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with this blessing",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with this blessing\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards the bearer's Enchantment limit.",
+   "limitations": "May not be worn with any other Enchantments from the Protection School unless the other Enchantment is (ex).",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 does not say who chooses the School (caster or bearer); 'at the time of casting' suggests the caster.",
+    "Whether the Enchantment is removed once the Resistance is used is not stated in the text."
+   ],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/adaptive-blessing.md"
+  },
+  {
+   "id": "adaptive-protection",
+   "name": "Adaptive Protection",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He), Self (Sc)",
+   "incantation": {
+    "text": "I enchant thee with this protection",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with this protection\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer becomes Immune to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 does not say who chooses the School (caster or bearer); 'at the time of casting' suggests the caster."
+   ],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/adaptive-protection.md"
+  },
+  {
+   "id": "adrenaline",
+   "name": "Adrenaline",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "Adrenaline",
+    "repetitions": 1,
+    "raw": "\"Adrenaline\""
+   },
+   "materials": null,
+   "effect": "Caster heals a wound.",
+   "limitations": "Kill Trigger.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/adrenaline.md"
+  },
+  {
+   "id": "agoraphobia",
+   "name": "Agoraphobia",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee to be alone",
+    "repetitions": 3,
+    "raw": "\"I command thee to be alone\" x3"
+   },
+   "materials": null,
+   "effect": "Target must remain at least 20' away from all other living players unless forced there by another Forced Movement effect. Lasts 30 seconds.",
+   "limitations": null,
+   "note": "This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/agoraphobia.md"
+  },
+  {
+   "id": "ambulant",
+   "name": "Ambulant",
+   "kind": "ability",
+   "type": "Meta-Magic",
+   "school": "Neutral",
+   "range": null,
+   "incantation": {
+    "text": "Ambulant",
+    "repetitions": 1,
+    "raw": "\"Ambulant\""
+   },
+   "materials": null,
+   "effect": "The next Enchantment, Magic Ball, or Verbal may be cast while moving.",
+   "limitations": null,
+   "note": "Using Ambulant allows both the target indication and Ambulant to be said while moving, but not other Meta-Magics.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/ambulant.md"
+  },
+  {
+   "id": "amplification",
+   "name": "Amplification",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "My power amplifies thy voice",
+    "repetitions": 3,
+    "raw": "\"My power amplifies thy voice\" x3"
+   },
+   "materials": {
+    "text": "Yellow Strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer gains Extension 1/Refresh Charge x3 (m). Other sources of Extension may not be utilized while Amplification is worn.",
+   "limitations": null,
+   "note": "Does not use up any purchased instances of Extension.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/amplification.md"
+  },
+  {
+   "id": "ancestral-armor",
+   "name": "Ancestral Armor",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He), Self (Wa)",
+   "incantation": {
+    "text": "May this armor protect thee from all forms of harm",
+    "repetitions": 3,
+    "raw": "\"May this armor protect thee from all forms of harm\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "The effects of a Magic Ball, projectile weapon, or melee weapon which just struck armor worn by the player are ignored, even if the object would not otherwise affect the armor. The armor loses one point of value in the location struck. This effect will not trigger if the armor has no points left in the location struck. Ancestral Armor is not expended after use and will continue to provide protection until removed with Dispel Magic or similar abilities.",
+   "limitations": null,
+   "note": "Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/ancestral-armor.md"
+  },
+  {
+   "id": "apex",
+   "name": "Apex",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).",
+   "limitations": "Lose all instances of Evolution, Hold Person, and Pinning Arrow",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 60,
+   "source_file": "rules/magic-and-abilities/apex.md"
+  },
+  {
+   "id": "artificer",
+   "name": "Artificer",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield a Small shield. Gain Greater Mend 2/Refresh Charge x10 (ex). Mend becomes 2/Life Charge x3 (ex). Casting Mend on weapons or shields does not consume a use of Mend.",
+   "limitations": "Rather than the normal amount of Specialty Arrows for an Archer, gain:\n- Pinning Arrow 3 Arrows / Unlimited (ex)\n- Phase Arrow 2 Arrows / Unlimited (ex)\n- Suppression Arrow 2 Arrows / Unlimited (ex)\nLook the Part becomes a fourth Pinning Arrow.",
+   "note": "Must still have a use of Mend remaining to cast on weapons or shields.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 replaces 'the normal amount of Specialty Arrows for an Archer' without naming what is lost. The Archer normally picks two of Destruction, Pinning and Poison Arrow at 1st, 3rd and 5th and gains Suppression Arrow (4th) and Phase Arrow (6th); read literally, Destruction and Poison Arrow are no longer available, but the text does not name them."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/artificer.md"
+  },
+  {
+   "id": "assassinate",
+   "name": "Assassinate",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "50'",
+   "incantation": {
+    "text": "Assassinate",
+    "repetitions": 1,
+    "raw": "\"Assassinate\""
+   },
+   "materials": null,
+   "effect": "The target is Cursed.",
+   "limitations": "May only be used immediately upon killing an enemy.",
+   "note": "Assassinate targets the killed enemy and does not require verbal targeting.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 says 'immediately upon killing an enemy' but does not call it a Kill Trigger; no kill-trigger property recorded (Kill Trigger rules such as 30 seconds and 10' from enemies are not stated). Timing on-kill used."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/assassinate.md"
+  },
+  {
+   "id": "astral-intervention",
+   "name": "Astral Intervention",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee to retreat into the aether",
+    "repetitions": 3,
+    "raw": "\"I command thee to retreat into the aether\" x3"
+   },
+   "materials": null,
+   "effect": "Target player becomes Insubstantial for 30 seconds.",
+   "limitations": null,
+   "note": "If cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 only grants early exit when self-cast; a target other than the caster apparently may not exit early even if willing (Insubstantial's general exit rule needs them to have caused it)."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/astral-intervention.md"
+  },
+  {
+   "id": "attuned",
+   "name": "Attuned",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with attune",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with attune\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "May wear an additional Enchantment. Attuned does not count towards the bearer's Enchantment limit.",
+   "limitations": "This ability may not be used in conjunction with itself or any other similar abilities.",
+   "note": "If Attuned is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 'any other similar abilities' is not defined; Essence Graft (same wording) and Phoenix Tears (which excludes Attuned) are the likely candidates, but Evolution N1 says Evolution does work with Attuned."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/attuned.md"
+  },
+  {
+   "id": "avatar-of-nature",
+   "name": "Avatar of Nature",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "All the caster's Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/avatar-of-nature.md"
+  },
+  {
+   "id": "awe",
+   "name": "Awe",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee awed",
+    "repetitions": 3,
+    "raw": "\"I command thee awed\" x3"
+   },
+   "materials": null,
+   "effect": "Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.",
+   "limitations": null,
+   "note": "If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 blocks only Magical abilities cast at the caster; Extraordinary abilities are not restricted, literally."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/awe.md"
+  },
+  {
+   "id": "banish",
+   "name": "Banish",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "20'",
+   "incantation": {
+    "text": "The spirits banish thee from this place",
+    "repetitions": 3,
+    "raw": "\"The spirits banish thee from this place\" x3"
+   },
+   "materials": null,
+   "effect": "Target Insubstantial player must return to their base. Upon arrival, they must immediately end the effect as per Insubstantial.",
+   "limitations": null,
+   "note": "The target's Insubstantial State is replaced with a new Insubstantial State from Banish. If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Banish is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Convention 10 encodes Banish only as move.to-base; N1's replacement Insubstantial State is kept as a clarification rather than a state.apply effect.",
+    "Beneficiary 'any': normally used on enemies, but N3 explicitly allows casting it on self (a quick return to base)."
+   ],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/banish.md"
+  },
+  {
+   "id": "barkskin",
+   "name": "Barkskin",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with barkskin",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with barkskin\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer gains one point of Magic Armor.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/barkskin.md"
+  },
+  {
+   "id": "battlefield-triage",
+   "name": "Battlefield Triage",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Spirit",
+   "range": "Touch",
+   "incantation": {
+    "text": "Be a bastion of healing",
+    "repetitions": 3,
+    "raw": "\"Be a bastion of healing\" x3"
+   },
+   "materials": {
+    "text": "Three yellow strips",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer may cast Heal (m) by incanting \"Thou art made whole\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/battlefield-triage.md"
+  },
+  {
+   "id": "battlemage",
+   "name": "Battlemage",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Use of Ambulant becomes unlimited.",
+   "limitations": "May not purchase Enchantments or Magic Balls.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/battlemage.md"
+  },
+  {
+   "id": "bear-strength",
+   "name": "Bear Strength",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other (Dr), Self (Bn)",
+   "incantation": {
+    "text": "I enchant thee with the strength of the bear",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with the strength of the bear\" x3"
+   },
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer's wielded melee weapons are Shield Crushing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "barbarian",
+     "archetype": "raider"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/bear-strength.md"
+  },
+  {
+   "id": "berserk",
+   "name": "Berserk",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": null,
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer's wielded melee weapons are Armor Breaking.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/berserk.md"
+  },
+  {
+   "id": "berserker",
+   "name": "Berserker",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Momentum Unlimited (ex) (Ambulant).",
+   "limitations": "May not wear Armor, and lose all instances of Blood and Thunder.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 61,
+   "source_file": "rules/magic-and-abilities/berserker.md"
+  },
+  {
+   "id": "blessed-aura",
+   "name": "Blessed Aura",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thy person, arms, and armor",
+    "repetitions": 3,
+    "raw": "\"I enchant thy person, arms, and armor\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the bearer.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Whether the Enchantment is removed once it triggers is not stated in its own text; the general rule that Enchantments with a definite number of uses are removed when the last use is expended (it names Blessing Against Harm) probably applies."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/blessed-aura.md"
+  },
+  {
+   "id": "blessing-against-harm",
+   "name": "Blessing Against Harm",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He), Self (Wi)",
+   "incantation": {
+    "text": "I enchant thee against all harm",
+    "repetitions": 3,
+    "raw": "\"I enchant thee against all harm\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the bearer.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/blessing-against-harm.md"
+  },
+  {
+   "id": "blessing-against-wounds",
+   "name": "Blessing Against Wounds",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee against wounds",
+    "repetitions": 3,
+    "raw": "\"I enchant thee against wounds\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is resistant to wounds. Does not count towards the bearer's Enchantment limit.",
+   "limitations": "May not be worn with any other Enchantments from the Protection School unless the other Enchantment is (ex).",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "medium"
+    }
+   ],
+   "open_questions": [
+    "Whether the Enchantment is removed once the Resistance is used is not stated in its own text; the general rule that Enchantments with a definite number of uses are removed when the last use is expended (it names Blessing Against Harm) probably applies."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/blessing-against-wounds.md"
+  },
+  {
+   "id": "blink",
+   "name": "Blink",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I vanish from sight",
+    "repetitions": 1,
+    "raw": "\"I vanish from sight\""
+   },
+   "materials": null,
+   "effect": "Caster becomes Insubstantial. While Insubstantial in this way, caster can move as they wish as long as they remain within 50' from their starting point.",
+   "limitations": "Caster may not end State within 10' of a living enemy. Blink fails if the caster is Stopped.",
+   "note": "If the Insubstantial State is ended, the rest of the effect is ended as well. Caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/blink.md"
+  },
+  {
+   "id": "blood-and-thunder",
+   "name": "Blood and Thunder",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "Blood and Thunder!",
+    "repetitions": 1,
+    "raw": "\"Blood and Thunder!\""
+   },
+   "materials": null,
+   "effect": "Caster gains Blessing Against Wounds (ex).",
+   "limitations": "Kill Trigger.",
+   "note": "Caster must still wear a white strip to denote Blessing Against Wounds.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Duration recorded as until-used on the reading that Blessing Against Wounds makes the bearer resistant to the next wound; the text itself gives no duration."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/blood-and-thunder.md"
+  },
+  {
+   "id": "break-concentration",
+   "name": "Break Concentration",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee suppressed",
+    "repetitions": 1,
+    "raw": "\"I command thee suppressed\""
+   },
+   "materials": null,
+   "effect": "Target player is Suppressed for 10 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/break-concentration.md"
+  },
+  {
+   "id": "brutal-strike",
+   "name": "Brutal Strike",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "Unlimited",
+   "incantation": {
+    "text": "And stay down!",
+    "repetitions": 1,
+    "raw": "\"And stay down!\""
+   },
+   "materials": null,
+   "effect": "Target player is Cursed indefinitely. Target player is also Suppressed for 30 seconds.",
+   "limitations": "Wound Trigger.",
+   "note": "Brutal Strike targets the wounded or dead player and does not require verbal targeting.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 allows a dead target, but States normally cannot apply to dead players unless noted; unclear whether the 30-second Suppressed of E2 applies when the target is dead (Cursed persists after death)."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/brutal-strike.md"
+  },
+  {
+   "id": "call-lightning",
+   "name": "Call Lightning",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Flame",
+   "range": "20'",
+   "incantation": {
+    "text": "I call lightning's flame to strike thee",
+    "repetitions": 3,
+    "raw": "\"I call lightning's flame to strike thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/call-lightning.md"
+  },
+  {
+   "id": "circle-of-protection",
+   "name": "Circle of Protection",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Protection",
+   "range": "Touch",
+   "incantation": {
+    "text": "Circle of Protection",
+    "repetitions": 3,
+    "raw": "\"Circle of Protection\" x3"
+   },
+   "materials": null,
+   "effect": "The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets:\n- May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish.\n- May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial.\n- May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.",
+   "limitations": null,
+   "note": "If a player is prevented from becoming Insubstantial, they are unaffected by Circle of Protection.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 removes all States and Ongoing Effects before applying Insubstantial; whether Enchantments count as Ongoing Effects here is not stated.",
+    "N1 implies a player prevented from Insubstantial also keeps their States/Ongoing Effects (unaffected entirely); encoded as a clarification only."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/circle-of-protection.md"
+  },
+  {
+   "id": "combat-caster",
+   "name": "Combat Caster",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Does not require an empty hand to cast abilities.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/combat-caster.md"
+  },
+  {
+   "id": "confidence",
+   "name": "Confidence",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "My power grants thee confidence",
+    "repetitions": 1,
+    "raw": "\"My power grants thee confidence\""
+   },
+   "materials": null,
+   "effect": "Target player may instantly Charge a single ability.",
+   "limitations": "May not be used within 20' of a living enemy.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 does not say whether the 20' is measured from the caster, the target, or both; recorded with the standard no-enemy-within-20ft requirement (caster).",
+    "E1 does not say whether the target must Charge immediately or may choose later, nor whether the ability must have a listed Charge value."
+   ],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/confidence.md"
+  },
+  {
+   "id": "contagion",
+   "name": "Contagion",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "May thou bear this plague to all",
+    "repetitions": 3,
+    "raw": "\"May thou bear this plague to all\" x3"
+   },
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearers wielded melee weapons are Wounds Kill. Bearer is Fragile.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/contagion.md"
+  },
+  {
+   "id": "corrosive-mist",
+   "name": "Corrosive Mist",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Touch",
+   "incantation": {
+    "text": "The mists of corrosion surround thee",
+    "repetitions": 3,
+    "raw": "\"The mists of corrosion surround thee\" x3"
+   },
+   "materials": {
+    "text": "Three red strips",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer may cast Destroy Armor (m) by incanting \"`<Player>` the mists of corrosion destroy thine `<armor location>` armor\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/corrosive-mist.md"
+  },
+  {
+   "id": "corruptor",
+   "name": "Corruptor",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Void Touched (Self) 2/Refresh (m). All uses of Terror become 1/Life Charge x10 (m).",
+   "limitations": "May not wield Great Weapons or Javelins and lose all instances of Flame Blade.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 62,
+   "source_file": "rules/magic-and-abilities/corruptor.md"
+  },
+  {
+   "id": "coup-de-grace",
+   "name": "Coup de Grace",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death shall come for thee",
+    "repetitions": 3,
+    "raw": "\"Death shall come for thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player dies.",
+   "limitations": "Target must be wounded when the caster begins the Incantation.",
+   "note": "Even if the target has no wounds at the end of the Incantation they will still die.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/coup-de-grace.md"
+  },
+  {
+   "id": "dervish",
+   "name": "Dervish",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Equipment costs are doubled. Each Verbal purchased gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life, 1/Refresh becomes 2/Refresh.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/dervish.md"
+  },
+  {
+   "id": "destroy-armor",
+   "name": "Destroy Armor",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death destroys thy [hit location] armor",
+    "repetitions": 3,
+    "raw": "\"Death destroys thy [hit location] armor\" x3"
+   },
+   "materials": null,
+   "effect": "Remove all armor points from target hit location.",
+   "limitations": null,
+   "note": "Destroy Armor targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/destroy-armor.md"
+  },
+  {
+   "id": "destruction-arrow",
+   "name": "Destruction Arrow",
+   "kind": "ability",
+   "type": "Specialty Arrow",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "Destruction Arrow",
+    "repetitions": 1,
+    "raw": "\"Destruction Arrow\""
+   },
+   "materials": {
+    "text": "Arrow with red head cover labeled 'Destruction'.",
+    "kind": "arrow-cover",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "This arrow is Armor Destroying and Shield Destroying. Armor Destroying and Shield Destroying are applied after the normal effect of being hit with an arrow is applied.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/destruction-arrow.md"
+  },
+  {
+   "id": "dimensional-rift",
+   "name": "Dimensional Rift",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "The power of the aether consumes thee",
+    "repetitions": 3,
+    "raw": "\"The power of the aether consumes thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target Insubstantial player dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/dimensional-rift.md"
+  },
+  {
+   "id": "discordia",
+   "name": "Discordia",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Command",
+   "range": "Self",
+   "incantation": {
+    "text": "My discordant melodies shall stymie my foes",
+    "repetitions": 3,
+    "raw": "\"My discordant melodies shall stymie my foes\" x3"
+   },
+   "materials": {
+    "text": "Five red strips",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer may cast Break Concentration (m) by incanting \"`<Player>` thou art suppressed\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/discordia.md"
+  },
+  {
+   "id": "dispel-magic",
+   "name": "Dispel Magic",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "By my power I dispel thy magic",
+    "repetitions": 3,
+    "raw": "\"By my power I dispel thy magic\" x3"
+   },
+   "materials": null,
+   "effect": "All Enchantments on target are removed. Will always remove Enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments (except Sleight of Mind).",
+   "limitations": null,
+   "note": "Does not affect Invulnerable players.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 says it works regardless of the target's States, but N1 says it does not affect Invulnerable players (Invulnerable is a State); encoded N1 as the requirement target-not-invulnerable as the specific exception.",
+    "E2 'valid target' is not defined further."
+   ],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/dispel-magic.md"
+  },
+  {
+   "id": "dragged-below",
+   "name": "Dragged Below",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death comes for thee from below",
+    "repetitions": 3,
+    "raw": "\"Death comes for thee from below\" x3"
+   },
+   "materials": null,
+   "effect": "Target Stopped player dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/dragged-below.md"
+  },
+  {
+   "id": "elemental-barrage",
+   "name": "Elemental Barrage",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I am filled with the power of magic",
+    "repetitions": 1,
+    "raw": "\"I am filled with the power of magic\""
+   },
+   "materials": null,
+   "effect": "Caster may use Magic Balls they are currently carrying by declaring the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.",
+   "limitations": "This magic ends if the caster picks up any additional Magic Balls or begins casting any new Magical abilities.",
+   "note": "The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "'Currently carrying' could mean balls held at casting time only; balls picked up later end the effect anyway (L1)."
+   ],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/elemental-barrage.md"
+  },
+  {
+   "id": "empower",
+   "name": "Empower",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "I empower thee",
+    "repetitions": 1,
+    "raw": "\"I empower thee\""
+   },
+   "materials": null,
+   "effect": "Target player regains one use of any per-life ability they have expended.",
+   "limitations": "Does not function on Empower, Confidence, or Restoration.",
+   "note": "Does not allow a player to have more than their maximum uses of an ability.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 does not say who chooses which expended per-life ability regains a use (caster or target)."
+   ],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/empower.md"
+  },
+  {
+   "id": "enlightened-soul",
+   "name": "Enlightened Soul",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He) Self (Mk)",
+   "incantation": {
+    "text": "A distant magic has no hold upon thy now enlightened soul",
+    "repetitions": 3,
+    "raw": "\"A distant magic has no hold upon thy now enlightened soul\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.",
+   "limitations": "Affects beneficial as well as harmful Magical abilities.",
+   "note": "Does not affect (ex) abilities, abilities with a Range of Touch, nor abilities whose Range is greater than Touch but are used at a Range of Touch anyway.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/enlightened-soul.md"
+  },
+  {
+   "id": "entangle",
+   "name": "Entangle",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Subdual",
+   "range": null,
+   "incantation": {
+    "text": "The strength of earth is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The strength of earth is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Brown Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "brown"
+    ]
+   },
+   "effect": "Player struck is Stopped for 60 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 63,
+   "source_file": "rules/magic-and-abilities/entangle.md"
+  },
+  {
+   "id": "equipment-armor-1-point",
+   "name": "Equipment: Armor, 1 Point",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Your class maximum armor limit increases one additional point.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-armor-1-point.md"
+  },
+  {
+   "id": "equipment-shield-medium",
+   "name": "Equipment: Shield, Medium",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield up to a Medium shield (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-shield-medium.md"
+  },
+  {
+   "id": "equipment-shield-small",
+   "name": "Equipment: Shield, Small",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield a Small shield (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-shield-small.md"
+  },
+  {
+   "id": "equipment-weapon-great",
+   "name": "Equipment: Weapon, Great",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield one Great weapon at a time for each instance purchased (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-weapon-great.md"
+  },
+  {
+   "id": "equipment-weapon-hinged",
+   "name": "Equipment: Weapon, Hinged",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield one Hinged weapon at a time for each instance purchased (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-weapon-hinged.md"
+  },
+  {
+   "id": "equipment-weapon-long",
+   "name": "Equipment: Weapon, Long",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield one Long weapon at a time for each instance purchased (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-weapon-long.md"
+  },
+  {
+   "id": "equipment-weapon-short",
+   "name": "Equipment: Weapon, Short",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield one Short weapon at a time for each instance purchased (but may carry extras).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/equipment-weapon-short.md"
+  },
+  {
+   "id": "essence-graft",
+   "name": "Essence Graft",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with essence graft",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with essence graft\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer may wear up to three additional Enchantments. Essence Graft does not count towards the bearer's Enchantment limit.",
+   "limitations": "Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with itself or any other similar abilities.",
+   "note": "If Essence Graft is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L2 'any other similar abilities' is not defined (Attuned presumably; Evolution N1 says Evolution does work with Essence Graft)."
+   ],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/essence-graft.md"
+  },
+  {
+   "id": "evoker",
+   "name": "Evoker",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Elemental Barrage becomes Charge x10.",
+   "limitations": "May not purchase Verbals with a range of 20' or 50'.",
+   "note": "Elemental Barrage must still be purchased.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/evoker.md"
+  },
+  {
+   "id": "evolution",
+   "name": "Evolution",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": null,
+   "materials": null,
+   "effect": "May wear an additional Enchantment. Evolution does not count towards the bearer's Enchantment limit.",
+   "limitations": null,
+   "note": "This ability does work in conjunction with Attuned, Essence Graft, or Phoenix Tears so long as the other limitations of those Enchantments are followed.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the class page is used (Trait at 1st level). Duration recorded as permanent (Trait)."
+   ],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/evolution.md"
+  },
+  {
+   "id": "experienced",
+   "name": "Experienced",
+   "kind": "ability",
+   "type": "Trait",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "A single per-life Verbal purchased becomes Charge x5 in addition to the normal frequency OR a single per-refresh Verbal purchased becomes Charge x10 in addition to the normal frequency. This Verbal must be determined before the game begins and cannot be changed.",
+   "limitations": "Verbal must be 4th level or lower.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Max 2 per class: whether a second instance may pick the other option or another Verbal is not stated; each instance is read as its own single Verbal."
+   ],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/experienced.md"
+  },
+  {
+   "id": "extension",
+   "name": "Extension",
+   "kind": "ability",
+   "type": "Meta-Magic",
+   "school": "Neutral",
+   "range": null,
+   "incantation": {
+    "text": "Extension",
+    "repetitions": 1,
+    "raw": "\"Extension\""
+   },
+   "materials": null,
+   "effect": "Verbal becomes 50'. Only works on Verbals with a range of 20'.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/extension.md"
+  },
+  {
+   "id": "finger-of-death",
+   "name": "Finger of Death",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "I call upon death to smite thee",
+    "repetitions": 3,
+    "raw": "\"I call upon death to smite thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/finger-of-death.md"
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Flame",
+   "range": null,
+   "incantation": {
+    "text": "The flame of fire is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The flame of fire is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Red Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "This Magic Ball is Weapon Destroying, Armor Destroying, and Shield Destroying. Player hit dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "anti-paladin",
+     "archetype": "infernal"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 64,
+   "source_file": "rules/magic-and-abilities/fireball.md"
+  },
+  {
+   "id": "flame-blade",
+   "name": "Flame Blade",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Flame",
+   "range": "Self (Ap) Other (Dr)",
+   "incantation": {
+    "text": "The element of fire shall infuse thy weapons",
+    "repetitions": 3,
+    "raw": "\"The element of fire shall infuse thy weapons\" x3"
+   },
+   "materials": {
+    "text": "Red strip and white strip",
+    "kind": "strip",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "effect": "Bearer's wielded melee weapons are Armor Breaking and Shield Crushing. Bearer and their wielded weapons are Immune to Flame.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/flame-blade.md"
+  },
+  {
+   "id": "force-barrier",
+   "name": "Force Barrier",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I shall not be harmed",
+    "repetitions": 1,
+    "raw": "\"I shall not be harmed\""
+   },
+   "materials": null,
+   "effect": "Caster is Frozen for 10 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/force-barrier.md"
+  },
+  {
+   "id": "force-bolt",
+   "name": "Force Bolt",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "Forcebolt",
+    "repetitions": 3,
+    "raw": "\"Forcebolt\" x3"
+   },
+   "materials": {
+    "text": "Blue Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "blue"
+    ]
+   },
+   "effect": "This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "mystic"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/force-bolt.md"
+  },
+  {
+   "id": "gift-of-air",
+   "name": "Gift of Air",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I grant thee a gift of the air",
+    "repetitions": 3,
+    "raw": "\"I grant thee a gift of the air\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "The effects of any weapon or arrow which just struck the bearer are ignored, instead the bearer declares \"Gift of Air\" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Immediately after Gift of Air activates, bearer must choose one of the following:\n1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial.\n2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base\nMelee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.",
+   "limitations": "Bearer may not wield weapons or Shields.",
+   "note": "If the Insubstantial State is ended, the player is not required to continue returning to base. Bearer may end this Insubstantial State at any time by using the exit incantation for Insubstantial.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The text never says whether Gift of Air is removed (expended) after it activates; the negation is recorded as an instant effect but the Enchantment's end is unstated.",
+    "Contradiction: E5 says option 2 may not exit early, but N2 says the bearer may end this Insubstantial State at any time. Both encoded (restriction no-exit-early for option 2, termination exit-at-will citing N2).",
+    "E7 limits the exception to melee weapons; arrows or thrown weapons carrying those Special Effects appear to still trigger Gift of Air."
+   ],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/gift-of-air.md"
+  },
+  {
+   "id": "gift-of-earth",
+   "name": "Gift of Earth",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I grant thee a gift of the earth",
+    "repetitions": 3,
+    "raw": "\"I grant thee a gift of the earth\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer gains one point of Magic Armor and is affected as per Harden.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/gift-of-earth.md"
+  },
+  {
+   "id": "gift-of-fire",
+   "name": "Gift of Fire",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Flame",
+   "range": "Other",
+   "incantation": {
+    "text": "I grant thee a gift of the fire",
+    "repetitions": 3,
+    "raw": "\"I grant thee a gift of the fire\" x3"
+   },
+   "materials": {
+    "text": "Red strip and white strip",
+    "kind": "strip",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "effect": "Bearer gains Heat Weapon 1/Refresh Charge x3 (m) and is Immune to Flame.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The granted Heat Weapon has no Range given; presumably Heat Weapon's own range applies."
+   ],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/gift-of-fire.md"
+  },
+  {
+   "id": "gift-of-water",
+   "name": "Gift of Water",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "I grant thee a gift of the water",
+    "repetitions": 3,
+    "raw": "\"I grant thee a gift of the water\" x3"
+   },
+   "materials": {
+    "text": "White strip and yellow strip",
+    "kind": "strip",
+    "colors": [
+     "white",
+     "yellow"
+    ]
+   },
+   "effect": "Bearer gains one point of Magic Armor and Heal (Self) Unlimited (m).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/gift-of-water.md"
+  },
+  {
+   "id": "golem",
+   "name": "Golem",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "From earth and clay I form thee",
+    "repetitions": 3,
+    "raw": "\"From earth and clay I form thee\" x3"
+   },
+   "materials": {
+    "text": "White strip and yellow strip",
+    "kind": "strip",
+    "colors": [
+     "white",
+     "yellow"
+    ]
+   },
+   "effect": "Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as an Alternate Base. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn. Golem remains active while the bearer is dead.",
+   "limitations": "A caster may only have a single Golem Enchantment at a time and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.",
+   "note": "Greater Mend and Word of Mending will not remove a wound.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E3 does not say how many wounds or how often Mend removes one; recorded literally as one wound per Mend."
+   ],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/golem.md"
+  },
+  {
+   "id": "greater-harden",
+   "name": "Greater Harden",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self (Wa) Other (He)",
+   "incantation": {
+    "text": "I enchant thee with Greater Harden",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with Greater Harden\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Shields and weapons wielded by the bearer are affected as per Harden.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "warrior",
+     "archetype": "juggernaut"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/greater-harden.md"
+  },
+  {
+   "id": "greater-heal",
+   "name": "Greater Heal",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Touch",
+   "incantation": {
+    "text": "By the grace of the divine thou art healed",
+    "repetitions": 5,
+    "raw": "\"By the grace of the divine thou art healed\" x5"
+   },
+   "materials": null,
+   "effect": "All wounds are healed. Ignores the Cursed State.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/greater-heal.md"
+  },
+  {
+   "id": "greater-mend",
+   "name": "Greater Mend",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "Return this `<object name>` to its former glory",
+    "repetitions": 5,
+    "raw": "\"Return this `<object name>` to its former glory\" x5"
+   },
+   "materials": null,
+   "effect": "Will restore all armor points in one location, repair one armor point in each location, or repair a damaged or broken item.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "archer",
+     "archetype": "artificer"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 65,
+   "source_file": "rules/magic-and-abilities/greater-mend.md"
+  },
+  {
+   "id": "greater-release",
+   "name": "Greater Release",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "From all thine afflictions thou art released",
+    "repetitions": 2,
+    "raw": "\"From all thine afflictions thou art released\" x2"
+   },
+   "materials": null,
+   "effect": "All Ongoing Effects and States are removed from the target. The caster may choose to leave some States or Effects in place. Greater Release may target Dead players.",
+   "limitations": null,
+   "note": "When used to end a State or Ongoing Effect imposed by an ability with multiple effects, all other States and Ongoing Effects from the same source are also ended.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 says 'All ... States' without excepting Cursed (Release's L1 explicitly cannot remove Cursed); recorded bypass-cursed on the literal reading."
+   ],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/greater-release.md"
+  },
+  {
+   "id": "greater-resurrect",
+   "name": "Greater Resurrect",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Other",
+   "incantation": {
+    "text": "By the grace of the divine thou art resurrected",
+    "repetitions": 5,
+    "raw": "\"By the grace of the divine thou art resurrected\" x5"
+   },
+   "materials": null,
+   "effect": "Target willing dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.",
+   "limitations": null,
+   "note": "Enchantments on the player are retained.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/greater-resurrect.md"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).",
+   "limitations": "Lose all instances of Protection from Evil and Protection from Magic. May only have one instance of Imbue active at a time.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/guardian.md"
+  },
+  {
+   "id": "harden",
+   "name": "Harden",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He), Self (Wa)",
+   "incantation": {
+    "text": "I enchant thee with Harden",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with Harden\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer's wielded weapons or shield may only be destroyed or damaged by Magic Balls/Verbals which destroy objects e.g. Fireball or Pyrotechnics.",
+   "limitations": "Will only affect either the weapons or the shield of the bearer, not both.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 does not say who chooses between weapons and shield, or when."
+   ],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/harden.md"
+  },
+  {
+   "id": "harden-armor",
+   "name": "Harden Armor",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self (Wa), Other (Dr)",
+   "incantation": {
+    "text": "I enchant thee with harden armor",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with harden armor\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Armor Breaking strikes to the bearer's armor are treated as regular strikes.",
+   "limitations": "Does not apply to Magic Armor.",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "warrior",
+     "archetype": "juggernaut"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/harden-armor.md"
+  },
+  {
+   "id": "heal",
+   "name": "Heal",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Touch",
+   "incantation": {
+    "text": "The white light of healing hath healed thee.",
+    "repetitions": 5,
+    "raw": "\"The white light of healing hath healed thee.\" x5"
+   },
+   "materials": null,
+   "effect": "Target player heals a wound.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/heal.md"
+  },
+  {
+   "id": "heart-of-the-swarm",
+   "name": "Heart of the Swarm",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "Let all those who oppose the hive feel the wrath of the swarm",
+    "repetitions": 3,
+    "raw": "\"Let all those who oppose the hive feel the wrath of the swarm\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer is Stopped. Friendly players may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by declaring \"My life for the swarm.\" Friendly players may treat the caster as an Alternate Base.",
+   "limitations": "Players cannot respawn at the bearer if there are living enemy players or game objectives within 20' of the bearer.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E3 and E4 say 'caster' while E1, E2 and L1 say 'bearer'; treated as the same player (Self range)."
+   ],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/heart-of-the-swarm.md"
+  },
+  {
+   "id": "heat-weapon",
+   "name": "Heat Weapon",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Flame",
+   "range": "20'",
+   "incantation": {
+    "text": "I call upon flame to heat thy weapon",
+    "repetitions": 3,
+    "raw": "\"I call upon flame to heat thy weapon\" x3"
+   },
+   "materials": null,
+   "effect": "Target weapon may not be wielded for 30 seconds. Players who are Immune to Flame may continue to wield the weapon.",
+   "limitations": null,
+   "note": "The equipment, not the person, is the target of Heat Weapon. The equipment is the only thing required to be within range and visible for this ability to affect it.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 names players Immune to Flame; unclear whether other Flame protections (e.g. Resistance to Flame) also let the weapon be wielded."
+   ],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/heat-weapon.md"
+  },
+  {
+   "id": "hold-person",
+   "name": "Hold Person",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee to stop",
+    "repetitions": 3,
+    "raw": "\"I command thee to stop\" x3"
+   },
+   "materials": null,
+   "effect": "Target player becomes Stopped for 30 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/hold-person.md"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May wield Great weapons and Javelins. Pick one:\n- Hold Person becomes 1/Life Charge x3 (m).\n- Pinning Arrow becomes 2 Arrows / Unlimited (ex)",
+   "limitations": "May not wield shields. Lose all instances of Evolution and Release.",
+   "note": "Gain the benefit of an option only if that ability was chosen at level 4.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/hunter.md"
+  },
+  {
+   "id": "iceball",
+   "name": "Iceball",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Subdual",
+   "range": null,
+   "incantation": {
+    "text": "The strength of ice is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The strength of ice is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "White Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Player struck is Frozen for 60 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/iceball.md"
+  },
+  {
+   "id": "icy-blast",
+   "name": "Icy Blast",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power makes thee frozen",
+    "repetitions": 3,
+    "raw": "\"My power makes thee frozen\" x3"
+   },
+   "materials": null,
+   "effect": "Target player becomes Frozen for 30 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/icy-blast.md"
+  },
+  {
+   "id": "imbue",
+   "name": "Imbue",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Touch (Pa), Other (He)",
+   "incantation": {
+    "text": "This item shall neither bend nor break",
+    "repetitions": 3,
+    "raw": "\"This item shall neither bend nor break\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer chooses either shield or weapons. Wielded equipment of the chosen type cannot be destroyed nor damaged. Engulfing effects hitting wielded equipment of the chosen type are ignored.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "paladin",
+     "archetype": "guardian"
+    }
+   ],
+   "open_questions": [
+    "E1 does not say when the bearer chooses (at casting or later), or whether the choice can change."
+   ],
+   "printed_page": 66,
+   "source_file": "rules/magic-and-abilities/imbue.md"
+  },
+  {
+   "id": "immune-to-command",
+   "name": "Immune to Command",
+   "kind": "class-trait",
+   "type": "Trait",
+   "school": "Command",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "The bearing player or object is unaffected by abilities from a given School.",
+   "limitations": null,
+   "note": "Immunity granted as a Trait does not prevent players from making use of their own class abilities.\nUnless otherwise noted, Immunities do not extend beyond the player or object that has them.\nExample: A player with Immunity to Flame can still have their armor destroyed by a Fireball.\nIf a player is Immune to an effect which would remove a State or Ongoing Effect, the State/Ongoing Effect is not removed.\nExample: A player who is Immune to Sorcery cannot be Released from Frozen, as they cannot be affected by Release, a Sorcery School ability.\nPlayers with Immunities may still be targeted by abilities of the given School.\nExample: A player with Immunity to Flame can still be the target of Pyrotechnics which would still destroy their equipment (as Immunities do not extend to equipment unless noted).\nA target becoming Immune to the source of an Ongoing Effect or State while it is applied does not remove Ongoing Effects or States currently affecting the target.\nExample: If a player who is Stopped by Hold Person casts Song of Determination on themselves, that player remains Stopped.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The rule text is the generic Immune mechanic; its examples name Flame and Sorcery, not Command."
+   ],
+   "printed_page": null,
+   "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune"
+  },
+  {
+   "id": "immune-to-death",
+   "name": "Immune to Death",
+   "kind": "class-trait",
+   "type": "Trait",
+   "school": "Death",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "The bearing player or object is unaffected by abilities from a given School.",
+   "limitations": null,
+   "note": "Immunity granted as a Trait does not prevent players from making use of their own class abilities.\nUnless otherwise noted, Immunities do not extend beyond the player or object that has them.\nExample: A player with Immunity to Flame can still have their armor destroyed by a Fireball.\nIf a player is Immune to an effect which would remove a State or Ongoing Effect, the State/Ongoing Effect is not removed.\nExample: A player who is Immune to Sorcery cannot be Released from Frozen, as they cannot be affected by Release, a Sorcery School ability.\nPlayers with Immunities may still be targeted by abilities of the given School.\nExample: A player with Immunity to Flame can still be the target of Pyrotechnics which would still destroy their equipment (as Immunities do not extend to equipment unless noted).\nA target becoming Immune to the source of an Ongoing Effect or State while it is applied does not remove Ongoing Effects or States currently affecting the target.\nExample: If a player who is Stopped by Hold Person casts Song of Determination on themselves, that player remains Stopped.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The rule text is the generic Immune mechanic; examples name Flame and Sorcery, not Death."
+   ],
+   "printed_page": null,
+   "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune"
+  },
+  {
+   "id": "immune-to-flame",
+   "name": "Immune to Flame",
+   "kind": "class-trait",
+   "type": "Trait",
+   "school": "Flame",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "The bearing player or object is unaffected by abilities from a given School.",
+   "limitations": null,
+   "note": "Immunity granted as a Trait does not prevent players from making use of their own class abilities.\nUnless otherwise noted, Immunities do not extend beyond the player or object that has them.\nExample: A player with Immunity to Flame can still have their armor destroyed by a Fireball.\nIf a player is Immune to an effect which would remove a State or Ongoing Effect, the State/Ongoing Effect is not removed.\nExample: A player who is Immune to Sorcery cannot be Released from Frozen, as they cannot be affected by Release, a Sorcery School ability.\nPlayers with Immunities may still be targeted by abilities of the given School.\nExample: A player with Immunity to Flame can still be the target of Pyrotechnics which would still destroy their equipment (as Immunities do not extend to equipment unless noted).\nA target becoming Immune to the source of an Ongoing Effect or State while it is applied does not remove Ongoing Effects or States currently affecting the target.\nExample: If a player who is Stopped by Hold Person casts Song of Determination on themselves, that player remains Stopped.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": null,
+   "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune"
+  },
+  {
+   "id": "immune-to-subdual",
+   "name": "Immune to Subdual",
+   "kind": "class-trait",
+   "type": "Trait",
+   "school": "Subdual",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "The bearing player or object is unaffected by abilities from a given School.",
+   "limitations": null,
+   "note": "Immunity granted as a Trait does not prevent players from making use of their own class abilities.\nUnless otherwise noted, Immunities do not extend beyond the player or object that has them.\nExample: A player with Immunity to Flame can still have their armor destroyed by a Fireball.\nIf a player is Immune to an effect which would remove a State or Ongoing Effect, the State/Ongoing Effect is not removed.\nExample: A player who is Immune to Sorcery cannot be Released from Frozen, as they cannot be affected by Release, a Sorcery School ability.\nPlayers with Immunities may still be targeted by abilities of the given School.\nExample: A player with Immunity to Flame can still be the target of Pyrotechnics which would still destroy their equipment (as Immunities do not extend to equipment unless noted).\nA target becoming Immune to the source of an Ongoing Effect or State while it is applied does not remove Ongoing Effects or States currently affecting the target.\nExample: If a player who is Stopped by Hold Person casts Song of Determination on themselves, that player remains Stopped.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The rule text is the generic Immune mechanic; its examples name Flame and Sorcery, not Subdual."
+   ],
+   "printed_page": null,
+   "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune"
+  },
+  {
+   "id": "infernal",
+   "name": "Infernal",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Fireball 2 Balls / Unlimited (m). Flame Blade becomes (Self) 2/Refresh Charge x5.",
+   "limitations": "May not wield shields and lose all instances of Steal Life Essence.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 gives Flame Blade's new frequency without a (m)/(ex) tag; read as unchanged from the class entry (ex)."
+   ],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/infernal.md"
+  },
+  {
+   "id": "innate",
+   "name": "Innate",
+   "kind": "ability",
+   "type": "Meta-Magic",
+   "school": "Neutral",
+   "range": null,
+   "incantation": {
+    "text": "Innate",
+    "repetitions": 1,
+    "raw": "\"Innate\""
+   },
+   "materials": null,
+   "effect": "May be used to instantly Charge a single ability by stating its name.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 does not say whether the ability must be one with a Charge frequency, nor whether 'stating its name' is part of the incantation or a separate declaration."
+   ],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/innate.md"
+  },
+  {
+   "id": "inquisitor",
+   "name": "Inquisitor",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Sacred Blades (Self) 1/Life (ex)",
+   "limitations": "Lose all instances of Greater Resurrect.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/inquisitor.md"
+  },
+  {
+   "id": "insult",
+   "name": "Insult",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thy attention",
+    "repetitions": 3,
+    "raw": "\"I command thy attention\" x3"
+   },
+   "materials": null,
+   "effect": "Target is unable to attack or cast Magical abilities at anyone other than the caster or their carried equipment for 30 seconds, or until either party dies. If the target of Insult is attacked or has Magical abilities cast on them or their carried equipment by someone other than the caster, the target of Insult becomes able to choose to attack the offending party as well.",
+   "limitations": null,
+   "note": "The target may still charge and throw Magic Balls at the caster.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 lets the target 'attack' the offending party; it does not say whether the target may also cast Magical abilities at them. Encoded literally (attack only).",
+    "N1 'charge' may mean the Charge incantation or physically charging at the caster; referenced the charge mechanic.",
+    "E1 restricts only Magical abilities; Extraordinary abilities cast at others are not restricted, literally."
+   ],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/insult.md"
+  },
+  {
+   "id": "ironskin",
+   "name": "Ironskin",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with Ironskin",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with Ironskin\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is Immune to Flame and gains two points Magic Armor affected as per Ancestral Armor.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/ironskin.md"
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift). Replace Harden with Greater Harden (Self) (ex) at the same frequency.",
+   "limitations": "Lose all instances of Ancestral Armor and True Grit.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/juggernaut.md"
+  },
+  {
+   "id": "legend",
+   "name": "Legend",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Each Extension purchased gives double the uses. Example: 1/Life becomes 2/Life. Swift may not be purchased or used.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/legend.md"
+  },
+  {
+   "id": "lightning-bolt",
+   "name": "Lightning Bolt",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Flame",
+   "range": null,
+   "incantation": {
+    "text": "The flame of storms is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The flame of storms is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Yellow Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location. Player struck is Stopped for 60 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/lightning-bolt.md"
+  },
+  {
+   "id": "lost",
+   "name": "Lost",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "20'",
+   "incantation": {
+    "text": "I command thee to be lost",
+    "repetitions": 3,
+    "raw": "\"I command thee to be lost\" x3"
+   },
+   "materials": null,
+   "effect": "Target player becomes Insubstantial, must move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.",
+   "limitations": null,
+   "note": "If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/lost.md"
+  },
+  {
+   "id": "lycanthropy",
+   "name": "Lycanthropy",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with Lycanthropy",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with Lycanthropy\" x3"
+   },
+   "materials": {
+    "text": "White strip and red strip",
+    "kind": "strip",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "effect": "Bearer gains two points of magic armor. Bearer's wielded melee weapons are Shield Crushing. Bearer is Immune to Command.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/lycanthropy.md"
+  },
+  {
+   "id": "marauder",
+   "name": "Marauder",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Momentum Unlimited (ex) (Ambulant). Insult becomes 1/Life Charge x5 (m) (Ambulant).",
+   "limitations": "Maximum Armor becomes 4pts. May not wield Large shields. Ancestral Armor is no longer chargeable.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/marauder.md"
+  },
+  {
+   "id": "martyr",
+   "name": "Martyr",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Other",
+   "incantation": {
+    "text": "Thy burdens are mine to bear.",
+    "repetitions": 1,
+    "raw": "\"Thy burdens are mine to bear.\""
+   },
+   "materials": null,
+   "effect": "A single State is removed from target willing player. The caster gains the removed State with a new duration of 10 seconds.",
+   "limitations": "Cannot be cast while Cursed. Caster may not remove themselves from Insubstantial states gained this way.",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "paladin",
+     "archetype": "guardian"
+    }
+   ],
+   "open_questions": [
+    "E1 does not say who chooses which State is removed when the target has several; presumably the caster."
+   ],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/martyr.md"
+  },
+  {
+   "id": "mass-healing",
+   "name": "Mass Healing",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "Let the powers of healing flow through me",
+    "repetitions": 3,
+    "raw": "\"Let the powers of healing flow through me\" x3"
+   },
+   "materials": {
+    "text": "Five yellow strips",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Caster may Heal (m) a player at Touch by declaring \"I grant thee healing\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": "The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 ends with 'etc.': other incantation rules (e.g. the empty-hand requirement) presumably do not apply either, but the text does not list them."
+   ],
+   "printed_page": 67,
+   "source_file": "rules/magic-and-abilities/mass-healing.md"
+  },
+  {
+   "id": "medium",
+   "name": "Medium",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex). Abilities in the Spirit school become Charge x3.",
+   "limitations": "May not wear Armor nor wield Great weapons.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/medium.md"
+  },
+  {
+   "id": "mend",
+   "name": "Mend",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "I make this item whole again",
+    "repetitions": 5,
+    "raw": "\"I make this item whole again\" x5"
+   },
+   "materials": null,
+   "effect": "Destroyed or damaged item is repaired, or one point of armor in one location is repaired.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "scout",
+     "archetype": "apex"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/mend.md"
+  },
+  {
+   "id": "missile-block",
+   "name": "Missile Block",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": null,
+   "materials": null,
+   "effect": "Bearer may block projectiles, including Magic Balls, with their hands and with wielded melee or thrown weapons. Any projectile touched in this way is nullified.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/missile-block.md"
+  },
+  {
+   "id": "momentum",
+   "name": "Momentum",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "Momentum",
+    "repetitions": 1,
+    "raw": "\"Momentum\""
+   },
+   "materials": null,
+   "effect": "May be used to instantly Charge a single ability by stating its name.",
+   "limitations": "Kill Trigger",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "archer",
+     "archetype": "sniper"
+    },
+    {
+     "class": "barbarian",
+     "archetype": "berserker"
+    },
+    {
+     "class": "warrior",
+     "archetype": "marauder"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/momentum.md"
+  },
+  {
+   "id": "mystic",
+   "name": "Mystic",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
+   "limitations": "May not wield Heavy Thrown. Lose all instances of Resurrect.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/mystic.md"
+  },
+  {
+   "id": "naturalize-magic",
+   "name": "Naturalize Magic",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I shall restore the balance",
+    "repetitions": 3,
+    "raw": "\"I shall restore the balance\" x3"
+   },
+   "materials": {
+    "text": "Three red strips",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer may cast Dispel Magic (m) by incanting\"`<Player>` thou art dispelled\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 does not state the range of the Dispel Magic cast via strips; presumably Dispel Magic's own 20'."
+   ],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/naturalize-magic.md"
+  },
+  {
+   "id": "necromancer",
+   "name": "Necromancer",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "All abilities purchased in the Death School become Charge x3. Bearer may have a combined total of five Undead Minion Enchantments.",
+   "limitations": "Bearer may not purchase any abilities from the Protection School.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/necromancer.md"
+  },
+  {
+   "id": "persistent",
+   "name": "Persistent",
+   "kind": "ability",
+   "type": "Meta-Magic",
+   "school": "Neutral",
+   "range": null,
+   "incantation": {
+    "text": "Persistent",
+    "repetitions": 1,
+    "raw": "\"Persistent\""
+   },
+   "materials": null,
+   "effect": "Enchantment returns with the user after respawning until it has been otherwise removed.",
+   "limitations": null,
+   "note": "Persistent is a Meta-Magic; it must be used before another incantation, and affects the next ability cast by that same caster. Persistent does not retroactively make an enchantment already on a player Persistent. Persistent Enchantments with limited uses (Mass Healing, Corrosive Mist, etc.) will retain the number of uses they had remaining. Persistent Magic Armor behaves like normal armor: it will be repaired upon respawning or retain any prior damage if the bearer is returned to life by some other method, such as Resurrect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 says the Enchantment returns 'with the user'; read as whoever wears the Enchantment (which may be another player), not only the caster of Persistent."
+   ],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/persistent.md"
+  },
+  {
+   "id": "phase-arrow",
+   "name": "Phase Arrow",
+   "kind": "ability",
+   "type": "Specialty Arrow",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "Phase Arrow",
+    "repetitions": 1,
+    "raw": "\"Phase Arrow\""
+   },
+   "materials": {
+    "text": "Arrow with gray cover labeled 'Phase'.",
+    "kind": "arrow-cover",
+    "colors": [
+     "gray"
+    ]
+   },
+   "effect": "This arrow is Phasing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "archer",
+     "archetype": "artificer"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/phase-arrow.md"
+  },
+  {
+   "id": "phase-bolt",
+   "name": "Phase Bolt",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "The power of sorcery is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The power of sorcery is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Gray Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "gray"
+    ]
+   },
+   "effect": "This Magic Ball is Phasing, Weapon Destroying, and Armor Breaking. Player hit receives a wound to that hit location.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "mystic"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/phase-bolt.md"
+  },
+  {
+   "id": "phoenix-tears",
+   "name": "Phoenix Tears",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Spirit",
+   "range": "Self (Wa) Other (He)",
+   "incantation": {
+    "text": "May the tears of the phoenix wash over thee",
+    "repetitions": 3,
+    "raw": "\"May the tears of the phoenix wash over thee\" x3"
+   },
+   "materials": {
+    "text": "Two white strips",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer does not die as normal. When the bearer would otherwise die they instead remove all wounds and become Frozen for 30 seconds. If the bearer is still enchanted when the Frozen State elapses or is removed:\n1. Remove the Cursed state, if Cursed\n2. Repair all carried equipment.\n3. Remove all non-persistent enchantments other than Phoenix Tears.\n4. Remove a strip.\nAdditionally, Phoenix Tears allows the bearer to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.",
+   "limitations": "May not be worn with Attuned or Essence Graft.",
+   "note": "Phoenix Tears is removed when the last strip is removed If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.",
+   "granted_by_archetypes": [
+    {
+     "class": "warrior",
+     "archetype": "juggernaut"
+    }
+   ],
+   "open_questions": [
+    "N1 is two sentences run together in the source (missing period after 'removed'); segmentation treats them as one.",
+    "E10 vs N1: the extra Enchantment is kept after Phoenix Tears is removed, yet the bearer may then have to drop (m) Enchantments to meet the limit; unclear whether the kept extra one can be the one dropped."
+   ],
+   "printed_page": 68,
+   "source_file": "rules/magic-and-abilities/phoenix-tears.md"
+  },
+  {
+   "id": "pinning-arrow",
+   "name": "Pinning Arrow",
+   "kind": "ability",
+   "type": "Specialty Arrow",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "Pinning Arrow",
+    "repetitions": 1,
+    "raw": "\"Pinning Arrow\""
+   },
+   "materials": {
+    "text": "Arrow with yellow head cover labeled 'Pinning'.",
+    "kind": "arrow-cover",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "A player struck by this arrow is Stopped for 30 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "archer",
+     "archetype": "artificer"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/pinning-arrow.md"
+  },
+  {
+   "id": "planar-grounding",
+   "name": "Planar Grounding",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power closes the aether to thee",
+    "repetitions": 3,
+    "raw": "\"My power closes the aether to thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player has their Insubstantial State removed and may not become Insubstantial for 30 seconds. May be cast on players who are not currently Insubstantial.",
+   "limitations": null,
+   "note": "Planar Grounding causes Enchantments that automatically render their bearer Insubstantial, such as Gift of Air, to fail and be removed if they activate while Planar Grounding is in effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 'fail': does the rest of the failing Enchantment's activation (e.g. Gift of Air ignoring the triggering hit) also not happen? The plain reading is that the whole activation fails."
+   ],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/planar-grounding.md"
+  },
+  {
+   "id": "poison",
+   "name": "Poison",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Self (Ap, As), Other (Dr)",
+   "incantation": {
+    "text": "I coat these weapons with a deadly poison",
+    "repetitions": 2,
+    "raw": "\"I coat these weapons with a deadly poison\" x2"
+   },
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.",
+   "limitations": null,
+   "note": "If the target does not actually receive a wound, e.g. by a Resistance, Poison is not expended.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/poison.md"
+  },
+  {
+   "id": "poison-arrow",
+   "name": "Poison Arrow",
+   "kind": "ability",
+   "type": "Specialty Arrow",
+   "school": "Death",
+   "range": null,
+   "incantation": {
+    "text": "Poison Arrow",
+    "repetitions": 1,
+    "raw": "\"Poison Arrow\""
+   },
+   "materials": {
+    "text": "Arrow with green head cover labeled 'Poison'.",
+    "kind": "arrow-cover",
+    "colors": [
+     "green"
+    ]
+   },
+   "effect": "This arrow is Wounds Kill.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/poison-arrow.md"
+  },
+  {
+   "id": "poison-glands",
+   "name": "Poison Glands",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "Thou shalt secrete poison from thy venomous glands",
+    "repetitions": 3,
+    "raw": "\"Thou shalt secrete poison from thy venomous glands\" x3"
+   },
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer gains Poison (Self) 1/Refresh Charge x3 (ex).",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/poison-glands.md"
+  },
+  {
+   "id": "priest",
+   "name": "Priest",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Meta-Magic may only be used on Spirit abilities. All Meta-Magics purchased become 1/Life Charge x3. Heal costs zero points.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 sets the frequency to '1/Life Charge x3' rather than adding Charge x3; a Meta-Magic bought at a different frequency (for example 1/Refresh) could gain or lose uses. Recorded as charge-x3 with polarity neutral and the full frequency in the note."
+   ],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/priest.md"
+  },
+  {
+   "id": "protection-from-evil",
+   "name": "Protection from Evil",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "May the blessing of my god protect thee",
+    "repetitions": 3,
+    "raw": "\"May the blessing of my god protect thee\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is Immune to the Death School. This enchantment is Persistent and remains active while the bearer is dead.",
+   "limitations": "The caster may only have one instance of Protection from Evil active at a time",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/protection-from-evil.md"
+  },
+  {
+   "id": "protection-from-magic",
+   "name": "Protection from Magic",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other (He, Wi) Touch (Pa)",
+   "incantation": {
+    "text": "I enchant thee with protection from magic",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with protection from magic\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.",
+   "limitations": null,
+   "note": "This effect does not interact with other Enchantments worn by the bearer.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 read literally blocks beneficial Magical abilities too (healing, revival, other Magical Enchantments cast later); the text does not say 'hostile'.",
+    "N1 'does not interact with other Enchantments worn by the bearer' is read as: Enchantments already worn keep working and are not blocked; the text does not say whether new Magical Enchantments can be placed on the bearer."
+   ],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/protection-from-magic.md"
+  },
+  {
+   "id": "protection-from-projectiles",
+   "name": "Protection from Projectiles",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee with Protection from Projectiles",
+    "repetitions": 3,
+    "raw": "\"I enchant thee with Protection from Projectiles\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer.",
+   "limitations": null,
+   "note": "Equipment can still be affected by the above.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 'Equipment can still be affected by the above' is read as the bearer's own equipment (e.g. a shield hit by a Specialty Arrow); the text does not say whose equipment."
+   ],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/protection-from-projectiles.md"
+  },
+  {
+   "id": "pyrotechnics",
+   "name": "Pyrotechnics",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Flame",
+   "range": "50'",
+   "incantation": {
+    "text": "I call upon the element of flame to destroy thy belongings",
+    "repetitions": 3,
+    "raw": "\"I call upon the element of flame to destroy thy belongings\" x3"
+   },
+   "materials": null,
+   "effect": "All shields and weapons carried by the target player are destroyed.",
+   "limitations": "Only affects shields and weapons carried when the Verbal is completed.",
+   "note": "Pyrotechnics targets the player but affects their equipment. Immunities, resistances, and other protections will only protect the equipment from Pyrotechnics if they specifically extend to the equipment, such as Blessed Aura or Flame Blade. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Flame) do not extend to equipment and thus cannot protect from Pyrotechnics.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/pyrotechnics.md"
+  },
+  {
+   "id": "rage",
+   "name": "Rage",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I am filled with rage!",
+    "repetitions": 1,
+    "raw": "\"I am filled with rage!\""
+   },
+   "materials": null,
+   "effect": "Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'. Failure to count or starting an Incantation ends the effect.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 69,
+   "source_file": "rules/magic-and-abilities/rage.md"
+  },
+  {
+   "id": "raider",
+   "name": "Raider",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Gain Bear Strength (Self) 1/Life (ex). Look the Part becomes an additional use of Brutal Strike.",
+   "limitations": "Lose all instances of Rage.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/raider.md"
+  },
+  {
+   "id": "raise-dead",
+   "name": "Raise Dead",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "Touch",
+   "incantation": {
+    "text": "Rise and fight again",
+    "repetitions": 5,
+    "raw": "\"Rise and fight again\" x5"
+   },
+   "materials": null,
+   "effect": "Target willing dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Subject after revival is a living player; 'dead-target' used for all effects because the ability targets a dead player."
+   ],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/raise-dead.md"
+  },
+  {
+   "id": "ranger",
+   "name": "Ranger",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May use Bows. The cost of all available Equipment is reduced to zero points. Enchantment costs are doubled.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/ranger.md"
+  },
+  {
+   "id": "ravage",
+   "name": "Ravage",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death shall make thee fragile",
+    "repetitions": 3,
+    "raw": "\"Death shall make thee fragile\" x3"
+   },
+   "materials": null,
+   "effect": "Target player is Fragile.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The Fragile State has no stated duration; left as until-removed (States end on death)."
+   ],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/ravage.md"
+  },
+  {
+   "id": "regeneration",
+   "name": "Regeneration",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Spirit",
+   "range": "Other",
+   "incantation": {
+    "text": "I grant thee the power of regeneration",
+    "repetitions": 3,
+    "raw": "\"I grant thee the power of regeneration\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer gains Heal (Self) Unlimited (m) (Swift).",
+   "limitations": "The Heal granted by Regeneration may not be used within 10' of a living enemy.",
+   "note": "Bearer must state Swift normally.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/regeneration.md"
+  },
+  {
+   "id": "release",
+   "name": "Release",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "From thy bindings thou art released",
+    "repetitions": 5,
+    "raw": "\"From thy bindings thou art released\" x5"
+   },
+   "materials": null,
+   "effect": "A single Ongoing Effect or State is removed from the target. Casters choice.",
+   "limitations": "Cannot remove Cursed. When used to end a State or Ongoing Effect imposed by an ability with multiple effects, all other States and Ongoing Effects from the same source are also ended.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 says Release cannot remove Cursed, but L2 says all other States from the same source also end; the text does not say whether a Cursed imposed by the same multi-effect ability (e.g. Raise Dead's Cursed with its Suppressed) ends too."
+   ],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/release.md"
+  },
+  {
+   "id": "reload",
+   "name": "Reload",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload.",
+    "repetitions": 3,
+    "raw": "\"I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload.\" x3"
+   },
+   "materials": null,
+   "effect": "Caster becomes Invulnerable and may move about the field retrieving their arrows. Caster may remove their Invulnerable State in the location they started or at base by declaring, \"I return with a full quiver\" x3.",
+   "limitations": "Must stay at least 10' away from combat at all times.",
+   "note": "A player may not exit Reload at an Alternate Base. May ask reeve for assistance in retrieving arrows that are within 10' of other players.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/reload.md"
+  },
+  {
+   "id": "restoration",
+   "name": "Restoration",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "I restore thee to thy full potency",
+    "repetitions": 1,
+    "raw": "\"I restore thee to thy full potency\""
+   },
+   "materials": null,
+   "effect": "Target player has all uses of their per-life abilities restored.",
+   "limitations": "Does not function on Empower, Confidence, or Restoration.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/restoration.md"
+  },
+  {
+   "id": "resurrect",
+   "name": "Resurrect",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Other",
+   "incantation": {
+    "text": "Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee.",
+    "repetitions": 1,
+    "raw": "\"Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee.\""
+   },
+   "materials": null,
+   "effect": "Target willing dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/resurrect.md"
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Regain a use of Coup de Grace upon killing an enemy with a thrown weapon.",
+   "limitations": "May not wield Bows nor Long weapons.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/rogue.md"
+  },
+  {
+   "id": "sacred-blades",
+   "name": "Sacred Blades",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I sanctify these weapons to smite the wicked",
+    "repetitions": 2,
+    "raw": "\"I sanctify these weapons to smite the wicked\" x2"
+   },
+   "materials": {
+    "text": "White strip and Red strip",
+    "kind": "strip",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "effect": "Bearer's wielded weapons are affected as per Harden. Bearer's wielded melee weapons and any special effects delivered by them ignore magic armor and resistances that prevent wounds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "paladin",
+     "archetype": "inquisitor"
+    }
+   ],
+   "open_questions": [
+    "E1 applies Harden to all 'wielded weapons' while E2 limits the bypass to melee weapons; the text does not say whether thrown weapons are Hardened too (plainer reading: yes)."
+   ],
+   "printed_page": 70,
+   "source_file": "rules/magic-and-abilities/sacred-blades.md"
+  },
+  {
+   "id": "sanctuary",
+   "name": "Sanctuary",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "Sanctuary",
+    "repetitions": 1,
+    "raw": "\"Sanctuary\""
+   },
+   "materials": null,
+   "effect": "Caster and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant \"sanctuary\". Caster may end Sanctuary at any time by ceasing to chant and declaring \"No longer in sanctuary\".",
+   "limitations": "Caster may not come within 20' of an unfriendly base, interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. If the caster voluntarily carries or touches a weapon in any fashion (other than blocking) at any point during Sanctuary, they may only voluntarily end Sanctuary at base and must continue chanting until there.",
+   "note": "The exit declaration must be audible out to 20 feet.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "'Hostile actions originating from within 20'' is undefined (abilities and attacks alike, presumably)."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/sanctuary.md"
+  },
+  {
+   "id": "scavenge",
+   "name": "Scavenge",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "Scavenge",
+    "repetitions": 1,
+    "raw": "\"Scavenge\""
+   },
+   "materials": null,
+   "effect": "A destroyed or damaged item carried by the caster is repaired, or one point of armor in one of the caster's hit locations is repaired.",
+   "limitations": "Kill Trigger.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/scavenge.md"
+  },
+  {
+   "id": "sever-spirit",
+   "name": "Sever Spirit",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "20'",
+   "incantation": {
+    "text": "The spirits lay a curse on thee.",
+    "repetitions": 3,
+    "raw": "\"The spirits lay a curse on thee.\" x3"
+   },
+   "materials": null,
+   "effect": "Target dead player is Cursed. Any Enchantments on the player are removed. Will always remove enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments.",
+   "limitations": "Target must be dead when the caster begins the Incantation.",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "medium"
+    }
+   ],
+   "open_questions": [
+    "E3's 'regardless of ...' guarantee is stated only for removing Enchantments, not for the Curse; the bypass properties are noted as applying to the removal only."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/sever-spirit.md"
+  },
+  {
+   "id": "shadow-step",
+   "name": "Shadow Step",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": {
+    "text": "I step into the shadows",
+    "repetitions": 1,
+    "raw": "\"I step into the shadows\""
+   },
+   "materials": null,
+   "effect": "Caster becomes Insubstantial. Shadow Step may be cast while moving.",
+   "limitations": null,
+   "note": "Caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "No duration or movement allowance is stated: the caster stays Insubstantial in place until they exit or the State is removed."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/shadow-step.md"
+  },
+  {
+   "id": "shake-it-off",
+   "name": "Shake It Off",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "I shall overcome",
+    "repetitions": 1,
+    "raw": "\"I shall overcome\""
+   },
+   "materials": null,
+   "effect": "10 seconds after casting Shake It Off the caster may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the caster is alive, even while the caster would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.",
+   "limitations": null,
+   "note": "Immunity to Shake It Off only matters when the ability is cast, not after 10 seconds.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "'Any number of States' literally includes Cursed, but Shake It Off is Spirit and a Cursed caster is Immune to Spirit when casting (N1: immunity matters at cast time); bypass-cursed was not recorded."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/shake-it-off.md"
+  },
+  {
+   "id": "shatter",
+   "name": "Shatter",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power shatters thy body",
+    "repetitions": 3,
+    "raw": "\"My power shatters thy body\" x3"
+   },
+   "materials": null,
+   "effect": "Target Frozen player dies.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/shatter.md"
+  },
+  {
+   "id": "shatter-weapon",
+   "name": "Shatter Weapon",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power destroys thy weapon",
+    "repetitions": 3,
+    "raw": "\"My power destroys thy weapon\" x3"
+   },
+   "materials": null,
+   "effect": "Target weapon is destroyed.",
+   "limitations": null,
+   "note": "The equipment, not the person, is the target of Shatter Weapon. The equipment is the only thing required to be within range and visible for this ability to affect it.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "The text does not say whether protections on the wielder (Immunities, Enchantments) protect the targeted weapon; since the weapon, not the person, is the target, the plainer reading is that the wielder's personal protections do not apply."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/shatter-weapon.md"
+  },
+  {
+   "id": "shove",
+   "name": "Shove",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power shoves thee",
+    "repetitions": 3,
+    "raw": "\"My power shoves thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player is moved back 20' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.",
+   "limitations": null,
+   "note": "This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 says Shove works on Stunned players while N2 ends it when the target becomes Stunned; read as: already Stunned when cast is moved, becoming Stunned during the movement ends it."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/shove.md"
+  },
+  {
+   "id": "silver-tongue",
+   "name": "Silver Tongue",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "My power quickens thine",
+    "repetitions": 3,
+    "raw": "\"My power quickens thine\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer gains Swift 1/Refresh Charge x3 (m). Other sources of Swift may not be utilized while Silver Tongue is worn.",
+   "limitations": null,
+   "note": "Does not use up any purchased instances of Swift.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/silver-tongue.md"
+  },
+  {
+   "id": "sleight-of-mind",
+   "name": "Sleight of Mind",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other",
+   "incantation": {
+    "text": "May thy power remain",
+    "repetitions": 3,
+    "raw": "\"May thy power remain\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Enchantments worn by the bearer, other than Sleight of Mind, are not removed by Dispel Magic or similar abilities. Does not count towards the bearer's Enchantment Limit.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "scout",
+     "archetype": "apex"
+    }
+   ],
+   "open_questions": [
+    "'Similar abilities' is undefined; presumably other Enchantment-removing abilities (e.g. Naturalize Magic's Dispel Magic), but the text does not list them."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/sleight-of-mind.md"
+  },
+  {
+   "id": "snaring-vines",
+   "name": "Snaring Vines",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Command",
+   "range": "Self",
+   "incantation": {
+    "text": "The hands of the earth rise to thy bidding",
+    "repetitions": 3,
+    "raw": "\"The hands of the earth rise to thy bidding\" x3"
+   },
+   "materials": {
+    "text": "Three red strips",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer may cast Hold Person (m) by incanting \"`<Player>` stop at my command\" and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/snaring-vines.md"
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow / Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the Part becomes Mend 1/Life (ex).",
+   "limitations": "May not fire normal arrows.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 sets each Specialty Arrow's frequency to 1 Arrow / Life Charge x3; whether that is more or fewer uses depends on the class frequency, so polarity is neutral."
+   ],
+   "printed_page": 71,
+   "source_file": "rules/magic-and-abilities/sniper.md"
+  },
+  {
+   "id": "song-of-battle",
+   "name": "Song of Battle",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing of my legendary prowess",
+    "repetitions": 1,
+    "raw": "\"I sing of my legendary prowess\""
+   },
+   "materials": null,
+   "effect": "Bearer's wielded melee weapons are Armor Breaking. Bearer must Chant \"Song of Battle\" or sing a song regarding their martial prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-battle.md"
+  },
+  {
+   "id": "song-of-deflection",
+   "name": "Song of Deflection",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing of my nimble acrobatics",
+    "repetitions": 1,
+    "raw": "\"I sing of my nimble acrobatics\""
+   },
+   "materials": null,
+   "effect": "Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer. Bearer must Chant \"Song of Deflection\" or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": null,
+   "note": "Equipment can still be affected by the above.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 'Equipment can still be affected by the above' is read as the bearer's own equipment; the text does not say whose equipment."
+   ],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-deflection.md"
+  },
+  {
+   "id": "song-of-determination",
+   "name": "Song of Determination",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing of my unwavering determination",
+    "repetitions": 1,
+    "raw": "\"I sing of my unwavering determination\""
+   },
+   "materials": null,
+   "effect": "Bearer is Immune to Command. Bearer must Chant \"Song of Determination\" or sing a song regarding their determination. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-determination.md"
+  },
+  {
+   "id": "song-of-freedom",
+   "name": "Song of Freedom",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing of my unquenchable wanderlust",
+    "repetitions": 1,
+    "raw": "\"I sing of my unquenchable wanderlust\""
+   },
+   "materials": null,
+   "effect": "Bearer cannot receive the States Stopped, Frozen, or Insubstantial unless caused by the bearer or other enchantments they carry. Bearer must Chant \"Song of Freedom\" or sing a song of roving or rambling. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 says 'cannot receive': read as prevention of new States only; the text does not say whether a State already held when the song starts is removed."
+   ],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-freedom.md"
+  },
+  {
+   "id": "song-of-interference",
+   "name": "Song of Interference",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing a song of dark magic thwarted",
+    "repetitions": 1,
+    "raw": "\"I sing a song of dark magic thwarted\""
+   },
+   "materials": null,
+   "effect": "As per Enlightened Soul. Bearer must Chant \"Song of Interference\" or sing a song about defeating/resisting the forces of magic. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-interference.md"
+  },
+  {
+   "id": "song-of-power",
+   "name": "Song of Power",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing to inspire my comrades-in-arms",
+    "repetitions": 1,
+    "raw": "\"I sing to inspire my comrades-in-arms\""
+   },
+   "materials": null,
+   "effect": "Friendly players within 20' of the bearer have their Charge Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant \"Song of Power\" or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": "Players can only benefit from one instance of Song of Power at a time. Song of Power ends if the bearer moves from their starting location.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 'friendly players within 20' of the bearer': the text does not say whether the bearer counts as one of them."
+   ],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-power.md"
+  },
+  {
+   "id": "song-of-survival",
+   "name": "Song of Survival",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing of my numerous close calls",
+    "repetitions": 1,
+    "raw": "\"I sing of my numerous close calls\""
+   },
+   "materials": null,
+   "effect": "When the bearer would otherwise die, they instead declare \"Song of Survival\" and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Immediately after Song of Survival activates, bearer must choose one of the following:\n1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial.\n2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base.\nBearer must Chant \"Song of Survival\" or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+   "limitations": "Once Song of Survival has activated to protect the bearer it may not be cast nor activated again on the same life.",
+   "note": "Bearer may end the Insubstantial State caused by Song of Survival at any time with the standard incantation. If the Insubstantial State is ended by any means before reaching the base, the rest of the effect is ended as well.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N1 lets the bearer end the Insubstantial State at any time, but E6 says option 2 may not exit early.",
+    "E2 says 'The caster' while the rest says 'bearer'; same person (Self range)."
+   ],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-survival.md"
+  },
+  {
+   "id": "song-of-visit",
+   "name": "Song of Visit",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I sing to entertain friend and foe",
+    "repetitions": 3,
+    "raw": "\"I sing to entertain friend and foe\" x3"
+   },
+   "materials": null,
+   "effect": "Bearer is Stopped and Invulnerable. Bearer must Chant \"Song of Visit\" or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. Immediately when Song of Visit is removed, the bearer becomes Invulnerable and must move directly to their base as a Forced Movement effect. Upon arrival, bearer must declare \"I return from my visit,\" at which point the Invulnerable state is removed and the Forced Movement effect ends.",
+   "limitations": "Bearer may not impede play.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E4 'when Song of Visit is removed' is read as any removal (Chant stopping, Dispel Magic or similar).",
+    "L1 'Bearer may not impede play' is encoded for while the song is worn; the text does not say whether it also binds the Invulnerable return to base."
+   ],
+   "printed_page": 72,
+   "source_file": "rules/magic-and-abilities/song-of-visit.md"
+  },
+  {
+   "id": "sphere-of-annihilation",
+   "name": "Sphere of Annihilation",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "The power of void is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The power of void is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Black Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "black"
+    ]
+   },
+   "effect": "This Magic Ball is Weapon Destroying, Shield Destroying, and ignores armor and Enchantments. Player hit dies and is Cursed.",
+   "limitations": null,
+   "note": "Because Sphere of Annihilation ignores Enchantments, a player enchanted with Phoenix Tears would remain dead after being killed, and an Imbued Shield would still be destroyed.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "'Ignores armor' does not say whether Magic Armor from a Trait (not an Enchantment) is ignored; bypass-magic-armor was not recorded."
+   ],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/sphere-of-annihilation.md"
+  },
+  {
+   "id": "spy",
+   "name": "Spy",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Blink and Shadow Step become Charge x3 (ex).",
+   "limitations": "May not wear Armor.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "'(ex)' in E1 may just restate that the abilities are Extraordinary or may change them to Extraordinary; recorded in the change text as written."
+   ],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/spy.md"
+  },
+  {
+   "id": "steal-life-essence",
+   "name": "Steal Life Essence",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "Touch",
+   "incantation": {
+    "text": "Steal life",
+    "repetitions": 1,
+    "raw": "\"Steal life\""
+   },
+   "materials": null,
+   "effect": "Target dead player is Cursed. Caster may heal a wound or instantly Charge an ability.",
+   "limitations": "Does not work on Cursed players.",
+   "note": "Caster will always benefit if successfully cast on a valid target, regardless of the caster's Traits, States, Immunities, Ongoing Effects, or Enchantments. In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Beneficiary set to 'enemy' (cast on an enemy corpse, per convention 20) although the payoff is to the caster; E1 does not literally restrict the target to enemies."
+   ],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/steal-life-essence.md"
+  },
+  {
+   "id": "stoneform",
+   "name": "Stoneform",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Protection",
+   "range": "Self",
+   "incantation": {
+    "text": "I take the form of stone",
+    "repetitions": 1,
+    "raw": "\"I take the form of stone\""
+   },
+   "materials": null,
+   "effect": "Caster is Frozen. May end this State at any time by saying \"The earth release me\" x2.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 lets a Frozen caster speak the release phrase although Frozen prevents speaking; read as a specific exception. The text does not say whether the phrase is an incantation (stopped by Suppressed) or a declaration."
+   ],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/stoneform.md"
+  },
+  {
+   "id": "stoneskin",
+   "name": "Stoneskin",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "May nature protect thee from all forms of attack",
+    "repetitions": 3,
+    "raw": "\"May nature protect thee from all forms of attack\" x3"
+   },
+   "materials": {
+    "text": "White strip",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer gains 2 points of Magic Armor affected as per Ancestral Armor.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/stoneskin.md"
+  },
+  {
+   "id": "stun",
+   "name": "Stun",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "By the power of white light I stun thee",
+    "repetitions": 3,
+    "raw": "\"By the power of white light I stun thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player is Stunned for 30 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/stun.md"
+  },
+  {
+   "id": "summon-dead",
+   "name": "Summon Dead",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "50'",
+   "incantation": {
+    "text": "I summon thy corpse",
+    "repetitions": 5,
+    "raw": "\"I summon thy corpse\" x5"
+   },
+   "materials": null,
+   "effect": "Target willing dead player must go directly to the caster. Upon reaching the caster, Summon Dead immediately ends. Wherever the player is when Summon Dead ends is treated as where the player died.",
+   "limitations": "May be used on a dead player who has not moved more than 5' from where they died or who is at their respawn.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E3 says 'when Summon Dead ends', which may include ending other than by arrival (for example if the caster dies or the movement is interrupted); timing on-arrival used as the only end the text states."
+   ],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/summon-dead.md"
+  },
+  {
+   "id": "summoner",
+   "name": "Summoner",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Each Enchantment purchased gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+   "limitations": "May not purchase Verbals with a range of 20' or 50'. May not purchase equipment beyond 2nd level.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/summoner.md"
+  },
+  {
+   "id": "suppress-aura",
+   "name": "Suppress Aura",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Command",
+   "range": "50'",
+   "incantation": {
+    "text": "I command thee powerless",
+    "repetitions": 3,
+    "raw": "\"I command thee powerless\" x3"
+   },
+   "materials": null,
+   "effect": "Target is Suppressed for 30 seconds.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/suppress-aura.md"
+  },
+  {
+   "id": "suppression-arrow",
+   "name": "Suppression Arrow",
+   "kind": "ability",
+   "type": "Specialty Arrow",
+   "school": "Sorcery",
+   "range": null,
+   "incantation": {
+    "text": "Suppression Arrow",
+    "repetitions": 1,
+    "raw": "\"Suppression Arrow\""
+   },
+   "materials": {
+    "text": "Arrow with purple head cover labeled 'Suppression'.",
+    "kind": "arrow-cover",
+    "colors": [
+     "purple"
+    ]
+   },
+   "effect": "A player struck by this arrow is Suppressed for 30 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "archer",
+     "archetype": "artificer"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/suppression-arrow.md"
+  },
+  {
+   "id": "suppression-bolt",
+   "name": "Suppression Bolt",
+   "kind": "ability",
+   "type": "Magic Ball",
+   "school": "Subdual",
+   "range": null,
+   "incantation": {
+    "text": "The strength of suppression is mine to evoke",
+    "repetitions": 3,
+    "raw": "\"The strength of suppression is mine to evoke\" x3"
+   },
+   "materials": {
+    "text": "Purple Magic Ball",
+    "kind": "magic-ball",
+    "colors": [
+     "purple"
+    ]
+   },
+   "effect": "Player struck is Suppressed for 60 seconds. Engulfing.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "mystic"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/suppression-bolt.md"
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "kind": "ability",
+   "type": "Meta-Magic",
+   "school": "Neutral",
+   "range": null,
+   "incantation": {
+    "text": "Swift",
+    "repetitions": 1,
+    "raw": "\"Swift\""
+   },
+   "materials": null,
+   "effect": "Abilities require only a single iteration of the incantation. For multi-line Incantations use the last line.",
+   "limitations": "May only be used on abilities at a range of Touch, Other, Self, or on Magic Balls. May not be used on the Charge Incantation.",
+   "note": null,
+   "granted_by_archetypes": [
+    {
+     "class": "monk",
+     "archetype": "medium"
+    }
+   ],
+   "open_questions": [],
+   "printed_page": 73,
+   "source_file": "rules/magic-and-abilities/swift.md"
+  },
+  {
+   "id": "teleport",
+   "name": "Teleport",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "I travel through the aether",
+    "repetitions": 5,
+    "raw": "\"I travel through the aether\" x5"
+   },
+   "materials": null,
+   "effect": "Target willing player becomes Insubstantial and moves directly to a chosen location chosen by the caster at the time of casting. This must be a fixed location (not relative to a player or to a moveable object). Upon arrival, they must immediately end the effect as per Insubstantial.",
+   "limitations": null,
+   "note": "If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "N2 lets a self-cast Teleport be ended early; the text does not say whether another player who was Teleported may end it before arrival (the general Insubstantial rule would require them to end it as per Teleport, i.e. on arrival)."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/teleport.md"
+  },
+  {
+   "id": "terror",
+   "name": "Terror",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death makes thee terrified",
+    "repetitions": 3,
+    "raw": "\"Death makes thee terrified\" x3"
+   },
+   "materials": null,
+   "effect": "Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.",
+   "limitations": null,
+   "note": "If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E1 blocks only Magical abilities cast at the caster; Extraordinary abilities are not restricted, literally."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/terror.md"
+  },
+  {
+   "id": "throw",
+   "name": "Throw",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "My power throws thee",
+    "repetitions": 3,
+    "raw": "\"My power throws thee\" x3"
+   },
+   "materials": null,
+   "effect": "Target player is moved back 50' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.",
+   "limitations": null,
+   "note": "This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 says Throw works on Stunned players while N2 ends it when the target becomes Stunned; read as: already Stunned when cast is moved, becoming Stunned during the movement ends it."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/throw.md"
+  },
+  {
+   "id": "toxic-blades",
+   "name": "Toxic Blades",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "I enchant thee to slay all foes",
+    "repetitions": 3,
+    "raw": "\"I enchant thee to slay all foes\" x3"
+   },
+   "materials": {
+    "text": "Red strip",
+    "kind": "strip",
+    "colors": [
+     "red"
+    ]
+   },
+   "effect": "Bearer's wielded melee weapons are Wounds Kill.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/toxic-blades.md"
+  },
+  {
+   "id": "tracking",
+   "name": "Tracking",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "20'",
+   "incantation": {
+    "text": "Tracking",
+    "repetitions": 3,
+    "raw": "\"Tracking\" x3"
+   },
+   "materials": null,
+   "effect": "Target Insubstantial player immediately has their Insubstantial effect ended.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "Polarity is 'harm' for the usual use against an enemy; Tracking could also free an ally from an unwanted Insubstantial State."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/tracking.md"
+  },
+  {
+   "id": "trickery",
+   "name": "Trickery",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Self",
+   "incantation": null,
+   "materials": null,
+   "effect": "Bearer may cast Blink, Shadow Step, and Teleport on themselves while they are already Insubstantial, provided that they were the cause of the initial Insubstantial State and entered it voluntarily. Doing so removes the original Insubstantial effect.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "rules/magic-and-abilities/trickery.md gives Type Enchantment, but rules/classes/assassin.md lists 'Trickery (T)' at 1st level, 'Granted as a Trait'; duration recorded as permanent."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/trickery.md"
+  },
+  {
+   "id": "troll-blood",
+   "name": "Troll Blood",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Protection",
+   "range": "Other",
+   "incantation": {
+    "text": "The blood of the trolls sustains thee",
+    "repetitions": 3,
+    "raw": "\"The blood of the trolls sustains thee\" x3"
+   },
+   "materials": {
+    "text": "Three white strips",
+    "kind": "strip",
+    "colors": [
+     "white"
+    ]
+   },
+   "effect": "Bearer does not die as normal. When the bearer would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.",
+   "limitations": null,
+   "note": "Troll Blood is removed when the last strip is removed.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/troll-blood.md"
+  },
+  {
+   "id": "true-grit",
+   "name": "True Grit",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Spirit",
+   "range": "Self",
+   "incantation": {
+    "text": "The wicked flee when I pursue",
+    "repetitions": 1,
+    "raw": "\"The wicked flee when I pursue\" immediately after dying"
+   },
+   "materials": null,
+   "effect": "Caster returns to life with their wounds healed and is immediately Frozen for 30 seconds.",
+   "limitations": null,
+   "note": "Enchantments on the caster are retained.",
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/true-grit.md"
+  },
+  {
+   "id": "undead-minion",
+   "name": "Undead Minion",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "Cheat thy death and arise, my undead minion!",
+    "repetitions": 5,
+    "raw": "\"Cheat thy death and arise, my undead minion!\" x5"
+   },
+   "materials": {
+    "text": "Yellow strip",
+    "kind": "strip",
+    "colors": [
+     "yellow"
+    ]
+   },
+   "effect": "Bearer is Cursed and cannot Respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) which can only be cast with the bearer as the target, and ignores the requirement for the bearer to have not moved from where they died. Bearer may treat the caster as an Alternate Base. This enchantment is Persistent, and remains active while the bearer is dead.",
+   "limitations": "The caster may not have more than three Undead Minion Enchantments and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 grants Raise Dead '(Unlimited)' without a range; presumably Raise Dead's own Touch range applies."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/undead-minion.md"
+  },
+  {
+   "id": "vampirism",
+   "name": "Vampirism",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Death",
+   "range": "Other",
+   "incantation": {
+    "text": "Thy hunger can never be sated",
+    "repetitions": 3,
+    "raw": "\"Thy hunger can never be sated\" x3"
+   },
+   "materials": {
+    "text": "Yellow strip and white strip",
+    "kind": "strip",
+    "colors": [
+     "white",
+     "yellow"
+    ]
+   },
+   "effect": "Bearer gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.",
+   "limitations": null,
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "E2 says 'Bearer's Adrenaline ability' generally; unclear whether it covers only the granted Adrenaline or also an Adrenaline the bearer has from another source. Encoded as applying to the bearer's Adrenaline."
+   ],
+   "printed_page": 74,
+   "source_file": "rules/magic-and-abilities/vampirism.md"
+  },
+  {
+   "id": "void-touched",
+   "name": "Void Touched",
+   "kind": "ability",
+   "type": "Enchantment",
+   "school": "Sorcery",
+   "range": "Other (Wi) Self (Ap)",
+   "incantation": {
+    "text": "Embrace the old ones and surrender thyself",
+    "repetitions": 3,
+    "raw": "\"Embrace the old ones and surrender thyself \" x3"
+   },
+   "materials": {
+    "text": "Red strip and white strip",
+    "kind": "strip",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "effect": "Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. Bearer is Cursed.",
+   "limitations": null,
+   "note": "This effect does not interact with other Enchantments worn by the bearer.",
+   "granted_by_archetypes": [
+    {
+     "class": "anti-paladin",
+     "archetype": "corruptor"
+    }
+   ],
+   "open_questions": [
+    "N1 'This effect does not interact with other Enchantments worn by the bearer' does not say which effect; read as the unaffected-by-Sorcery/Spirit/Death clause (so e.g. Sorcery or Spirit Enchantments already worn keep working)."
+   ],
+   "printed_page": 75,
+   "source_file": "rules/magic-and-abilities/void-touched.md"
+  },
+  {
+   "id": "warder",
+   "name": "Warder",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "All abilities purchased in the Protection School give double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+   "limitations": "Player may not purchase any abilities from the Death, Command, or Subdual Schools.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 75,
+   "source_file": "rules/magic-and-abilities/warder.md"
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "kind": "ability",
+   "type": "Archetype",
+   "school": "Neutral",
+   "range": null,
+   "incantation": null,
+   "materials": null,
+   "effect": "Verbals and Magic Balls purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+   "limitations": "Player may not purchase Verbals or Magic Balls from any School other than the Death and Flame Schools.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 75,
+   "source_file": "rules/magic-and-abilities/warlock.md"
+  },
+  {
+   "id": "word-of-mending",
+   "name": "Word of Mending",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Sorcery",
+   "range": "Touch",
+   "incantation": {
+    "text": "Spedoinkle",
+    "repetitions": 1,
+    "raw": "\"Spedoinkle\""
+   },
+   "materials": null,
+   "effect": "All equipment carried by target player is repaired. All armor worn by target player is restored to full value.",
+   "limitations": "May not be cast within 20' of a living enemy.",
+   "note": null,
+   "granted_by_archetypes": [],
+   "open_questions": [],
+   "printed_page": 75,
+   "source_file": "rules/magic-and-abilities/word-of-mending.md"
+  },
+  {
+   "id": "wounding",
+   "name": "Wounding",
+   "kind": "ability",
+   "type": "Verbal",
+   "school": "Death",
+   "range": "20'",
+   "incantation": {
+    "text": "Death strikes off thy [left/right] [arm/leg]",
+    "repetitions": 3,
+    "raw": "\"Death strikes off thy [left/right] [arm/leg]\" x3"
+   },
+   "materials": null,
+   "effect": "Target hit location on target player is wounded.",
+   "limitations": "Has no effect on players already wounded.",
+   "note": "Wounding targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location.",
+   "granted_by_archetypes": [],
+   "open_questions": [
+    "L1 'players already wounded' is read as any existing wound anywhere, not only on the named location."
+   ],
+   "printed_page": 75,
+   "source_file": "rules/magic-and-abilities/wounding.md"
+  }
+ ]
+}

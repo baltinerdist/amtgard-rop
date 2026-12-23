@@ -26,8 +26,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Anti-Paladin | 6th | - | - | - | - | - | - | - | - | through Corruptor |
 | Wizard | 5th | 1 | 2 | 1/Refresh | 1 | refresh | - | (m) | Other | - |
-| Anti-Paladin | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

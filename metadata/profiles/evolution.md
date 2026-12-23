@@ -25,8 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Scout | 1st | - | - | - | - | - | - | (ex) | Self | - |
-| Scout | 4th | - | - | - | - | - | - | - | - | - |
+| Scout | 1st | - | - | - | - | - | - | - | Self | - |
+
+> The rulebook disagrees with itself: this ability's header says Scout 4th, the Scout page says 1st. The class page is used.
 
 ## What it does
 
@@ -58,7 +59,7 @@ generated_by: scripts/meta_build.py
 
 ## Open questions
 
-- Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the packet shows both Scout 1st (ex) and Scout 4th. Duration recorded as permanent (Trait).
+- Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the class page is used (Trait at 1st level). Duration recorded as permanent (Trait).
 
 ## Rule text, sentence by sentence
 

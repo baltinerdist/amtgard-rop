@@ -57,8 +57,8 @@ def block(e, titles):
                 bits.append(f"range {a['range']}")
             if a["look_the_part"]:
                 bits.append("Look The Part: the class has it from 1st level")
-            elif a["source"].startswith("ability header"):
-                bits.append("listed only in the ability header (archetype, equipment row or granted)")
+            elif a["granted_by"]:
+                bits.append("only through the archetype " + " or ".join(a["granted_by"]))
             if a["option"]:
                 bits.append(a["option"])
             if a["tag"]:

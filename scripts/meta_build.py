@@ -637,7 +637,10 @@ def plink(x, base="../profiles/"):
 def cls_line(x):
     if not x["availability"]:
         return "archetype or granted" if x["kind"] == "ability" else "class trait"
-    return ", ".join(f"{a['cls']} {','.join(ORD.get(l, str(l)) for l in a['levels'])}" for a in x["availability"])
+    by = {}
+    for a in x["availability"]:                           # one row per printed listing; show each class once
+        by.setdefault(a["cls"], set()).update(a["levels"])
+    return ", ".join(f"{c} {','.join(ORD.get(l, str(l)) for l in sorted(ls))}" for c, ls in by.items())
 
 
 def write_profile(x, db, pairs_by):
@@ -658,11 +661,15 @@ def write_profile(x, db, pairs_by):
               "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
         for a in x["availability"]:
             fq = a["frequency"]
-            notes = "; ".join(filter(None, [a["option"], a["tag"], "Look The Part" if a["look_the_part"] else ""]))
+            notes = "; ".join(filter(None, [a["option"], a["tag"], "Look The Part" if a["look_the_part"] else "",
+                                           "through " + ", ".join(db[g]["title"] for g in a["granted_by"]) if a["granted_by"] else ""]))
             o.append(f"| {a['cls']} | {', '.join(ORD.get(l, str(l)) for l in a['levels'])} | {a['cost'] or '-'} | {a['max'] or '-'} | {esc(fq['raw']) or '-'} | "
                      f"{(str(fq['uses']) + (' ' + fq['unit'] if fq['unit'] else '')) if fq['uses'] else '-'} | {fq['per'] or '-'} | {('x' + str(fq['charge'])) if fq['charge'] else '-'} | "
                      f"{'(m)' if a['magical'] else '(ex)' if a['magical'] is False else '-'} | {a['range'] or '-'} | {esc(notes) or '-'} |")
         o.append("")
+        for k in x["availability_conflicts"]:
+            o += [f"> The rulebook disagrees with itself: this ability's header says {k['cls']} {ORD[k['ability_header_level']]}, the {k['cls']} page says "
+                  f"{', '.join(ORD[l] for l in k['class_page_levels']) or 'nothing'}. The class page is used.", ""]
     o += ["## What it does", "", "| # | Effect | On | For them | Details | From |", "| --- | --- | --- | --- | --- | --- |"]
     for e in x["effects"]:
         o.append(f"| {e['id']} | **{e['label']}** | {e['subject']} | {e['polarity']} | {esc(effect_detail(e))}{' \u2014 ' + esc(e['note']) if e.get('note') else ''} | {', '.join(e['evidence'])} |")

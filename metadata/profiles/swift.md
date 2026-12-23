@@ -25,11 +25,11 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Monk | 6th | - | - | - | - | - | - | - | - | through Medium |
 | Bard | 4th | 1 | 2 | 1/Life | 1 | life | - | (m) | - | - |
 | Druid | 4th | 1 | 2 | 1/Life | 1 | life | - | (m) | - | - |
 | Healer | 4th | 1 | 2 | 1/Life | 1 | life | - | (m) | - | - |
 | Wizard | 4th | 1 | 2 | 1/Life | 1 | life | - | (m) | - | - |
-| Monk | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

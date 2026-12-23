@@ -309,7 +309,7 @@ ins { background: var(--inc-bg); text-decoration: none; color: inherit; border-r
     var r = A.filter(matches), s = S.sort;
     r.sort(function (x, y) {
       if (s === "type") return x.type.localeCompare(y.type) || x.title.localeCompare(y.title);
-      if (s === "classes") return y.availability.length - x.availability.length || x.title.localeCompare(y.title);
+      if (s === "classes") return byClass(y).length - byClass(x).length || x.title.localeCompare(y.title);
       if (s === "effects") return y.effects.length - x.effects.length || x.title.localeCompare(y.title);
       return x.title.localeCompare(y.title);
     });
@@ -317,10 +317,20 @@ ins { background: var(--inc-bg); text-decoration: none; color: inherit; border-r
   }
   function cycle(k) { if (S.inc[k]) { delete S.inc[k]; S.exc[k] = 1; } else if (S.exc[k]) delete S.exc[k]; else S.inc[k] = 1; render(); }
 
+  function byClass(a) {   // availability has one row per printed listing; group it to one entry per class
+    var m = {}, r = [];
+    a.availability.forEach(function (v) {
+      if (!m[v.cls]) r.push(m[v.cls] = { cls: v.cls, levels: [] });
+      v.levels.forEach(function (l) { if (m[v.cls].levels.indexOf(l) < 0) m[v.cls].levels.push(l); });
+    });
+    r.forEach(function (c) { c.levels.sort(); });
+    return r;
+  }
   function clsShort(a, n) {
     if (!a.availability.length) return a.kind === "class-trait" ? "class trait" : "archetype or granted";
-    var s = a.availability.slice(0, n || 3).map(function (c) { return c.cls + " " + c.levels.map(function (x) { return ORD[x] || x; }).join(","); }).join(" · ");
-    return s + (a.availability.length > (n || 3) ? " +" + (a.availability.length - (n || 3)) : "");
+    var g = byClass(a);
+    var s = g.slice(0, n || 3).map(function (c) { return c.cls + " " + c.levels.map(function (x) { return ORD[x] || x; }).join(","); }).join(" · ");
+    return s + (g.length > (n || 3) ? " +" + (g.length - (n || 3)) : "");
   }
   function effDetail(e) {
     var b = [], p = e.params || {};
@@ -420,7 +430,7 @@ ins { background: var(--inc-bg); text-decoration: none; color: inherit; border-r
     if (a.derived.capabilities.length) { var cp = el("div", "tags", null, d); a.derived.capabilities.forEach(function (c) { tagBtn("Capability", c, cp); }); }
     h3("Who has it", d);
     if (a.availability.length) table(d, ["Class", "Level", "Frequency", "Cost", "(m)/(ex)", "Range"], a.availability.map(function (c) {
-      return [c.cls + (c.look_the_part ? " (Look The Part)" : ""), c.levels.map(function (x) { return ORD[x] || x; }).join(", "), c.frequency.raw || "-", c.cost || "-", c.magical === true ? "(m)" : c.magical === false ? "(ex)" : "-", c.range || "-"];
+      return [c.cls + (c.look_the_part ? " (Look The Part)" : c.granted_by.length ? " (archetype)" : ""), c.levels.map(function (x) { return ORD[x] || x; }).join(", "), c.frequency.raw || "-", c.cost || "-", c.magical === true ? "(m)" : c.magical === false ? "(ex)" : "-", c.range || "-"];
     }));
     else el("p", "muted", a.kind === "class-trait" ? "Class trait." : "Not on a class list.", d);
     h3("What it does", d);

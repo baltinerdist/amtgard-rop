@@ -92,6 +92,6 @@
   ],
   "beneficiary": "self",
   "open_questions": [
-    "Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the packet shows both Scout 1st (ex) and Scout 4th. Duration recorded as permanent (Trait)."
+    "Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the class page is used (Trait at 1st level). Duration recorded as permanent (Trait)."
   ]
 }

@@ -1366,8 +1366,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -1380,9 +1380,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/abeyance.md",
    "note": "",
    "summary": "Magic Ball ignoring armor: the player hit is Stunned for 60 seconds.",
@@ -1679,8 +1681,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -1693,9 +1695,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/adaptive-blessing.md",
    "note": "",
    "summary": "Bearer is Resistant to one School chosen at casting (Death, Flame, Subdual, Command or Sorcery); outside the Enchantment limit; no other (m) Protection Enchantments.",
@@ -1970,8 +1974,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -1984,6 +1988,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -1991,8 +1996,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -2005,9 +2010,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/adaptive-protection.md",
    "note": "",
    "summary": "Bearer is Immune to one School chosen at casting: Death, Flame, Subdual, Command or Sorcery.",
@@ -2218,8 +2225,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -2232,9 +2239,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/adrenaline.md",
    "note": "",
    "summary": "Kill Trigger: the caster heals one wound.",
@@ -2427,8 +2436,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -2441,9 +2450,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/agoraphobia.md",
    "note": "",
    "summary": "For 30 seconds a target within 20' must stay at least 20' away from all other living players (Forced Movement).",
@@ -2747,8 +2758,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -2761,6 +2772,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -2768,8 +2780,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -2782,6 +2794,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -2789,8 +2802,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -2803,6 +2816,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -2810,8 +2824,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -2824,9 +2838,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/ambulant.md",
    "note": "",
    "summary": "Meta-Magic: the next Enchantment, Magic Ball or Verbal may be cast while moving.",
@@ -3074,8 +3090,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -3088,9 +3104,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/amplification.md",
    "note": "",
    "summary": "Bearer gains Extension 1/Refresh Charge x3 (m) without using purchased Extension; other sources of Extension cannot be used while worn.",
@@ -3376,8 +3394,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "3/Refresh Charge x10",
       "uses": 3,
@@ -3390,6 +3408,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "Swift",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -3397,8 +3416,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -3411,9 +3430,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/ancestral-armor.md",
    "note": "",
    "summary": "Ignores Magic Ball, projectile and melee hits on the bearer's armor while that location has points; the armor loses one point instead. Reusable.",
@@ -3725,8 +3746,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -3739,9 +3760,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/apex.md",
    "note": "",
    "summary": "Scout archetype: gains Mend 1/Life and Sleight of Mind (Self) 1/Life; loses Evolution, Hold Person and Pinning Arrow.",
@@ -4138,8 +4161,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -4152,9 +4175,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/artificer.md",
    "note": "",
    "summary": "Archer archetype: may wield a Small shield; gains Greater Mend; Mend 2/Life Charge x3, free on weapons/shields; fixed Pinning, Phase, Suppression Arrow allotment.",
@@ -4759,8 +4784,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -4773,9 +4798,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/assassinate.md",
    "note": "",
    "summary": "Immediately after killing an enemy, Curses that dead enemy (within 50'); no verbal targeting needed.",
@@ -5090,8 +5117,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -5104,6 +5131,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -5111,8 +5139,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -5125,9 +5153,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/astral-intervention.md",
    "note": "",
    "summary": "A player within 20' (or the caster) becomes Insubstantial for 30 seconds; if self-cast, the caster may exit at any time.",
@@ -5517,8 +5547,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -5531,9 +5561,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/attuned.md",
    "note": "",
    "summary": "Lets another player wear one additional Enchantment; Attuned itself does not count towards their Enchantment limit.",
@@ -5783,8 +5815,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -5797,9 +5829,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/avatar-of-nature.md",
    "note": "",
    "summary": "Druid archetype: all the Druid's Enchantments of level 4 and below become range Self, except Golem.",
@@ -6015,8 +6049,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -6029,51 +6063,55 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
-    },
-    {
-     "cls": "Bard",
-     "levels": [
-      3
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "20'",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
     },
     {
      "cls": "Paladin",
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
       "charge": null,
       "unit": null
      },
-     "magical": null,
-     "range": "",
+     "magical": true,
+     "range": "20'",
      "look_the_part": true,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Look The Part (class description)"
+    },
+    {
+     "cls": "Bard",
+     "levels": [
+      3
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "20'",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/awe.md",
    "note": "",
    "summary": "For 30 seconds a target within 20' may not attack or cast Magic at the caster or their equipment, and must stay 20' away.",
@@ -6475,8 +6513,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x5",
       "uses": 1,
@@ -6489,6 +6527,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -6496,8 +6535,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -6510,6 +6549,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -6517,8 +6557,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -6531,9 +6571,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/banish.md",
    "note": "",
    "summary": "An Insubstantial player within 20' must return to base, their Insubstantial State replaced by Banish's, ending it on arrival.",
@@ -6916,8 +6958,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh Charge x10",
       "uses": 1,
@@ -6930,9 +6972,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/barkskin.md",
    "note": "",
    "summary": "Bearer gains one point of Magic Armor.",
@@ -7098,8 +7142,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -7112,9 +7156,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/battlefield-triage.md",
    "note": "",
    "summary": "Touch Enchantment with three strips: bearer may cast Heal (m) by incanting \"Thou art made whole\" and removing a strip; removed with the last strip.",
@@ -7393,8 +7439,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -7407,9 +7453,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/battlemage.md",
    "note": "",
    "summary": "Wizard archetype: Ambulant becomes unlimited; may not purchase Enchantments or Magic Balls.",
@@ -7647,33 +7695,12 @@
    ],
    "availability": [
     {
-     "cls": "Druid",
-     "levels": [
-      3
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Barbarian",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -7686,9 +7713,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "raider"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Druid",
+     "levels": [
+      3
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/bear-strength.md",
    "note": "",
    "summary": "Bearer's wielded melee weapons are Shield Crushing.",
@@ -7869,8 +7922,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -7878,14 +7931,16 @@
       "charge": null,
       "unit": null
      },
-     "magical": false,
+     "magical": null,
      "range": "Self",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/berserk.md",
    "note": "",
    "summary": "Bearer's wielded melee weapons are Armor Breaking.",
@@ -8063,8 +8118,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -8077,9 +8132,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/berserker.md",
    "note": "",
    "summary": "Barbarian archetype: gains Momentum Unlimited (Ambulant); may not wear armor and loses Blood and Thunder.",
@@ -8372,8 +8429,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -8386,9 +8443,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/blessed-aura.md",
    "note": "",
    "summary": "Bearer resists the next source that would wound, kill, apply a State or otherwise harm them or their carried equipment; not their own effects.",
@@ -8600,8 +8659,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -8614,6 +8673,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -8621,8 +8681,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -8635,9 +8695,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/blessing-against-harm.md",
    "note": "",
    "summary": "Bearer is Resistant to the next source that would wound, kill, apply a State or cause another negative effect; not their own effects.",
@@ -8849,33 +8911,12 @@
    ],
    "availability": [
     {
-     "cls": "Healer",
-     "levels": [
-      1
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Monk",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -8888,9 +8929,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "medium"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      1
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/blessing-against-wounds.md",
    "note": "",
    "summary": "Bearer is Resistant to wounds (the next wound); outside the Enchantment limit; not with other (m) Protection Enchantments.",
@@ -9160,8 +9227,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Life",
       "uses": 2,
@@ -9174,9 +9241,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/blink.md",
    "note": "",
    "summary": "Caster becomes Insubstantial and may move within 50' of their start; cannot end it within 10' of a living enemy; fails if Stopped.",
@@ -9497,8 +9566,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -9511,9 +9580,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/blood-and-thunder.md",
    "note": "",
    "summary": "Kill Trigger: the caster gains Blessing Against Wounds (ex), marked with a white strip.",
@@ -9789,8 +9860,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -9803,6 +9874,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -9810,8 +9882,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -9824,9 +9896,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/break-concentration.md",
    "note": "",
    "summary": "A target within 20' is Suppressed for 10 seconds.",
@@ -10128,8 +10202,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x10",
       "uses": 1,
@@ -10142,6 +10216,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -10149,8 +10224,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -10163,9 +10238,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/brutal-strike.md",
    "note": "",
    "summary": "Wound Trigger: the player just wounded (or killed) is Cursed indefinitely and Suppressed for 30 seconds; no verbal targeting.",
@@ -10527,8 +10604,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -10541,9 +10618,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/call-lightning.md",
    "note": "",
    "summary": "Kills a target within 20'.",
@@ -10850,8 +10929,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh Charge x10",
       "uses": 1,
@@ -10864,9 +10943,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/circle-of-protection.md",
    "note": "",
    "summary": "The caster and up to five willing players in Touch lose States and Ongoing Effects and become Insubstantial in place, safe from most Forced Movement.",
@@ -11382,8 +11463,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -11396,9 +11477,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/combat-caster.md",
    "note": "",
    "summary": "Bard archetype: does not need an empty hand to cast abilities.",
@@ -11562,8 +11645,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -11576,9 +11659,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/confidence.md",
    "note": "",
    "summary": "Another player may instantly Charge one ability; cannot be used within 20' of a living enemy.",
@@ -11763,8 +11848,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -11777,9 +11862,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/contagion.md",
    "note": "",
    "summary": "Bearer's wielded melee weapons are Wounds Kill, but the bearer is Fragile.",
@@ -12008,8 +12095,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -12022,9 +12109,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/corrosive-mist.md",
    "note": "",
    "summary": "Three strips: bearer may cast Destroy Armor (m) by removing a strip; the Enchantment ends when the last strip is removed.",
@@ -12321,8 +12410,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -12335,9 +12424,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/corruptor.md",
    "note": "",
    "summary": "Anti-Paladin archetype: gains Void Touched (Self) 2/Refresh; Terror becomes 1/Life Charge x10; no Great Weapons or Javelins; loses Flame Blade.",
@@ -12782,8 +12873,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -12796,9 +12887,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/coup-de-grace.md",
    "note": "",
    "summary": "Kills a target within 20' who was wounded when the Incantation began, even if healed before it ends.",
@@ -13126,8 +13219,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -13140,9 +13233,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/dervish.md",
    "note": "",
    "summary": "Bard archetype: Equipment costs are doubled; each Verbal purchased gives double the uses (1/Life Charge x3 becomes 2/Life Charge x3).",
@@ -13393,8 +13488,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "2/Refresh",
       "uses": 2,
@@ -13407,9 +13502,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/destroy-armor.md",
    "note": "",
    "summary": "Removes all armor points from a named hit location on a target within 20'; only armor-specific protections like Blessed Aura stop it.",
@@ -13837,12 +13934,10 @@
     {
      "cls": "Archer",
      "levels": [
-      1,
-      3,
-      5
+      1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1 Arrow / Unlimited",
       "uses": 1,
@@ -13855,9 +13950,77 @@
      "look_the_part": false,
      "option": "Pick two of three",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      3
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      5
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/destruction-arrow.md",
    "note": "",
    "summary": "Specialty Arrow: the normal arrow hit applies, then Armor Destroying and Shield Destroying.",
@@ -14203,8 +14366,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -14217,9 +14380,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/dimensional-rift.md",
    "note": "",
    "summary": "Kills an Insubstantial player within 20'.",
@@ -14499,8 +14664,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -14513,9 +14678,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/discordia.md",
    "note": "",
    "summary": "Self Enchantment with five strips: bearer may cast Break Concentration (m) by incanting and removing a strip; removed with the last strip.",
@@ -14814,8 +14981,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -14828,6 +14995,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -14835,8 +15003,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -14849,6 +15017,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -14856,8 +15025,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -14870,6 +15039,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -14877,8 +15047,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x3",
       "uses": 1,
@@ -14891,9 +15061,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/dispel-magic.md",
    "note": "",
    "summary": "Removes all Enchantments from a target within 20', regardless of Traits, States, Immunities or Enchantments, except Sleight of Mind; not on Invulnerable players.",
@@ -15066,7 +15238,8 @@
       "slug": "sleight-of-mind",
       "why": "Enchantments cannot be removed",
       "classes": [
-       "Bard"
+       "Bard",
+       "Scout"
       ]
      },
      {
@@ -15285,8 +15458,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -15299,9 +15472,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/dragged-below.md",
    "note": "",
    "summary": "Kills a Stopped target within 20'.",
@@ -15619,8 +15794,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -15633,9 +15808,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/elemental-barrage.md",
    "note": "",
    "summary": "Caster may throw Magic Balls they carry by declaring the ball's name instead of incanting, until picking up more balls or casting new magic.",
@@ -15902,8 +16079,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "2/Refresh",
       "uses": 2,
@@ -15916,9 +16093,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/empower.md",
    "note": "",
    "summary": "Another player regains one use of an expended per-life ability, up to its maximum; not Empower, Confidence or Restoration.",
@@ -16137,8 +16316,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -16146,11 +16325,12 @@
       "charge": null,
       "unit": null
      },
-     "magical": false,
+     "magical": null,
      "range": "Self",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -16158,8 +16338,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -16172,9 +16352,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/enlightened-soul.md",
    "note": "",
    "summary": "Bearer is unaffected by Verbal Magical abilities used from beyond Touch, harmful or beneficial; (ex) and Touch-range uses still work.",
@@ -16397,8 +16579,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "2 Balls / Unlimited",
       "uses": 2,
@@ -16411,6 +16593,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -16418,8 +16601,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "2 Balls / Unlimited",
       "uses": 2,
@@ -16432,6 +16615,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -16439,8 +16623,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "3",
+     "cost": 1,
+     "max": 3,
      "frequency": {
       "raw": "2 Balls / Unlimited",
       "uses": 2,
@@ -16453,9 +16637,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/entangle.md",
    "note": "",
    "summary": "Engulfing Magic Ball: the player struck is Stopped for 60 seconds.",
@@ -16740,8 +16926,8 @@
      "levels": [
       2
      ],
-     "cost": "3",
-     "max": "",
+     "cost": 3,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -16754,15 +16940,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Bard",
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -16775,9 +16962,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-armor-1-point.md",
    "note": "",
    "summary": "Raises the class maximum armor limit by one point.",
@@ -16939,8 +17128,8 @@
      "levels": [
       5
      ],
-     "cost": "3",
-     "max": "",
+     "cost": 3,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -16953,15 +17142,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Healer",
      "levels": [
       3
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -16974,9 +17164,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-shield-medium.md",
    "note": "",
    "summary": "May wield up to a Medium shield, and may carry extras.",
@@ -17176,8 +17368,8 @@
      "levels": [
       3
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17190,15 +17382,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Druid",
      "levels": [
       2
      ],
-     "cost": "4",
-     "max": "",
+     "cost": 4,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17211,15 +17404,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Healer",
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17232,9 +17426,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-shield-small.md",
    "note": "",
    "summary": "May wield a Small shield, and may carry extras.",
@@ -17417,8 +17613,8 @@
      "levels": [
       5
      ],
-     "cost": "5",
-     "max": "",
+     "cost": 5,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17431,9 +17627,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-weapon-great.md",
    "note": "",
    "summary": "May wield one Great weapon at a time per instance purchased, and may carry extras.",
@@ -17610,8 +17808,8 @@
      "levels": [
       2
      ],
-     "cost": "3",
-     "max": "",
+     "cost": 3,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17624,9 +17822,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-weapon-hinged.md",
    "note": "",
    "summary": "May wield one Hinged weapon at a time per instance purchased, and may carry extras.",
@@ -17803,8 +18003,8 @@
      "levels": [
       4
      ],
-     "cost": "3",
-     "max": "",
+     "cost": 3,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17817,15 +18017,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Druid",
      "levels": [
       4
      ],
-     "cost": "4",
-     "max": "",
+     "cost": 4,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17838,15 +18039,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Wizard",
      "levels": [
       5
      ],
-     "cost": "4",
-     "max": "",
+     "cost": 4,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -17859,9 +18061,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-weapon-long.md",
    "note": "",
    "summary": "May wield one Long weapon at a time per instance purchased, and may carry extras.",
@@ -18044,8 +18248,8 @@
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18058,15 +18262,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Druid",
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18079,15 +18284,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Healer",
      "levels": [
       1
      ],
-     "cost": "3",
-     "max": "",
+     "cost": 3,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18100,15 +18306,16 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     },
     {
      "cls": "Wizard",
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18121,9 +18328,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/equipment-weapon-short.md",
    "note": "",
    "summary": "May wield one Short weapon at a time per instance purchased, and may carry extras.",
@@ -18328,8 +18537,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -18342,9 +18551,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/essence-graft.md",
    "note": "",
    "summary": "Lets another player wear up to three additional Enchantments, but all their Magical Enchantments must come from the caster of Essence Graft.",
@@ -18638,8 +18849,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18652,9 +18863,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/evoker.md",
    "note": "",
    "summary": "Wizard archetype: Elemental Barrage becomes Charge x10 (must still be purchased); may not purchase 20' or 50' Verbals.",
@@ -18927,29 +19140,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": false,
-     "range": "Self",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Level table"
-    },
-    {
-     "cls": "Scout",
-     "levels": [
-      4
-     ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -18958,11 +19150,21 @@
       "unit": null
      },
      "magical": null,
-     "range": "",
+     "range": "Self",
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
+    }
+   ],
+   "availability_conflicts": [
+    {
+     "cls": "Scout",
+     "class_page_levels": [
+      1
+     ],
+     "ability_header_level": 4
     }
    ],
    "source_file": "rules/magic-and-abilities/evolution.md",
@@ -19061,7 +19263,7 @@
    ],
    "beneficiary": "self",
    "open_questions": [
-    "Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the packet shows both Scout 1st (ex) and Scout 4th. Duration recorded as permanent (Trait)."
+    "Source mismatch: rules/magic-and-abilities/evolution.md says 'Available to: Scout 4' and Type Enchantment, but rules/classes/scout.md lists 'Evolution (T)' at 1st level and 'Granted as a Trait'; the class page is used (Trait at 1st level). Duration recorded as permanent (Trait)."
    ],
    "derived": {
     "capabilities": [
@@ -19147,8 +19349,7 @@
      "Scout"
     ],
     "Level": [
-     "1st",
-     "4th"
+     "1st"
     ],
     "Has open question": [
      "yes"
@@ -19199,8 +19400,8 @@
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -19208,11 +19409,12 @@
       "charge": null,
       "unit": null
      },
-     "magical": true,
+     "magical": null,
      "range": "",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19220,8 +19422,8 @@
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -19229,11 +19431,12 @@
       "charge": null,
       "unit": null
      },
-     "magical": true,
+     "magical": null,
      "range": "",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19241,8 +19444,8 @@
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -19250,11 +19453,12 @@
       "charge": null,
       "unit": null
      },
-     "magical": true,
+     "magical": null,
      "range": "",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19262,8 +19466,8 @@
      "levels": [
       1
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -19271,14 +19475,16 @@
       "charge": null,
       "unit": null
      },
-     "magical": true,
+     "magical": null,
      "range": "",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/experienced.md",
    "note": "",
    "summary": "Trait: one chosen per-life Verbal (4th level or lower) also gains Charge x5, or one per-refresh Verbal gains Charge x10.",
@@ -19566,8 +19772,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -19580,6 +19786,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19587,8 +19794,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -19601,6 +19808,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19608,8 +19816,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -19622,6 +19830,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -19629,8 +19838,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -19643,9 +19852,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/extension.md",
    "note": "",
    "summary": "Meta-Magic: the next 20' Verbal has its range extended to 50'.",
@@ -19837,8 +20048,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -19851,9 +20062,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/finger-of-death.md",
    "note": "",
    "summary": "Kills a target within 20'.",
@@ -20137,33 +20350,12 @@
    ],
    "availability": [
     {
-     "cls": "Wizard",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "4",
-     "frequency": {
-      "raw": "1 Ball / Unlimited",
-      "uses": 1,
-      "per": "unlimited",
-      "charge": null,
-      "unit": "balls"
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Anti-Paladin",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -20176,9 +20368,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "infernal"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 4,
+     "frequency": {
+      "raw": "1 Ball / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "balls"
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/fireball.md",
    "note": "",
    "summary": "Magic Ball: the player hit dies; Weapon, Armor and Shield Destroying.",
@@ -20556,8 +20774,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Refresh",
       "uses": 2,
@@ -20570,6 +20788,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -20577,8 +20796,8 @@
      "levels": [
       4
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -20591,9 +20810,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/flame-blade.md",
    "note": "",
    "summary": "Bearer's wielded melee weapons are Armor Breaking and Shield Crushing; bearer and their wielded weapons are Immune to Flame.",
@@ -20880,8 +21101,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -20894,9 +21115,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/force-barrier.md",
    "note": "",
    "summary": "Caster becomes Frozen for 10 seconds, shielding them from combat and most abilities.",
@@ -21058,54 +21281,12 @@
    ],
    "availability": [
     {
-     "cls": "Druid",
-     "levels": [
-      2
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "2 Balls / Unlimited",
-      "uses": 2,
-      "per": "unlimited",
-      "charge": null,
-      "unit": "balls"
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
-     "cls": "Wizard",
-     "levels": [
-      1
-     ],
-     "cost": "1",
-     "max": "8",
-     "frequency": {
-      "raw": "3 Balls / Unlimited",
-      "uses": 3,
-      "per": "unlimited",
-      "charge": null,
-      "unit": "balls"
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Monk",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -21118,9 +21299,57 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "mystic"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Druid",
+     "levels": [
+      2
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "2 Balls / Unlimited",
+      "uses": 2,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "balls"
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      1
+     ],
+     "cost": 1,
+     "max": 8,
+     "frequency": {
+      "raw": "3 Balls / Unlimited",
+      "uses": 3,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "balls"
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/force-bolt.md",
    "note": "",
    "summary": "Magic Ball: wounds the hit location; Weapon Destroying and Armor Breaking.",
@@ -21492,8 +21721,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -21506,9 +21735,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/gift-of-air.md",
    "note": "",
    "summary": "Ignores a weapon or arrow hit on the bearer, who becomes Insubstantial in place or returning to base; bearer may not wield weapons or Shields.",
@@ -22070,8 +22301,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -22084,9 +22315,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/gift-of-earth.md",
    "note": "",
    "summary": "Bearer gains 1 point of Magic Armor, and their wielded weapons or shield are protected as per Harden.",
@@ -22304,8 +22537,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -22318,9 +22551,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/gift-of-fire.md",
    "note": "",
    "summary": "Bearer gains Heat Weapon 1/Refresh Charge x3 (m) and is Immune to Flame.",
@@ -22582,8 +22817,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -22596,9 +22831,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/gift-of-water.md",
    "note": "",
    "summary": "Bearer gains 1 point of Magic Armor and Heal (Self) Unlimited (m).",
@@ -22869,8 +23106,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -22883,9 +23120,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/golem.md",
    "note": "",
    "summary": "Bearer is Immune to Death and Cursed, Mend removes their wounds, their Enchantments are Persistent, and they may respawn at or base on the caster.",
@@ -23375,33 +23614,12 @@
    ],
    "availability": [
     {
-     "cls": "Healer",
-     "levels": [
-      3
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Warrior",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -23414,9 +23632,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "juggernaut"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      3
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/greater-harden.md",
    "note": "",
    "summary": "Shields and weapons wielded by the bearer are affected as per Harden (both, not one or the other).",
@@ -23648,8 +23892,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -23662,6 +23906,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -23669,8 +23914,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -23683,9 +23928,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/greater-heal.md",
    "note": "",
    "summary": "Heals all wounds on a touched player, even if they are Cursed.",
@@ -23857,54 +24104,12 @@
    ],
    "availability": [
     {
-     "cls": "Druid",
-     "levels": [
-      3
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Touch",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
-     "cls": "Wizard",
-     "levels": [
-      3
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Touch",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Archer",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -23917,9 +24122,57 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "artificer"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Druid",
+     "levels": [
+      3
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Touch",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      3
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Touch",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/greater-mend.md",
    "note": "",
    "summary": "By touch, restores all armor points in one location, one armor point in every location, or repairs a damaged or broken item.",
@@ -24180,8 +24433,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -24194,6 +24447,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -24201,8 +24455,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -24215,9 +24469,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/greater-release.md",
    "note": "",
    "summary": "Removes all States and Ongoing Effects (caster may leave some) from a player within 20', including a dead player.",
@@ -24485,8 +24741,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -24499,6 +24755,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -24506,8 +24763,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -24520,9 +24777,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/greater-resurrect.md",
    "note": "",
    "summary": "Returns a willing dead player (within 5' of where they died) to life with wounds healed, regardless of States, removing Cursed; Enchantments kept.",
@@ -24816,8 +25075,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -24830,9 +25089,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/guardian.md",
    "note": "",
    "summary": "Paladin archetype: gains Imbue (Touch) 1/Life and Martyr (Other) 2/Life Charge x3; one Imbue active at a time; loses Protection from Evil and Magic.",
@@ -25221,8 +25482,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -25235,6 +25496,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -25242,8 +25504,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -25256,9 +25518,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/harden.md",
    "note": "",
    "summary": "Bearer's wielded weapons or shield (one or the other) can only be destroyed or damaged by object-destroying Magic Balls or Verbals.",
@@ -25514,33 +25778,12 @@
    ],
    "availability": [
     {
-     "cls": "Druid",
-     "levels": [
-      1
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Warrior",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -25553,9 +25796,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "juggernaut"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Druid",
+     "levels": [
+      1
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/harden-armor.md",
    "note": "",
    "summary": "Armor Breaking strikes to the bearer's worn armor count as regular strikes; does not apply to Magic Armor.",
@@ -25763,8 +26032,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -25777,16 +26046,38 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Monk",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Touch",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Scout",
      "levels": [
-      2,
-      5
+      2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x5",
       "uses": 1,
@@ -25799,15 +26090,60 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Scout",
+     "levels": [
+      5
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life Charge x5",
+      "uses": 1,
+      "per": "life",
+      "charge": 5,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Touch",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Scout",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life Charge x5",
+      "uses": 1,
+      "per": "life",
+      "charge": 5,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Touch",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Druid",
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -25820,6 +26156,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -25827,8 +26164,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -25841,51 +26178,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
-    },
-    {
-     "cls": "Monk",
-     "levels": [
-      1
-     ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": true,
-     "option": "",
-     "tag": "",
-     "source": "Look The Part (class description)"
-    },
-    {
-     "cls": "Scout",
-     "levels": [
-      1
-     ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": true,
-     "option": "",
-     "tag": "",
-     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/heal.md",
    "note": "",
    "summary": "Heals one wound on a player by Touch (self or another).",
@@ -26065,8 +26362,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -26079,6 +26376,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -26086,8 +26384,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -26100,9 +26398,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/heart-of-the-swarm.md",
    "note": "",
    "summary": "Bearer is Stopped but becomes a respawn point and Alternate Base for friendly players, unless enemies or objectives are within 20'.",
@@ -26404,8 +26704,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -26418,6 +26718,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -26425,8 +26726,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -26439,9 +26740,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/heat-weapon.md",
    "note": "",
    "summary": "A targeted weapon within 20' cannot be wielded for 30 seconds, except by players Immune to Flame.",
@@ -26808,8 +27111,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -26822,6 +27125,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -26829,8 +27133,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -26843,6 +27147,7 @@
      "look_the_part": false,
      "option": "Pick one",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -26850,8 +27155,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -26864,6 +27169,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -26871,8 +27177,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -26885,9 +27191,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/hold-person.md",
    "note": "",
    "summary": "A target within 20' is Stopped for 30 seconds.",
@@ -27217,8 +27525,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -27231,9 +27539,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/hunter.md",
    "note": "",
    "summary": "Scout archetype: Great weapons and Javelins; Hold Person 1/Life Charge x3 or Pinning Arrow 2 Arrows/Unlimited (whichever taken at 4th); no shields; loses Evolution, Release.",
@@ -27710,8 +28020,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -27724,6 +28034,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -27731,8 +28042,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "3",
+     "cost": 1,
+     "max": 3,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -27745,6 +28056,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -27752,8 +28064,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "3",
+     "cost": 1,
+     "max": 3,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -27766,9 +28078,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/iceball.md",
    "note": "",
    "summary": "Engulfing Magic Ball: the player struck is Frozen for 60 seconds.",
@@ -28059,8 +28373,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -28073,6 +28387,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -28080,8 +28395,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -28094,9 +28409,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/icy-blast.md",
    "note": "",
    "summary": "Freezes a player within 20' for 30 seconds.",
@@ -28386,33 +28703,12 @@
    ],
    "availability": [
     {
-     "cls": "Healer",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "2/Refresh",
-      "uses": 2,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Paladin",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -28425,9 +28721,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "guardian"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "2/Refresh",
+      "uses": 2,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/imbue.md",
    "note": "",
    "summary": "Bearer chooses shield or weapons: wielded equipment of that type cannot be destroyed or damaged and ignores Engulfing effects.",
@@ -28769,8 +29091,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -28783,6 +29105,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -28790,8 +29113,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -28804,6 +29127,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -28811,8 +29135,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -28825,9 +29149,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune",
    "note": "Class Trait granted at 1st level to Anti-Paladin, Barbarian, Paladin; its rules are the Immune mechanic.",
    "summary": "Anti-Paladin, Barbarian and Paladin Trait: unaffected by Command School abilities; does not protect equipment or remove existing effects, and may still be targeted.",
@@ -29192,8 +29518,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -29206,9 +29532,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune",
    "note": "Class Trait granted at 1st level to Paladin; its rules are the Immune mechanic.",
    "summary": "Paladin Trait: unaffected by Death School abilities; does not protect equipment or remove existing effects, and may still be targeted.",
@@ -29560,8 +29888,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -29574,9 +29902,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune",
    "note": "Class Trait granted at 1st level to Anti-Paladin; its rules are the Immune mechanic.",
    "summary": "Anti-Paladin Trait: unaffected by Flame School abilities; equipment and armor are not protected, existing effects stay, and may still be targeted.",
@@ -29932,8 +30262,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -29946,9 +30276,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-states-effects/mechanics-and-definitions.md#immune",
    "note": "Class Trait granted at 1st level to Barbarian; its rules are the Immune mechanic.",
    "summary": "Barbarian Trait: unaffected by Subdual School abilities; does not protect equipment or remove existing effects, and may still be targeted.",
@@ -30274,8 +30606,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -30288,9 +30620,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/infernal.md",
    "note": "",
    "summary": "Anti-Paladin archetype: gains Fireball 2 Balls/Unlimited; Flame Blade becomes (Self) 2/Refresh Charge x5; no shields; loses Steal Life Essence.",
@@ -30665,8 +30999,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Life",
       "uses": 2,
@@ -30679,6 +31013,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -30686,8 +31021,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -30700,6 +31035,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -30707,8 +31043,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -30721,6 +31057,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -30728,8 +31065,8 @@
      "levels": [
       2
      ],
-     "cost": "2",
-     "max": "2",
+     "cost": 2,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -30742,6 +31079,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -30749,8 +31087,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -30763,9 +31101,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/innate.md",
    "note": "",
    "summary": "Meta-Magic: instantly Charges a single ability, named aloud, without the Charge Incantation.",
@@ -30971,8 +31311,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -30985,9 +31325,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/inquisitor.md",
    "note": "",
    "summary": "Paladin archetype: gains Sacred Blades (Self) 1/Life; loses Greater Resurrect.",
@@ -31254,8 +31596,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -31268,15 +31610,38 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Warrior",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "20'",
+     "look_the_part": true,
+     "option": "",
+     "tag": "Ambulant",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Bard",
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -31289,30 +31654,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
-    },
-    {
-     "cls": "Warrior",
-     "levels": [
-      1
-     ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": true,
-     "option": "",
-     "tag": "",
-     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/insult.md",
    "note": "",
    "summary": "For 30 seconds or until either dies, a target within 20' may attack or cast Magic only at the caster, unless others attack them.",
@@ -31675,8 +32021,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -31689,9 +32035,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/ironskin.md",
    "note": "",
    "summary": "Bearer is Immune to Flame and gains 2 points of Magic Armor that work as per Ancestral Armor.",
@@ -31977,8 +32325,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -31991,9 +32339,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/juggernaut.md",
    "note": "",
    "summary": "Warrior archetype: gains Harden Armor (Self) 1/Life and Phoenix Tears (Self) 3/Refresh (Swift); Harden becomes Greater Harden; loses Ancestral Armor and True Grit.",
@@ -32415,8 +32765,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -32429,9 +32779,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/legend.md",
    "note": "",
    "summary": "Bard archetype: each Extension purchased gives double the uses (1/Life becomes 2/Life); Swift may not be purchased or used.",
@@ -32712,8 +33064,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -32726,9 +33078,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/lightning-bolt.md",
    "note": "",
    "summary": "Magic Ball: wounds the hit location and Stops the player struck for 60 seconds; Weapon Destroying and Armor Breaking; Engulfing.",
@@ -33165,8 +33519,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -33179,9 +33533,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/lost.md",
    "note": "",
    "summary": "Target within 20' becomes Insubstantial and must go directly to their base, ending the State on arrival; a Forced Movement effect.",
@@ -33660,8 +34016,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -33674,9 +34030,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/lycanthropy.md",
    "note": "",
    "summary": "Bearer gains 2 points of Magic Armor, Shield Crushing wielded melee weapons, and Immunity to Command.",
@@ -33958,8 +34316,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -33972,9 +34330,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/marauder.md",
    "note": "",
    "summary": "Warrior archetype: gains Momentum Unlimited (Ambulant); Insult becomes 1/Life Charge x5; armor max 4pts; no Large shields; Ancestral Armor not chargeable.",
@@ -34401,8 +34761,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -34415,9 +34775,13 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "guardian"
+     ],
+     "source": "Archetype grant"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/martyr.md",
    "note": "",
    "summary": "Takes a single State off a willing player by touch; the caster then suffers that State for 10 seconds. Not castable while Cursed.",
@@ -34739,8 +35103,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -34753,9 +35117,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/mass-healing.md",
    "note": "",
    "summary": "Self Enchantment with five strips: caster may Heal (m) a player at Touch by declaring \"I grant thee healing\" and removing a strip.",
@@ -35138,8 +35504,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -35152,9 +35518,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/medium.md",
    "note": "",
    "summary": "Monk archetype: gains Blessing Against Wounds 1/Life, Sever Spirit 1/Life Charge x3, Swift 2/Life; Spirit abilities Charge x3; no armor or Great weapons.",
@@ -35585,8 +35953,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x5",
       "uses": 1,
@@ -35599,15 +35967,40 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Scout",
+     "levels": [
+      6
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "",
+      "uses": null,
+      "per": null,
+      "charge": null,
+      "unit": null
+     },
+     "magical": null,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [
+      "apex"
+     ],
+     "source": "Archetype grant"
     },
     {
      "cls": "Bard",
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -35620,6 +36013,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -35627,8 +36021,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -35641,6 +36035,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -35648,8 +36043,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -35662,6 +36057,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -35669,8 +36065,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -35683,9 +36079,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/mend.md",
    "note": "",
    "summary": "By touch, repairs a destroyed or damaged item, or repairs one point of armor in one location.",
@@ -35805,6 +36203,7 @@
      "Bard",
      "Druid",
      "Healer",
+     "Scout",
      "Wizard"
     ],
     "affects_others": true,
@@ -35866,12 +36265,14 @@
      "Bard",
      "Druid",
      "Healer",
+     "Scout",
      "Wizard"
     ],
     "Level": [
      "1st",
      "2nd",
-     "3rd"
+     "3rd",
+     "6th"
     ],
     "Frequency": [
      "chargeable",
@@ -35918,8 +36319,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -35927,14 +36328,16 @@
       "charge": null,
       "unit": null
      },
-     "magical": false,
+     "magical": null,
      "range": "Self",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/missile-block.md",
    "note": "",
    "summary": "Bearer may block projectiles, including Magic Balls, with hands or wielded melee or thrown weapons; blocked projectiles are nullified.",
@@ -36132,8 +36535,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -36146,15 +36549,18 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "sniper"
+     ],
+     "source": "Archetype grant"
     },
     {
      "cls": "Barbarian",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -36167,15 +36573,18 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "berserker"
+     ],
+     "source": "Archetype grant"
     },
     {
      "cls": "Warrior",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -36188,9 +36597,13 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "marauder"
+     ],
+     "source": "Archetype grant"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/momentum.md",
    "note": "",
    "summary": "Kill Trigger: caster instantly Charges one ability by stating its name.",
@@ -36411,8 +36824,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -36425,9 +36838,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/mystic.md",
    "note": "",
    "summary": "Monk archetype: gains Force Bolt 3 Balls, Phase Bolt 1 Ball and Suppression Bolt 2 Balls, all Unlimited; may not wield Heavy Thrown; loses Resurrect.",
@@ -36819,8 +37234,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -36833,9 +37248,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/naturalize-magic.md",
    "note": "",
    "summary": "Self Enchantment with three strips: bearer may cast Dispel Magic (m) by incanting and removing a strip; removed with the last strip.",
@@ -37132,8 +37549,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -37146,9 +37563,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/necromancer.md",
    "note": "",
    "summary": "Healer archetype: Death School abilities become Charge x3; may have five Undead Minion Enchantments in total; may not purchase Protection School abilities.",
@@ -37431,8 +37850,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -37445,6 +37864,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -37452,8 +37872,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -37466,9 +37886,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/persistent.md",
    "note": "",
    "summary": "Meta-Magic: the caster's next Enchantment returns with its bearer after respawning until otherwise removed, keeping remaining uses.",
@@ -37765,8 +38187,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2 Arrows / Unlimited",
       "uses": 2,
@@ -37779,9 +38201,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/phase-arrow.md",
    "note": "",
    "summary": "Specialty Arrow with Phasing.",
@@ -38035,12 +38459,36 @@
    ],
    "availability": [
     {
+     "cls": "Monk",
+     "levels": [
+      6
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "",
+      "uses": null,
+      "per": null,
+      "charge": null,
+      "unit": null
+     },
+     "magical": null,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [
+      "mystic"
+     ],
+     "source": "Archetype grant"
+    },
+    {
      "cls": "Wizard",
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -38053,9 +38501,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/phase-bolt.md",
    "note": "",
    "summary": "Magic Ball: wounds the hit location; Phasing, Weapon Destroying and Armor Breaking.",
@@ -38205,6 +38655,7 @@
      "Weapon Destroying (this magic ball)"
     ],
     "classes": [
+     "Monk",
      "Wizard"
     ],
     "affects_others": true,
@@ -38350,10 +38801,12 @@
      "Magical (m)"
     ],
     "Class": [
+     "Monk",
      "Wizard"
     ],
     "Level": [
-     "5th"
+     "5th",
+     "6th"
     ],
     "Frequency": [
      "unlimited"
@@ -38458,33 +38911,12 @@
    ],
    "availability": [
     {
-     "cls": "Healer",
-     "levels": [
-      6
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Warrior",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -38497,9 +38929,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "juggernaut"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      6
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/phoenix-tears.md",
    "note": "",
    "summary": "Instead of dying, bearer heals all wounds and is Frozen 30s; then loses Cursed, non-persistent Enchantments and a strip, repairs equipment; +1 Persistent Protection Enchantment.",
@@ -39078,12 +39536,10 @@
     {
      "cls": "Archer",
      "levels": [
-      1,
-      3,
-      5
+      1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1 Arrow / Unlimited",
       "uses": 1,
@@ -39096,15 +39552,82 @@
      "look_the_part": false,
      "option": "Pick two of three",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      3
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      5
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Scout",
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1 Arrow / Unlimited",
       "uses": 1,
@@ -39117,28 +39640,17 @@
      "look_the_part": false,
      "option": "Pick one",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
-    },
+    }
+   ],
+   "availability_conflicts": [
     {
      "cls": "Scout",
-     "levels": [
-      5
+     "class_page_levels": [
+      4
      ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "ability_header_level": 5
     }
    ],
    "source_file": "rules/magic-and-abilities/pinning-arrow.md",
@@ -39436,8 +39948,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -39450,9 +39962,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/planar-grounding.md",
    "note": "",
    "summary": "Removes a target's Insubstantial State within 20' and prevents it for 30 seconds; auto-Insubstantial Enchantments like Gift of Air fail and are removed.",
@@ -39618,7 +40132,8 @@
       "slug": "sleight-of-mind",
       "why": "Enchantments cannot be removed",
       "classes": [
-       "Bard"
+       "Bard",
+       "Scout"
       ]
      },
      {
@@ -39840,8 +40355,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -39854,6 +40369,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -39861,8 +40377,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -39875,15 +40391,38 @@
      "look_the_part": false,
      "option": "Pick one",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Assassin",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life Charge x3",
+      "uses": 1,
+      "per": "life",
+      "charge": 3,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Self",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Druid",
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -39896,30 +40435,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
-    },
-    {
-     "cls": "Assassin",
-     "levels": [
-      1
-     ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": true,
-     "option": "",
-     "tag": "",
-     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/poison.md",
    "note": "",
    "summary": "The bearer's next wound dealt with a wielded melee weapon is Wounds Kill; not expended if the target does not actually receive the wound.",
@@ -40142,12 +40662,10 @@
     {
      "cls": "Archer",
      "levels": [
-      1,
-      3,
-      5
+      1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1 Arrow / Unlimited",
       "uses": 1,
@@ -40160,15 +40678,82 @@
      "look_the_part": false,
      "option": "Pick two of three",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      3
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      5
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": false,
+     "option": "Pick two of three",
+     "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Archer",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Assassin",
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2 Arrows / Unlimited",
       "uses": 2,
@@ -40181,9 +40766,33 @@
      "look_the_part": false,
      "option": "Pick one",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Assassin",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1 Arrow / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "arrows"
+     },
+     "magical": false,
+     "range": "",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/poison-arrow.md",
    "note": "",
    "summary": "Specialty Arrow with Wounds Kill: a player it wounds dies.",
@@ -40489,8 +41098,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -40503,9 +41112,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/poison-glands.md",
    "note": "",
    "summary": "Enchantment on another player: bearer gains Poison (Self) 1/Refresh Charge x3 (ex), making their next melee wound Wounds Kill.",
@@ -40728,8 +41339,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -40742,9 +41353,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/priest.md",
    "note": "",
    "summary": "Healer archetype: Meta-Magic only on Spirit abilities; purchased Meta-Magics become 1/Life Charge x3; Heal costs zero points.",
@@ -41014,8 +41627,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -41028,9 +41641,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/protection-from-evil.md",
    "note": "",
    "summary": "Bearer is Immune to the Death School; Persistent and stays active while the bearer is dead; one active per caster.",
@@ -41260,8 +41875,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Refresh",
       "uses": 2,
@@ -41274,6 +41889,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -41281,8 +41897,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -41295,6 +41911,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -41302,8 +41919,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -41316,9 +41933,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/protection-from-magic.md",
    "note": "",
    "summary": "Bearer is unaffected by Magical abilities of every School; when the bearer dies they are Cursed.",
@@ -41569,8 +42188,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -41583,9 +42202,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/protection-from-projectiles.md",
    "note": "",
    "summary": "Bearer is unaffected by projectiles other than Magic Balls, including their Engulfing effects such as Pinning Arrow; equipment can still be affected.",
@@ -41816,8 +42437,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -41830,9 +42451,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/pyrotechnics.md",
    "note": "",
    "summary": "Destroys all weapons and shields carried by a target within 50' when the Verbal completes; only equipment-specific protections stop it.",
@@ -42255,11 +42878,10 @@
     {
      "cls": "Barbarian",
      "levels": [
-      2,
-      4
+      2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x10",
       "uses": 1,
@@ -42272,6 +42894,29 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Barbarian",
+     "levels": [
+      4
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Refresh Charge x10",
+      "uses": 1,
+      "per": "refresh",
+      "charge": 10,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Self",
+     "look_the_part": false,
+     "option": "",
+     "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -42279,23 +42924,25 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
+      "raw": "1/Refresh Charge x10",
+      "uses": 1,
+      "per": "refresh",
+      "charge": 10,
       "unit": null
      },
-     "magical": null,
-     "range": "",
+     "magical": false,
+     "range": "Self",
      "look_the_part": true,
      "option": "",
-     "tag": "",
+     "tag": "Ambulant",
+     "granted_by": [],
      "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/rage.md",
    "note": "",
    "summary": "For seven seconds, counted aloud, caster is unaffected by Verbals and their melee weapons are Shield Crushing and Armor Breaking.",
@@ -42604,8 +43251,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -42618,9 +43265,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/raider.md",
    "note": "",
    "summary": "Barbarian archetype: gains Bear Strength (Self) 1/Life; Look the Part becomes an extra use of Brutal Strike; loses all Rage.",
@@ -42963,8 +43612,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -42977,9 +43626,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/raise-dead.md",
    "note": "",
    "summary": "Returns a willing dead player (within 5' of where they died) to life, healed but Cursed, Suppressed 30 seconds, losing non-Persistent Enchantments.",
@@ -43194,7 +43845,8 @@
       "slug": "sleight-of-mind",
       "why": "Enchantments cannot be removed",
       "classes": [
-       "Bard"
+       "Bard",
+       "Scout"
       ]
      },
      {
@@ -43452,8 +44104,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -43466,9 +44118,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/ranger.md",
    "note": "",
    "summary": "Druid archetype: may use Bows; all available Equipment costs zero points; Enchantment costs are doubled.",
@@ -43692,8 +44346,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "2/Life",
       "uses": 2,
@@ -43706,9 +44360,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/ravage.md",
    "note": "",
    "summary": "Makes a target within 20' Fragile, so their next wound kills them.",
@@ -44026,8 +44682,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -44040,9 +44696,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/regeneration.md",
    "note": "",
    "summary": "Bearer gains Heal (Self) Unlimited (m) with Swift, usable only with no living enemy within 10'.",
@@ -44321,11 +44979,10 @@
     {
      "cls": "Scout",
      "levels": [
-      2,
-      5
+      2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -44338,6 +44995,29 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
+     "source": "Level table"
+    },
+    {
+     "cls": "Scout",
+     "levels": [
+      5
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life Charge x3",
+      "uses": 1,
+      "per": "life",
+      "charge": 3,
+      "unit": null
+     },
+     "magical": false,
+     "range": "Touch",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -44345,8 +45025,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -44359,6 +45039,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -44366,8 +45047,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -44380,6 +45061,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -44387,8 +45069,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "2/Life Charge x3",
       "uses": 2,
@@ -44401,6 +45083,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -44408,8 +45091,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -44422,9 +45105,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/release.md",
    "note": "",
    "summary": "By touch, removes one State or Ongoing Effect of the caster's choice (not Cursed), along with others from the same source.",
@@ -44687,8 +45372,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x3",
       "uses": 1,
@@ -44701,9 +45386,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/reload.md",
    "note": "",
    "summary": "Caster becomes Invulnerable to retrieve arrows, staying 10' from combat; ends at starting location or base by declaring \"I return with a full quiver\" x3.",
@@ -45037,8 +45724,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -45051,9 +45738,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/restoration.md",
    "note": "",
    "summary": "Another player has all uses of their per-life abilities restored; not Empower, Confidence or Restoration.",
@@ -45257,8 +45946,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -45271,6 +45960,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -45278,8 +45968,8 @@
      "levels": [
       5
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -45292,6 +45982,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -45299,8 +45990,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -45313,9 +46004,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/resurrect.md",
    "note": "",
    "summary": "Returns a willing dead player (within 5' of where they died) to life with all wounds healed, removing non-Persistent Enchantments first.",
@@ -45467,7 +46160,8 @@
       "slug": "sleight-of-mind",
       "why": "Enchantments cannot be removed",
       "classes": [
-       "Bard"
+       "Bard",
+       "Scout"
       ]
      },
      {
@@ -45649,8 +46343,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -45663,9 +46357,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/rogue.md",
    "note": "",
    "summary": "Assassin archetype: regains a use of Coup de Grace when killing an enemy with a thrown weapon; may not wield Bows or Long weapons.",
@@ -45917,8 +46613,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -45931,9 +46627,13 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "inquisitor"
+     ],
+     "source": "Archetype grant"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sacred-blades.md",
    "note": "",
    "summary": "Bearer's wielded weapons are Hardened, and their melee weapons (and Special Effects they deliver) ignore Magic Armor and wound-preventing Resistances.",
@@ -46248,8 +46948,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x5",
       "uses": 1,
@@ -46262,9 +46962,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sanctuary.md",
    "note": "",
    "summary": "While chanting, caster and carried equipment are unaffected by hostile actions from within 20'; may not approach enemy bases, touch objectives or impede play.",
@@ -46709,8 +47411,8 @@
      "levels": [
       2
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -46723,9 +47425,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/scavenge.md",
    "note": "",
    "summary": "Kill Trigger: repairs a destroyed or damaged item the caster carries, or one point of the caster's armor in one location.",
@@ -46969,33 +47673,12 @@
    ],
    "availability": [
     {
-     "cls": "Healer",
-     "levels": [
-      2
-     ],
-     "cost": "1",
-     "max": "",
-     "frequency": {
-      "raw": "1/Life Charge x3",
-      "uses": 1,
-      "per": "life",
-      "charge": 3,
-      "unit": null
-     },
-     "magical": true,
-     "range": "20'",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Monk",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -47008,9 +47691,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "medium"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      2
+     ],
+     "cost": 1,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life Charge x3",
+      "uses": 1,
+      "per": "life",
+      "charge": 3,
+      "unit": null
+     },
+     "magical": true,
+     "range": "20'",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sever-spirit.md",
    "note": "",
    "summary": "Curses a dead player within 20' and removes all their Enchantments, regardless of Traits, States, Immunities or Enchantments.",
@@ -47216,7 +47925,8 @@
       "slug": "sleight-of-mind",
       "why": "Enchantments cannot be removed",
       "classes": [
-       "Bard"
+       "Bard",
+       "Scout"
       ]
      },
      {
@@ -47432,8 +48142,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Life",
       "uses": 2,
@@ -47446,6 +48156,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -47453,8 +48164,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -47467,9 +48178,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/shadow-step.md",
    "note": "",
    "summary": "Caster becomes Insubstantial in place, even while moving, until they use the Insubstantial exit incantation.",
@@ -47697,8 +48410,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -47711,9 +48424,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/shake-it-off.md",
    "note": "",
    "summary": "10 seconds after casting, the caster may remove any States or Ongoing Effects they choose from themselves; castable even while Stunned or Suppressed.",
@@ -47964,8 +48679,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -47978,9 +48693,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/shatter.md",
    "note": "",
    "summary": "Kills a Frozen player within 20'.",
@@ -48263,8 +48980,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -48277,9 +48994,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/shatter-weapon.md",
    "note": "",
    "summary": "Destroys a targeted weapon within 20'; only the weapon, not its wielder, needs to be in range and visible.",
@@ -48610,8 +49329,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -48624,6 +49343,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -48631,8 +49351,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -48645,6 +49365,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -48652,8 +49373,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -48666,9 +49387,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/shove.md",
    "note": "",
    "summary": "Pushes a player within 20' back 20' in a straight line away from the caster, even if Stopped or Stunned; self-cast picks the direction.",
@@ -49088,8 +49811,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -49102,9 +49825,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/silver-tongue.md",
    "note": "",
    "summary": "Bearer gains Swift 1/Refresh Charge x3 (m) without using purchased Swift, but may not use other sources of Swift while it is worn.",
@@ -49369,12 +50094,36 @@
    ],
    "availability": [
     {
+     "cls": "Scout",
+     "levels": [
+      6
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "",
+      "uses": null,
+      "per": null,
+      "charge": null,
+      "unit": null
+     },
+     "magical": null,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [
+      "apex"
+     ],
+     "source": "Archetype grant"
+    },
+    {
      "cls": "Bard",
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -49387,9 +50136,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sleight-of-mind.md",
    "note": "",
    "summary": "The bearer's other Enchantments cannot be removed by Dispel Magic or similar abilities; Sleight of Mind does not count towards the Enchantment limit.",
@@ -49489,7 +50240,8 @@
      "Protects Enchantments"
     ],
     "classes": [
-     "Bard"
+     "Bard",
+     "Scout"
     ],
     "affects_others": false,
     "harms_others": false,
@@ -49547,10 +50299,12 @@
      "Magical (m)"
     ],
     "Class": [
-     "Bard"
+     "Bard",
+     "Scout"
     ],
     "Level": [
-     "4th"
+     "4th",
+     "6th"
     ],
     "Frequency": [
      "per refresh"
@@ -49601,8 +50355,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -49615,9 +50369,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/snaring-vines.md",
    "note": "",
    "summary": "Three strips: bearer may cast Hold Person (m) by removing a strip; the Enchantment ends when the last strip is removed.",
@@ -49913,8 +50669,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -49927,9 +50683,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sniper.md",
    "note": "",
    "summary": "Archer archetype: carries any number of Specialty Arrows, each type 1 Arrow/Life Charge x3; gains Momentum (Ambulant); Look the Part becomes Mend; no normal arrows.",
@@ -50314,8 +51072,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -50328,9 +51086,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-battle.md",
    "note": "",
    "summary": "While chanting, the bearer's wielded melee weapons are Armor Breaking.",
@@ -50566,8 +51326,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -50580,9 +51340,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-deflection.md",
    "note": "",
    "summary": "While chanting, the bearer is unaffected by projectiles other than Magic Balls and their Engulfing effects; equipment can still be affected.",
@@ -50842,8 +51604,8 @@
      "levels": [
       1
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -50856,9 +51618,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-determination.md",
    "note": "",
    "summary": "While chanting, the bearer is Immune to the Command School.",
@@ -51088,8 +51852,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -51102,9 +51866,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-freedom.md",
    "note": "",
    "summary": "While chanting, the bearer cannot be made Stopped, Frozen or Insubstantial, except by themselves or their own other Enchantments.",
@@ -51378,8 +52144,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "1/Refresh Charge x5",
       "uses": 1,
@@ -51392,9 +52158,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-interference.md",
    "note": "",
    "summary": "While chanting, works as Enlightened Soul: the bearer is unaffected by Verbal Magical abilities used from beyond Touch.",
@@ -51652,8 +52420,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -51666,9 +52434,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-power.md",
    "note": "",
    "summary": "While chanting, friendly players within 20' halve their Charge Incantation repetitions (rounded down, minimum 1); the bearer is Stopped.",
@@ -52009,8 +52779,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -52023,9 +52793,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-survival.md",
    "note": "",
    "summary": "While chanting, when the bearer would die they ignore it and become Insubstantial, in place or returning to base; once per life.",
@@ -52537,8 +53309,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "1",
+     "cost": 1,
+     "max": 1,
      "frequency": {
       "raw": "Unlimited",
       "uses": null,
@@ -52551,9 +53323,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/song-of-visit.md",
    "note": "",
    "summary": "While chanting, the bearer is Stopped and Invulnerable; when the song ends they stay Invulnerable and must go directly to base.",
@@ -52959,8 +53733,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "1",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "1 Ball / Unlimited",
       "uses": 1,
@@ -52973,9 +53747,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/sphere-of-annihilation.md",
    "note": "",
    "summary": "Magic Ball ignoring armor and Enchantments: the player hit dies and is Cursed; Weapon and Shield Destroying.",
@@ -53418,8 +54194,8 @@
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -53432,9 +54208,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/spy.md",
    "note": "",
    "summary": "Assassin archetype: Blink and Shadow Step become Charge x3 (ex); may not wear armor.",
@@ -53753,8 +54531,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x5",
       "uses": 1,
@@ -53767,6 +54545,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -53774,8 +54553,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -53788,6 +54567,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -53795,8 +54575,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -53809,9 +54589,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/steal-life-essence.md",
    "note": "",
    "summary": "Curses a dead, non-Cursed player by Touch; the caster may then heal one wound or instantly Charge an ability.",
@@ -54324,8 +55106,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x3",
       "uses": 1,
@@ -54338,9 +55120,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/stoneform.md",
    "note": "",
    "summary": "Caster Freezes themselves, protected from combat and most abilities, until they end it by saying \"The earth release me\" x2.",
@@ -54537,8 +55321,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -54551,9 +55335,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/stoneskin.md",
    "note": "",
    "summary": "Bearer gains 2 points of Magic Armor that work as per Ancestral Armor.",
@@ -54779,8 +55565,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -54793,6 +55579,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -54800,8 +55587,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "4",
+     "cost": 1,
+     "max": 4,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -54814,9 +55601,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/stun.md",
    "note": "",
    "summary": "Stuns a player within 20' for 30 seconds.",
@@ -55100,8 +55889,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Life Charge x3",
       "uses": 1,
@@ -55114,9 +55903,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/summon-dead.md",
    "note": "",
    "summary": "A willing dead player within 50' must go directly to the caster; where they arrive is treated as where they died.",
@@ -55371,8 +56162,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -55385,9 +56176,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/summoner.md",
    "note": "",
    "summary": "Druid archetype: purchased Enchantments give double the uses; may not purchase 20' or 50' Verbals or equipment beyond 2nd level.",
@@ -55642,8 +56435,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -55656,6 +56449,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -55663,8 +56457,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -55677,9 +56471,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/suppress-aura.md",
    "note": "",
    "summary": "Suppresses a target within 50' for 30 seconds, so they cannot cast abilities or Charge.",
@@ -55972,8 +56768,8 @@
      "levels": [
       4
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2 Arrows / Unlimited",
       "uses": 2,
@@ -55986,9 +56782,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/suppression-arrow.md",
    "note": "",
    "summary": "Engulfing Specialty Arrow: the player struck is Suppressed (cannot cast) for 30 seconds.",
@@ -56265,33 +57063,12 @@
    ],
    "availability": [
     {
-     "cls": "Wizard",
-     "levels": [
-      2
-     ],
-     "cost": "1",
-     "max": "3",
-     "frequency": {
-      "raw": "1 Ball / Unlimited",
-      "uses": 1,
-      "per": "unlimited",
-      "charge": null,
-      "unit": "balls"
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Monk",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -56304,9 +57081,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "mystic"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      2
+     ],
+     "cost": 1,
+     "max": 3,
+     "frequency": {
+      "raw": "1 Ball / Unlimited",
+      "uses": 1,
+      "per": "unlimited",
+      "charge": null,
+      "unit": "balls"
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/suppression-bolt.md",
    "note": "",
    "summary": "Engulfing Magic Ball: the player struck is Suppressed (cannot cast abilities or Charge) for 60 seconds.",
@@ -56593,96 +57396,12 @@
    ],
    "availability": [
     {
-     "cls": "Bard",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
-     "cls": "Druid",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
-     "cls": "Healer",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
-     "cls": "Wizard",
-     "levels": [
-      4
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "1/Life",
-      "uses": 1,
-      "per": "life",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Monk",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -56695,9 +57414,101 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "medium"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Bard",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
+    },
+    {
+     "cls": "Druid",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
+    },
+    {
+     "cls": "Healer",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      4
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/swift.md",
    "note": "",
    "summary": "Meta-Magic: the next Touch, Other, Self or Magic Ball ability needs only one iteration of its incantation (last line if multi-line).",
@@ -56950,8 +57761,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Life",
       "uses": 2,
@@ -56964,6 +57775,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     },
     {
@@ -56971,8 +57783,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -56985,6 +57797,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -56992,8 +57805,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -57006,6 +57819,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -57013,8 +57827,8 @@
      "levels": [
       2
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -57027,9 +57841,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/teleport.md",
    "note": "",
    "summary": "A willing player becomes Insubstantial and travels directly to a fixed location the caster chose, ending it on arrival.",
@@ -57399,8 +58215,8 @@
      "levels": [
       5
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "1/Life",
       "uses": 1,
@@ -57413,15 +58229,38 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
+    },
+    {
+     "cls": "Anti-Paladin",
+     "levels": [
+      1
+     ],
+     "cost": null,
+     "max": null,
+     "frequency": {
+      "raw": "1/Life",
+      "uses": 1,
+      "per": "life",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "20'",
+     "look_the_part": true,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Look The Part (class description)"
     },
     {
      "cls": "Bard",
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -57434,30 +58273,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
-    },
-    {
-     "cls": "Anti-Paladin",
-     "levels": [
-      1
-     ],
-     "cost": "",
-     "max": "",
-     "frequency": {
-      "raw": "",
-      "uses": null,
-      "per": null,
-      "charge": null,
-      "unit": null
-     },
-     "magical": null,
-     "range": "",
-     "look_the_part": true,
-     "option": "",
-     "tag": "",
-     "source": "Look The Part (class description)"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/terror.md",
    "note": "",
    "summary": "For 30 seconds a target within 20' may not attack or cast Magical abilities at the caster or their equipment and must stay 50' away.",
@@ -57873,8 +58693,8 @@
      "levels": [
       3
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -57887,9 +58707,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/throw.md",
    "note": "",
    "summary": "Pushes a player within 20' back 50' in a straight line away from the caster, even if Stopped or Stunned; self-cast picks the direction.",
@@ -58293,8 +59115,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -58307,9 +59129,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/toxic-blades.md",
    "note": "",
    "summary": "Bearer's wielded melee weapons are Wounds Kill.",
@@ -58483,8 +59307,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Life Charge x3",
       "uses": 2,
@@ -58497,9 +59321,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "Ambulant",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/tracking.md",
    "note": "",
    "summary": "Immediately ends the Insubstantial State of a player within 20'.",
@@ -58757,8 +59583,8 @@
      "levels": [
       1
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -58766,14 +59592,16 @@
       "charge": null,
       "unit": null
      },
-     "magical": false,
+     "magical": null,
      "range": "Self",
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/trickery.md",
    "note": "",
    "summary": "Bearer may cast Blink, Shadow Step and Teleport on themselves while already Insubstantial from a State they caused and entered voluntarily.",
@@ -59031,8 +59859,8 @@
      "levels": [
       5
      ],
-     "cost": "1",
-     "max": "2",
+     "cost": 1,
+     "max": 2,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -59045,9 +59873,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/troll-blood.md",
    "note": "",
    "summary": "When the bearer would die they ignore it, lose one of three strips and are Frozen 30 seconds; bearer also has Regeneration.",
@@ -59430,8 +60260,8 @@
      "levels": [
       3
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "2/Refresh",
       "uses": 2,
@@ -59444,9 +60274,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Level table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/true-grit.md",
    "note": "",
    "summary": "Said immediately after dying: the caster returns to life with wounds healed but is Frozen for 30 seconds; Enchantments are kept.",
@@ -59725,8 +60557,8 @@
      "levels": [
       5
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -59739,9 +60571,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/undead-minion.md",
    "note": "",
    "summary": "Bearer is Cursed and cannot respawn; caster gains unlimited Raise Dead on the bearer only; up to three per caster; Persistent.",
@@ -60220,8 +61054,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -60234,9 +61068,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/vampirism.md",
    "note": "",
    "summary": "Bearer gains Adrenaline Unlimited (ex), usable through Cursed, and Immunity to Death, but is Cursed.",
@@ -60596,33 +61432,12 @@
    ],
    "availability": [
     {
-     "cls": "Wizard",
-     "levels": [
-      5
-     ],
-     "cost": "1",
-     "max": "2",
-     "frequency": {
-      "raw": "1/Refresh",
-      "uses": 1,
-      "per": "refresh",
-      "charge": null,
-      "unit": null
-     },
-     "magical": true,
-     "range": "Other",
-     "look_the_part": false,
-     "option": "",
-     "tag": "",
-     "source": "Spell table"
-    },
-    {
      "cls": "Anti-Paladin",
      "levels": [
       6
      ],
-     "cost": "",
-     "max": "",
+     "cost": null,
+     "max": null,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -60635,9 +61450,35 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [
+      "corruptor"
+     ],
+     "source": "Archetype grant"
+    },
+    {
+     "cls": "Wizard",
+     "levels": [
+      5
+     ],
+     "cost": 1,
+     "max": 2,
+     "frequency": {
+      "raw": "1/Refresh",
+      "uses": 1,
+      "per": "refresh",
+      "charge": null,
+      "unit": null
+     },
+     "magical": true,
+     "range": "Other",
+     "look_the_part": false,
+     "option": "",
+     "tag": "",
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/void-touched.md",
    "note": "",
    "summary": "Armor Breaking melee weapons, Shadow Step 1/Refresh Charge x30, Steal Life Essence Unlimited, unaffected by Sorcery, Spirit and Death Magic; bearer is Cursed.",
@@ -61092,8 +61933,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -61106,9 +61947,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/warder.md",
    "note": "",
    "summary": "Healer archetype: Protection School abilities give double the uses; may not purchase Death, Command or Subdual School abilities.",
@@ -61333,8 +62176,8 @@
      "levels": [
       6
      ],
-     "cost": "2",
-     "max": "",
+     "cost": 2,
+     "max": 1,
      "frequency": {
       "raw": "",
       "uses": null,
@@ -61347,9 +62190,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
-     "source": "ability header only (archetype pick, equipment row or granted)"
+     "granted_by": [],
+     "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/warlock.md",
    "note": "",
    "summary": "Wizard archetype: Death and Flame Verbals and Magic Balls give double the uses; may not purchase Verbals or Magic Balls from other Schools.",
@@ -61594,8 +62439,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -61608,6 +62453,7 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     },
     {
@@ -61615,8 +62461,8 @@
      "levels": [
       6
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh",
       "uses": 1,
@@ -61629,9 +62475,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/word-of-mending.md",
    "note": "",
    "summary": "Repairs all equipment a touched player carries and restores all their worn armor to full; not within 20' of a living enemy.",
@@ -61852,8 +62700,8 @@
      "levels": [
       4
      ],
-     "cost": "1",
-     "max": "",
+     "cost": 1,
+     "max": null,
      "frequency": {
       "raw": "1/Refresh Charge x3",
       "uses": 1,
@@ -61866,9 +62714,11 @@
      "look_the_part": false,
      "option": "",
      "tag": "",
+     "granted_by": [],
      "source": "Spell table"
     }
    ],
+   "availability_conflicts": [],
    "source_file": "rules/magic-and-abilities/wounding.md",
    "note": "",
    "summary": "Wounds a named arm or leg of an unwounded target within 20'.",

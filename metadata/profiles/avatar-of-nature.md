@@ -25,7 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Druid | 6th | 2 | - | - | - | - | - | - | - | - |
+| Druid | 6th | 2 | 1 | - | - | - | - | - | - | - |
 
 ## What it does
 

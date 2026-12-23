@@ -67,7 +67,7 @@ Derived from the other records: abilities and traits that make their bearer immu
 
 | Protection | How | Who has it |
 | --- | --- | --- |
-| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard |
+| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard, Scout |
 | [Adaptive Protection](adaptive-protection.md) | Immune (chosen School) | Healer, Scout |
 | [Adaptive Blessing](adaptive-blessing.md) | Resistant (chosen School, next ability) | Healer |
 | [Blessed Aura](blessed-aura.md) | Resistant to the next source | Healer |

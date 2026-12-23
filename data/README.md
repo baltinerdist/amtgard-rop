@@ -1,0 +1,55 @@
+# Developer data set
+
+Class and ability data from the Amtgard Rules of Play as JSON, one folder per rulebook edition. It has what a spell list or class
+builder needs for a legal base list: who gets what, at what level, at what cost and how often.
+
+| Path | What it is |
+| --- | --- |
+| [`8.08/classes.json`](8.08/classes.json) | The 12 playable classes: equipment, garb, Look The Part, abilities by level, choices, spell lists, magic point rules, credits per level |
+| [`8.08/abilities.json`](8.08/abilities.json) | All 183 abilities: type, School, range, incantation, materials and rule text |
+| [`schema/v1/`](schema/v1/) | JSON Schema (2020-12) for both files. Every field is described there |
+
+> **Permission:** the rules and this data belong to Amtgard International. Publishing them here does not license them for use in other
+> projects. See [`LICENSE`](../LICENSE).
+
+## How it fits together
+
+* `ability` on a class row is the `id` of an entry in `abilities.json`.
+* **Martial classes** have `grants`, one row per printed line. Scout has `scout/2/heal` and `scout/5/heal`: both apply, so a 5th level
+  Scout has two uses. A row with a `choice` is only gained if picked; `choices` says how many to take.
+* **Magic Users** have `purchases` with a `cost` and `max`. `max: null` means no limit.
+* `frequency: null` means always on (Traits and Archetypes). `carry` is how many balls or arrows may be brought to the field, not a number of uses.
+* Use the `range` on the class row. The one in `abilities.json` is as printed and may cover several classes.
+
+## Checking a Magic User list
+
+A player of level *N* has 5 points from each level 1 to *N*, plus 1 at level *N* with Look The Part. Points may be spent at their own
+level or lower. So a list is affordable when, for every level *L*, the total cost of purchases at level *L* and above is no more than
+the points from level *L* and above.
+
+## Not covered yet
+
+* **What Archetypes and Experienced change.** Their rule text is included, but not as data a program can apply (for example Warlock
+  doubling Death and Flame uses, or Priest making Heal free). Lists without them can be checked fully; lists with them cannot.
+* Peasant, Color and Monster, magic items, and weapon and armor construction rules.
+
+## Decisions made where the book is unclear
+
+* The book contradicts itself on two Scout abilities. The class page is used, and both are listed in `source_conflicts`: Evolution
+  (class page 1st, ability header 4th) and Pinning Arrow (class page 4th, ability header 5th).
+* `all-melee` is left as printed instead of being expanded into weapon types.
+* `open_questions` are reviewer notes, not official rulings.
+
+## Versions
+
+The folder is the rulebook edition. `schema_version` is the shape of the data: a new field raises the minor number, a removed or changed
+field raises the major number and gets a new `schema/v2/` folder. Row and ability ids are stable within an edition.
+
+## Rebuilding
+
+```bash
+python3 scripts/build_data.py     # rebuild from rules/ and metadata/source/records/
+python3 scripts/data_check.py     # schemas, references, and every class row compared with its printed line (pip install jsonschema)
+```
+
+Do not edit the files in `8.08/` by hand.

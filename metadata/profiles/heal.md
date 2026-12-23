@@ -26,11 +26,12 @@ generated_by: scripts/meta_build.py
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Monk | 4th | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Touch | - |
-| Scout | 2nd, 5th | - | - | 1/Life Charge x5 | 1 | life | x5 | (ex) | Touch | - |
+| Monk | 1st | - | - | 1/Life | 1 | life | - | (ex) | Touch | Look The Part |
+| Scout | 2nd | - | - | 1/Life Charge x5 | 1 | life | x5 | (ex) | Touch | - |
+| Scout | 5th | - | - | 1/Life Charge x5 | 1 | life | x5 | (ex) | Touch | - |
+| Scout | 1st | - | - | 1/Life Charge x5 | 1 | life | x5 | (ex) | Touch | Look The Part |
 | Druid | 2nd | 1 | - | 1/Life | 1 | life | - | (m) | Touch | - |
 | Healer | 1st | 1 | 1 | Unlimited | - | unlimited | - | (m) | Touch | - |
-| Monk | 1st | - | - | - | - | - | - | - | - | Look The Part |
-| Scout | 1st | - | - | - | - | - | - | - | - | Look The Part |
 
 ## What it does
 

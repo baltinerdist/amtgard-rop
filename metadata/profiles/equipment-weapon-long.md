@@ -25,9 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bard | 4th | 3 | - | - | - | - | - | - | - | - |
-| Druid | 4th | 4 | - | - | - | - | - | - | - | - |
-| Wizard | 5th | 4 | - | - | - | - | - | - | - | - |
+| Bard | 4th | 3 | 1 | - | - | - | - | - | - | - |
+| Druid | 4th | 4 | 1 | - | - | - | - | - | - | - |
+| Wizard | 5th | 4 | 1 | - | - | - | - | - | - | - |
 
 ## What it does
 

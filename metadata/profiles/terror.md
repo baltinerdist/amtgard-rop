@@ -26,8 +26,8 @@ generated_by: scripts/meta_build.py
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Anti-Paladin | 5th | - | - | 1/Life | 1 | life | - | (m) | 20' | - |
+| Anti-Paladin | 1st | - | - | 1/Life | 1 | life | - | (m) | 20' | Look The Part |
 | Bard | 4th | 1 | - | 1/Refresh | 1 | refresh | - | (m) | 20' | - |
-| Anti-Paladin | 1st | - | - | - | - | - | - | - | - | Look The Part |
 
 ## What it does
 

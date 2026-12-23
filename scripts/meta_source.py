@@ -5,13 +5,18 @@ For every entry in scope (rules/magic-and-abilities/*.md plus the four class imm
   * sentences   the rule text split into numbered sentences: E1.. (Effect), L1.. (Limitations), N1.. (Note)
   * identity    type, school, range, delivery
   * casting     incantation text and repetitions, materials and strip/cover colors
-  * availability  every class listing with level, cost, max, (m)/(ex), per-class range, Look The Part, pick groups,
-                  and the frequency parsed into uses / per / charge / balls or arrows
+  * availability  one row per printed class listing (scripts/class_data.py) with level, cost, max, (m)/(ex), per-class range,
+                  Look The Part, pick groups, and the frequency parsed into uses / per / charge / balls or arrows. cost is null when
+                  the ability is not bought with magic points; max is null when a purchase has no limit. Abilities a class only gets
+                  from an archetype have granted_by set and no frequency (the archetype's own entry gives it).
+  * availability_conflicts  where the ability's header contradicts the class page; the class page is used
 Agents never write these facets; they cite the sentence ids.
 """
 import glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import class_data as C
 import interop_data as I
+from class_data import parse_frequency
 
 ROOT = I.ROOT
 MA = os.path.join(ROOT, "rules", "magic-and-abilities")
@@ -104,28 +109,6 @@ def parse_materials(raw):
     return dict(raw=raw or "", colors=cols, kind=kind)
 
 
-def parse_frequency(f):
-    """'1/Refresh Charge x10' -> {uses:1, per:'refresh', charge:10}; '2 Balls / Unlimited' -> {uses:2, unit:'balls', per:'unlimited'}."""
-    f = (f or "").strip()
-    out = dict(raw=f, uses=None, per=None, charge=None, unit=None)
-    if not f or f == "-":
-        return out
-    m = re.search(r"Charge x(\d+)", f)
-    if m:
-        out["charge"] = int(m.group(1))
-    m = re.match(r"(\d+)\s*(Balls?|Arrows?)\s*/\s*(Unlimited|Life|Refresh)", f, re.I)
-    if m:
-        out.update(uses=int(m.group(1)), unit=m.group(2).lower().rstrip("s") + "s", per=m.group(3).lower())
-        return out
-    m = re.match(r"(\d+)\s*/\s*(Life|Refresh|Game)", f, re.I)
-    if m:
-        out.update(uses=int(m.group(1)), per=m.group(2).lower())
-        return out
-    if f.lower().startswith("unlimited"):
-        out["per"] = "unlimited"
-    return out
-
-
 def class_trait_entries(D):
     """The four 'Immune to <School>' class Traits. Their rule text is the Immune mechanic (rules/magic-states-effects)."""
     mech = open(os.path.join(ROOT, "rules", "magic-states-effects", "mechanics-and-definitions.md")).read()
@@ -147,8 +130,9 @@ def class_trait_entries(D):
                 sents.append(dict(id=f"N{n}", field="Note", text=x))
         out[slug] = dict(slug=slug, title=f"Immune to {s}", kind="class-trait", type="Trait", school=s, range="", delivery="trait",
                          incantation=parse_incantation(""), materials=parse_materials(""), sentences=sents,
-                         availability=[dict(cls=c, levels=[1], cost="", max="", frequency=parse_frequency(""), magical=None, range="",
-                                            look_the_part=False, option="", tag="", source="Level table") for c in cls],
+                         availability=[dict(cls=c, levels=[1], cost=None, max=None, frequency=parse_frequency(""), magical=None, range="",
+                                            look_the_part=False, option="", tag="", granted_by=[], source="Level table") for c in cls],
+                         availability_conflicts=[],
                          source_file="rules/magic-states-effects/mechanics-and-definitions.md#immune",
                          note=f"Class Trait granted at 1st level to {', '.join(cls)}; its rules are the Immune mechanic.")
     return out
@@ -157,17 +141,29 @@ def class_trait_entries(D):
 def load():
     """{slug: entry} for every entry in scope."""
     D = I.load()
-    nodes = D["nodes"]
+    classes = C.load(D["ab"])
+    granted = C.archetype_grants(classes, D["ab"])
+    conflicts = C.header_conflicts(classes, D["ab"], granted)
     avail = {}
-    for n in nodes:
-        avail.setdefault(n["slug"], []).append(dict(
-            cls=n["cls"], levels=n["levels"], cost=n["cost"], max=n["max"], frequency=parse_frequency(n["freq"]),
-            magical=n["magical"], range=n["range"], look_the_part=False, option=n["option"], tag=n["tag"], source=n["source"]))
-    ltp = {c["name"]: set(c.get("ltp", [])) for c in D["classes"]}
-    table_cost = {}
-    for c in D["classes"]:
-        for r in c.get("table_rows", []):
-            table_cost[(c["name"], I.clean(r["name"]), r["level"])] = r["cost"]
+
+    def add(c, r, source, ltp=False):
+        avail.setdefault(r["ability"], []).append(dict(
+            cls=c["name"], levels=[r["level"]], cost=r.get("cost"), max=r.get("max"), frequency=r["frequency"],
+            magical={"magical": True, "extraordinary": False}.get(r["category"]), range=r["range"], look_the_part=ltp,
+            option=r.get("option", ""), tag=", ".join(r.get("meta", [])), granted_by=[], source=source))
+
+    for c in classes:
+        for r in c["grants"]:
+            add(c, r, "Level table")
+        for r in c["purchases"]:
+            add(c, r, "Spell table")
+        for r in c["look_the_part"]["grants"]:
+            add(c, r, "Look The Part (class description)", ltp=True)
+        for (cls, sl), archetypes in granted.items():
+            if cls == c["name"] and not any(r["ability"] == sl for r in c["grants"] + c["purchases"]):
+                avail.setdefault(sl, []).append(dict(
+                    cls=cls, levels=[6], cost=None, max=None, frequency=parse_frequency(""), magical=None, range="", look_the_part=False,
+                    option="", tag="", granted_by=archetypes, source="Archetype grant"))
     out = {}
     for f in sorted(glob.glob(os.path.join(MA, "*.md"))):
         b = os.path.basename(f)
@@ -179,19 +175,11 @@ def load():
         fl = parse_fields(md)
         one = lambda k: " ".join(fl.get(k, [])).strip()
         typ = one("Type")
-        rows = list(avail.get(slug, []))
-        have = {(r["cls"], L) for r in rows for L in r["levels"]}
-        av = re.search(r"^class_availability: \[(.*)\]", md, re.M)
-        for item in (av.group(1).split(",") if av and av.group(1).strip() else []):
-            m = re.match(r'\s*"?([A-Za-z-]+(?: [A-Za-z-]+)?) (\d)"?\s*$', item)
-            if m and (m.group(1), int(m.group(2))) not in have:
-                is_ltp = int(m.group(2)) == 1 and slug in ltp.get(m.group(1), set())
-                rows.append(dict(cls=m.group(1), levels=[int(m.group(2))], cost=table_cost.get((m.group(1), title, int(m.group(2))), ""), max="", frequency=parse_frequency(""), magical=None, range="",
-                                 look_the_part=is_ltp, option="", tag="", source="Look The Part (class description)" if is_ltp else "ability header only (archetype pick, equipment row or granted)"))
         out[slug] = dict(slug=slug, title=title, kind="ability", type=typ, school=one("School"), range=one("Range"),
                          delivery=DELIVERY.get(typ, "trait" if typ == "Trait" else typ.lower()),
                          incantation=parse_incantation(one("Incantation")), materials=parse_materials(one("Materials")),
-                         sentences=sentences_of(fl), availability=rows,
+                         sentences=sentences_of(fl), availability=avail.get(slug, []),
+                         availability_conflicts=[{k: v for k, v in x.items() if k != "ability"} for x in conflicts if x["ability"] == slug],
                          source_file=f"rules/magic-and-abilities/{b}", note="")
     out.update(class_trait_entries(D))
     return out

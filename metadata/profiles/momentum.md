@@ -25,9 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Archer | 6th | - | - | - | - | - | - | - | - | - |
-| Barbarian | 6th | - | - | - | - | - | - | - | - | - |
-| Warrior | 6th | - | - | - | - | - | - | - | - | - |
+| Archer | 6th | - | - | - | - | - | - | - | - | through Sniper |
+| Barbarian | 6th | - | - | - | - | - | - | - | - | through Berserker |
+| Warrior | 6th | - | - | - | - | - | - | - | - | through Marauder |
 
 ## What it does
 

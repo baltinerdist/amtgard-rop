@@ -25,7 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Monk | 1st | - | - | - | - | - | - | (ex) | Self | - |
+| Monk | 1st | - | - | - | - | - | - | - | Self | - |
 | Healer | 5th | 1 | - | 1/Refresh | 1 | refresh | - | (m) | Other | - |
 
 ## What it does

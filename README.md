@@ -76,6 +76,10 @@ This repository restructures the Amtgard Rules of Play (V8.08 "Spongy") into mar
 - [`interoperability/`](interoperability/README.md) — per-ability and per-class reference: who has each ability at what level, who it works on or is blocked by (immunities), shared abilities, and which abilities name it. Built for "what if we move this ability from 4th to 6th level" questions. [Ability × class matrix](interoperability/MATRIX.md).
 - [`viewer/ability-chords.html`](viewer/ability-chords.html) — chord diagram of the same data (blue = shared, green = works, red = blocked).
 
+## Developer data set
+
+- [`data/`](data/README.md) — class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase limits, frequencies, choices and equipment, for spell list and class builders. Built by `scripts/build_data.py`, checked by `scripts/data_check.py`.
+
 ## Ability metadata
 
 - [`metadata/`](metadata/README.md) — a structured description of every ability, spell, trait, archetype, Meta-Magic and Equipment trait: each effect with who it lands on, for how long and under what conditions, requirements, limits, how it ends, properties and the names it references, with every rule sentence tied to a fact. Derived capabilities (causes death, holds in place, has a drawback ...), what can stop each ability, look-alikes and a per-class [duplicate check](metadata/dedupe/). Query with `scripts/meta_query.py`; tested against a [40-question acceptance battery](metadata/ACCEPTANCE.md).

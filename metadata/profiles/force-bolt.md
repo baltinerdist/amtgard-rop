@@ -25,9 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Monk | 6th | - | - | - | - | - | - | - | - | through Mystic |
 | Druid | 2nd | 1 | 2 | 2 Balls / Unlimited | 2 balls | unlimited | - | (m) | - | - |
 | Wizard | 1st | 1 | 8 | 3 Balls / Unlimited | 3 balls | unlimited | - | (m) | - | - |
-| Monk | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

@@ -26,8 +26,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Monk | 6th | - | - | - | - | - | - | - | - | through Medium |
 | Healer | 1st | 1 | - | 1/Life | 1 | life | - | (m) | Other | - |
-| Monk | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

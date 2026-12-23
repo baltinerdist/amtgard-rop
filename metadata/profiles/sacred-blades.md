@@ -26,7 +26,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paladin | 6th | - | - | - | - | - | - | - | - | - |
+| Paladin | 6th | - | - | - | - | - | - | - | - | through Inquisitor |
 
 ## What it does
 

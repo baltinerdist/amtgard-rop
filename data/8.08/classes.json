@@ -1,0 +1,5009 @@
+{
+ "$schema": "../schema/v1/classes.schema.json",
+ "schema_version": "1.0.0",
+ "edition": {
+  "id": "8.08",
+  "name": "V8.08 \"Spongy\"",
+  "date": "2026-07-25"
+ },
+ "copyright": "Copyright Amtgard International. All rights reserved. See LICENSE.",
+ "magic_points": {
+  "points_per_level": 5,
+  "unused_points_roll_down": true,
+  "text": "Magic Users may purchase five magic points from each level. Unused points from higher levels can be rolled down to lower levels. A list of all magical abilities purchased must be carried at all times. All abilities purchased by Magic Users are Magical abilities. Magic Users must have an empty hand to cast their abilities."
+ },
+ "class_levels": [
+  {
+   "level": 1,
+   "min_credits": 0,
+   "max_credits": 4
+  },
+  {
+   "level": 2,
+   "min_credits": 5,
+   "max_credits": 11
+  },
+  {
+   "level": 3,
+   "min_credits": 12,
+   "max_credits": 20
+  },
+  {
+   "level": 4,
+   "min_credits": 21,
+   "max_credits": 33
+  },
+  {
+   "level": 5,
+   "min_credits": 34,
+   "max_credits": 52
+  },
+  {
+   "level": 6,
+   "min_credits": 53,
+   "max_credits": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "anti-paladin",
+   "name": "Anti-Paladin",
+   "kind": "martial",
+   "description": "The Anti-Paladin class is designed for aggressive front-line combat, with a focus on offense and disrupting enemies.",
+   "examples": "Mordred, the Black Knight, Sir Francis Dashwood, Xolotl",
+   "garb": {
+    "text": "Metallic silver sash and medieval/sword and sorcery-looking garb. Knights may wear a white belt and a black phoenix Class Symbol instead.",
+    "sash_color": "metallic silver"
+   },
+   "requirement": {
+    "text": "Must be 6th level in at least one class.",
+    "min_level_in_any_class": 6
+   },
+   "equipment": {
+    "armor_max_points": 4,
+    "shield_max_size": "large",
+    "weapons": [
+     "all-melee",
+     "javelin"
+    ]
+   },
+   "look_the_part": {
+    "text": "Terror 1/Life (m)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "anti-paladin/ltp/terror",
+      "ability": "terror",
+      "level": 1,
+      "category": "magical",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "20'",
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "anti-paladin/1/immune-to-command",
+     "ability": "immune-to-command",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/1/immune-to-flame",
+     "ability": "immune-to-flame",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/2/poison",
+     "ability": "poison",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/3/steal-life-essence",
+     "ability": "steal-life-essence",
+     "level": 3,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/4/brutal-strike",
+     "ability": "brutal-strike",
+     "level": 4,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x10",
+      "per": "life",
+      "uses": 1,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Unlimited",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "anti-paladin/5/terror",
+     "ability": "terror",
+     "level": 5,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/6/flame-blade",
+     "ability": "flame-blade",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/6/infernal",
+     "ability": "infernal",
+     "level": 6,
+     "choice": "anti-paladin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "anti-paladin/6/corruptor",
+     "ability": "corruptor",
+     "level": 6,
+     "choice": "anti-paladin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "anti-paladin/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "anti-paladin/6/infernal",
+      "anti-paladin/6/corruptor"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "36-37",
+   "source_file": "rules/classes/anti-paladin.md"
+  },
+  {
+   "id": "archer",
+   "name": "Archer",
+   "kind": "martial",
+   "description": "The Archer class is designed for ranged combat, with a focus on strategic use of enhanced arrows.",
+   "examples": "William Tell, Odysseus, Paris of Troy, Minamoto Tametomo",
+   "garb": {
+    "text": "Orange sash and medieval/sword and sorcery looking garb",
+    "sash_color": "orange"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 2,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "short",
+     "bow"
+    ]
+   },
+   "look_the_part": {
+    "text": "Pick One Ability: Destruction Arrow, Poison Arrow, Pinning Arrow; 1 Arrow / Unlimited (ex)",
+    "magic_points": null,
+    "choose": 1,
+    "grants": [
+     {
+      "id": "archer/ltp/destruction-arrow",
+      "ability": "destruction-arrow",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1 Arrow / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     },
+     {
+      "id": "archer/ltp/poison-arrow",
+      "ability": "poison-arrow",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1 Arrow / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     },
+     {
+      "id": "archer/ltp/pinning-arrow",
+      "ability": "pinning-arrow",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1 Arrow / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "archer/1/reload",
+     "ability": "reload",
+     "level": 1,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Refresh Charge x3",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "archer/1/destruction-arrow",
+     "ability": "destruction-arrow",
+     "level": 1,
+     "choice": "archer/1/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/1/pinning-arrow",
+     "ability": "pinning-arrow",
+     "level": 1,
+     "choice": "archer/1/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/1/poison-arrow",
+     "ability": "poison-arrow",
+     "level": 1,
+     "choice": "archer/1/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/2/mend",
+     "ability": "mend",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "archer/3/destruction-arrow",
+     "ability": "destruction-arrow",
+     "level": 3,
+     "choice": "archer/3/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/3/pinning-arrow",
+     "ability": "pinning-arrow",
+     "level": 3,
+     "choice": "archer/3/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/3/poison-arrow",
+     "ability": "poison-arrow",
+     "level": 3,
+     "choice": "archer/3/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/4/suppression-arrow",
+     "ability": "suppression-arrow",
+     "level": 4,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2 Arrows / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/5/destruction-arrow",
+     "ability": "destruction-arrow",
+     "level": 5,
+     "choice": "archer/5/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/5/pinning-arrow",
+     "ability": "pinning-arrow",
+     "level": 5,
+     "choice": "archer/5/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/5/poison-arrow",
+     "ability": "poison-arrow",
+     "level": 5,
+     "choice": "archer/5/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/6/phase-arrow",
+     "ability": "phase-arrow",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2 Arrows / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/6/sniper",
+     "ability": "sniper",
+     "level": 6,
+     "choice": "archer/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "archer/6/artificer",
+     "ability": "artificer",
+     "level": 6,
+     "choice": "archer/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "archer/1/pick",
+     "level": 1,
+     "choose": 2,
+     "optional": false,
+     "options": [
+      "archer/1/destruction-arrow",
+      "archer/1/pinning-arrow",
+      "archer/1/poison-arrow"
+     ]
+    },
+    {
+     "id": "archer/3/pick",
+     "level": 3,
+     "choose": 2,
+     "optional": false,
+     "options": [
+      "archer/3/destruction-arrow",
+      "archer/3/pinning-arrow",
+      "archer/3/poison-arrow"
+     ]
+    },
+    {
+     "id": "archer/5/pick",
+     "level": 5,
+     "choose": 2,
+     "optional": false,
+     "options": [
+      "archer/5/destruction-arrow",
+      "archer/5/pinning-arrow",
+      "archer/5/poison-arrow"
+     ]
+    },
+    {
+     "id": "archer/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "archer/6/sniper",
+      "archer/6/artificer"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "38-39",
+   "source_file": "rules/classes/archer.md"
+  },
+  {
+   "id": "assassin",
+   "name": "Assassin",
+   "kind": "martial",
+   "description": "The Assassin class is designed for high-mobility, stealth-based play, with a focus on precision and hit-and-run tactics.",
+   "examples": "Ninja, Hassan-I-Sabah, Inaros, Loki",
+   "garb": {
+    "text": "Black sash and medieval/sword and sorcery looking garb",
+    "sash_color": "black"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 2,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "short",
+     "long",
+     "light-thrown",
+     "heavy-thrown",
+     "bow"
+    ]
+   },
+   "look_the_part": {
+    "text": "Pick one: Poison (Self) 1/Life Charge x3 (ex); Poison Arrow - 1 Arrow / Unlimited (ex)",
+    "magic_points": null,
+    "choose": 1,
+    "grants": [
+     {
+      "id": "assassin/ltp/poison",
+      "ability": "poison",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     },
+     {
+      "id": "assassin/ltp/poison-arrow",
+      "ability": "poison-arrow",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1 Arrow / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "assassin/1/trickery",
+     "ability": "trickery",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/1/assassinate",
+     "ability": "assassinate",
+     "level": 1,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "50'",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "assassin/1/shadow-step",
+     "ability": "shadow-step",
+     "level": 1,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Life",
+      "per": "life",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/2/poison",
+     "ability": "poison",
+     "level": 2,
+     "choice": "assassin/2/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/2/poison-arrow",
+     "ability": "poison-arrow",
+     "level": 2,
+     "choice": "assassin/2/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2 Arrows / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/3/blink",
+     "ability": "blink",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Life",
+      "per": "life",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "assassin/4/hold-person",
+     "ability": "hold-person",
+     "level": 4,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/5/teleport",
+     "ability": "teleport",
+     "level": 5,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Life",
+      "per": "life",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/6/coup-de-grace",
+     "ability": "coup-de-grace",
+     "level": 6,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/6/rogue",
+     "ability": "rogue",
+     "level": 6,
+     "choice": "assassin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "assassin/6/spy",
+     "ability": "spy",
+     "level": 6,
+     "choice": "assassin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "assassin/2/pick",
+     "level": 2,
+     "choose": 1,
+     "optional": false,
+     "options": [
+      "assassin/2/poison",
+      "assassin/2/poison-arrow"
+     ]
+    },
+    {
+     "id": "assassin/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "assassin/6/rogue",
+      "assassin/6/spy"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "40-41",
+   "source_file": "rules/classes/assassin.md"
+  },
+  {
+   "id": "barbarian",
+   "name": "Barbarian",
+   "kind": "martial",
+   "description": "The Barbarian class is designed for aggressive front-line fighting, with a focus on melee fighting and endurance.",
+   "examples": "Leif Eriksson, Attila the Hun, Alaric the Vandal",
+   "garb": {
+    "text": "White sash and medieval/sword and sorcery looking garb",
+    "sash_color": "white"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 3,
+    "shield_max_size": "medium",
+    "weapons": [
+     "all-melee",
+     "javelin",
+     "rock"
+    ]
+   },
+   "look_the_part": {
+    "text": "Rage 1/Refresh Charge x10 (ex) (Ambulant)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "barbarian/ltp/rage",
+      "ability": "rage",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Refresh Charge x10",
+       "per": "refresh",
+       "uses": 1,
+       "charge": 10,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "barbarian/1/berserk",
+     "ability": "berserk",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/1/immune-to-command",
+     "ability": "immune-to-command",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/1/immune-to-subdual",
+     "ability": "immune-to-subdual",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/2/rage",
+     "ability": "rage",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Refresh Charge x10",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "barbarian/3/adrenaline",
+     "ability": "adrenaline",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/4/rage",
+     "ability": "rage",
+     "level": 4,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Refresh Charge x10",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "barbarian/5/brutal-strike",
+     "ability": "brutal-strike",
+     "level": 5,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Unlimited",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "barbarian/6/blood-and-thunder",
+     "ability": "blood-and-thunder",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/6/raider",
+     "ability": "raider",
+     "level": 6,
+     "choice": "barbarian/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "barbarian/6/berserker",
+     "ability": "berserker",
+     "level": 6,
+     "choice": "barbarian/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "barbarian/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "barbarian/6/raider",
+      "barbarian/6/berserker"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "42-43",
+   "source_file": "rules/classes/barbarian.md"
+  },
+  {
+   "id": "monk",
+   "name": "Monk",
+   "kind": "martial",
+   "description": "The Monk class is designed for support and skirmishing, with a focus on melee combat and supporting allies.",
+   "examples": "Benkei, Shaolin Monks, the Curetes, Sumo Wrestlers",
+   "garb": {
+    "text": "Gray sash and medieval/sword and sorcery looking garb",
+    "sash_color": "gray"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 1,
+    "shield_max_size": null,
+    "weapons": [
+     "all-melee",
+     "heavy-thrown"
+    ]
+   },
+   "look_the_part": {
+    "text": "Heal 1/Life (ex)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "monk/ltp/heal",
+      "ability": "heal",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "monk/1/enlightened-soul",
+     "ability": "enlightened-soul",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "monk/1/missile-block",
+     "ability": "missile-block",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "monk/2/banish",
+     "ability": "banish",
+     "level": 2,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "monk/3/sanctuary",
+     "ability": "sanctuary",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "monk/4/heal",
+     "ability": "heal",
+     "level": 4,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "monk/5/resurrect",
+     "ability": "resurrect",
+     "level": 5,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Other",
+     "meta_magic": []
+    },
+    {
+     "id": "monk/6/innate",
+     "ability": "innate",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Life",
+      "per": "life",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "monk/6/medium",
+     "ability": "medium",
+     "level": 6,
+     "choice": "monk/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "monk/6/mystic",
+     "ability": "mystic",
+     "level": 6,
+     "choice": "monk/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "monk/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "monk/6/medium",
+      "monk/6/mystic"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "44-45",
+   "source_file": "rules/classes/monk.md"
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "kind": "martial",
+   "description": "The Paladin class is designed for support and tank roles on a team, with a focus on defense and healing.",
+   "examples": "Joan of Arc, Galahad, King Arthur, Roland, Don Quixote, Arcite, Dietrich von Bern",
+   "garb": {
+    "text": "Metallic gold sash and medieval/sword and sorcery looking garb. Knights may wear a white belt and a white phoenix Class Symbol instead.",
+    "sash_color": "metallic gold"
+   },
+   "requirement": {
+    "text": "Must be 6th level in at least one class.",
+    "min_level_in_any_class": 6
+   },
+   "equipment": {
+    "armor_max_points": 4,
+    "shield_max_size": "large",
+    "weapons": [
+     "all-melee",
+     "javelin"
+    ]
+   },
+   "look_the_part": {
+    "text": "Awe 1/Life (m)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "paladin/ltp/awe",
+      "ability": "awe",
+      "level": 1,
+      "category": "magical",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "20'",
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "paladin/1/immune-to-command",
+     "ability": "immune-to-command",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/1/immune-to-death",
+     "ability": "immune-to-death",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/2/greater-heal",
+     "ability": "greater-heal",
+     "level": 2,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/3/protection-from-evil",
+     "ability": "protection-from-evil",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Other",
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/4/greater-resurrect",
+     "ability": "greater-resurrect",
+     "level": 4,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other",
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/5/awe",
+     "ability": "awe",
+     "level": 5,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/6/protection-from-magic",
+     "ability": "protection-from-magic",
+     "level": 6,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/6/guardian",
+     "ability": "guardian",
+     "level": 6,
+     "choice": "paladin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "paladin/6/inquisitor",
+     "ability": "inquisitor",
+     "level": 6,
+     "choice": "paladin/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "paladin/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "paladin/6/guardian",
+      "paladin/6/inquisitor"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "46-47",
+   "source_file": "rules/classes/paladin.md"
+  },
+  {
+   "id": "scout",
+   "name": "Scout",
+   "kind": "martial",
+   "description": "The Scout class is designed for versatile support and control on a team, with a focus on mobility and disruption.",
+   "examples": "Megasthenes, Davy Crockett, Little John, Robin Hood, Robert Baden-Powell",
+   "garb": {
+    "text": "Green sash and medieval/sword and sorcery looking garb",
+    "sash_color": "green"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 3,
+    "shield_max_size": "small",
+    "weapons": [
+     "dagger",
+     "short",
+     "long",
+     "heavy-thrown",
+     "bow"
+    ]
+   },
+   "look_the_part": {
+    "text": "Heal 1/Life Charge x5 (ex)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "scout/ltp/heal",
+      "ability": "heal",
+      "level": 1,
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life Charge x5",
+       "per": "life",
+       "uses": 1,
+       "charge": 5,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "scout/1/tracking",
+     "ability": "tracking",
+     "level": 1,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Life Charge x3",
+      "per": "life",
+      "uses": 2,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "scout/1/evolution",
+     "ability": "evolution",
+     "level": 1,
+     "choice": null,
+     "category": "trait",
+     "frequency": null,
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/2/heal",
+     "ability": "heal",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/2/release",
+     "ability": "release",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/3/dispel-magic",
+     "ability": "dispel-magic",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/3/shadow-step",
+     "ability": "shadow-step",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/4/hold-person",
+     "ability": "hold-person",
+     "level": 4,
+     "choice": "scout/4/pick",
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/4/pinning-arrow",
+     "ability": "pinning-arrow",
+     "level": 4,
+     "choice": "scout/4/pick",
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1 Arrow / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "arrow"
+      }
+     },
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "scout/5/heal",
+     "ability": "heal",
+     "level": 5,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x5",
+      "per": "life",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/5/release",
+     "ability": "release",
+     "level": 5,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Touch",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/6/adaptive-protection",
+     "ability": "adaptive-protection",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "scout/6/hunter",
+     "ability": "hunter",
+     "level": 6,
+     "choice": "scout/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "scout/6/apex",
+     "ability": "apex",
+     "level": 6,
+     "choice": "scout/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "scout/4/pick",
+     "level": 4,
+     "choose": 1,
+     "optional": false,
+     "options": [
+      "scout/4/hold-person",
+      "scout/4/pinning-arrow"
+     ]
+    },
+    {
+     "id": "scout/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "scout/6/hunter",
+      "scout/6/apex"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "48-49",
+   "source_file": "rules/classes/scout.md"
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "kind": "martial",
+   "description": "The Warrior class is designed for frontline combat and resilience, with a focus on durability and disruption.",
+   "examples": "William Wallace, Lancelot, Achilles, Spartacus, Miyamoto Musashi, Roman Praetorians",
+   "garb": {
+    "text": "Purple sash and medieval/sword and sorcery looking garb",
+    "sash_color": "purple"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 6,
+    "shield_max_size": "large",
+    "weapons": [
+     "all-melee",
+     "javelin"
+    ]
+   },
+   "look_the_part": {
+    "text": "Insult 1/Life (m) (Ambulant)",
+    "magic_points": null,
+    "choose": null,
+    "grants": [
+     {
+      "id": "warrior/ltp/insult",
+      "ability": "insult",
+      "level": 1,
+      "category": "magical",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "20'",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    ]
+   },
+   "grants": [
+    {
+     "id": "warrior/1/harden",
+     "ability": "harden",
+     "level": 1,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "warrior/2/scavenge",
+     "ability": "scavenge",
+     "level": 2,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "warrior/3/true-grit",
+     "ability": "true-grit",
+     "level": 3,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "warrior/4/insult",
+     "ability": "insult",
+     "level": 4,
+     "choice": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'",
+     "meta_magic": [
+      "ambulant"
+     ]
+    },
+    {
+     "id": "warrior/5/shake-it-off",
+     "ability": "shake-it-off",
+     "level": 5,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": []
+    },
+    {
+     "id": "warrior/6/ancestral-armor",
+     "ability": "ancestral-armor",
+     "level": 6,
+     "choice": null,
+     "category": "extraordinary",
+     "frequency": {
+      "text": "3/Refresh Charge x10",
+      "per": "refresh",
+      "uses": 3,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Self",
+     "meta_magic": [
+      "swift"
+     ]
+    },
+    {
+     "id": "warrior/6/marauder",
+     "ability": "marauder",
+     "level": 6,
+     "choice": "warrior/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    },
+    {
+     "id": "warrior/6/juggernaut",
+     "ability": "juggernaut",
+     "level": 6,
+     "choice": "warrior/6/archetype",
+     "category": "archetype",
+     "frequency": null,
+     "range": null,
+     "meta_magic": []
+    }
+   ],
+   "choices": [
+    {
+     "id": "warrior/6/archetype",
+     "level": 6,
+     "choose": 1,
+     "optional": true,
+     "options": [
+      "warrior/6/marauder",
+      "warrior/6/juggernaut"
+     ]
+    }
+   ],
+   "purchases": [],
+   "printed_pages": "50-51",
+   "source_file": "rules/classes/warrior.md"
+  },
+  {
+   "id": "bard",
+   "name": "Bard",
+   "kind": "magic-user",
+   "description": "The Bard class is designed for battlefield control, with a focus on enhancing itself and allies while hindering enemies.",
+   "examples": "William Shakespeare, Alan-a-Dale, Homer, Scheherazade, Circe, Bragi, Snorri Sturluson",
+   "garb": {
+    "text": "Light blue sash and medieval/sword and sorcery looking garb",
+    "sash_color": "light blue"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 0,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "magic-staff"
+    ]
+   },
+   "look_the_part": {
+    "text": "1 extra magic point at the Bard's highest level.",
+    "magic_points": 1,
+    "choose": null,
+    "grants": []
+   },
+   "grants": [],
+   "choices": [],
+   "purchases": [
+    {
+     "id": "bard/1/confidence",
+     "ability": "confidence",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "bard/1/equipment-weapon-short",
+     "ability": "equipment-weapon-short",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/1/experienced",
+     "ability": "experienced",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/1/insult",
+     "ability": "insult",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/1/release",
+     "ability": "release",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "bard/1/shove",
+     "ability": "shove",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/1/song-of-determination",
+     "ability": "song-of-determination",
+     "level": 1,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/2/empower",
+     "ability": "empower",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "bard/2/equipment-armor-1-point",
+     "ability": "equipment-armor-1-point",
+     "level": 2,
+     "cost": 3,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/2/greater-release",
+     "ability": "greater-release",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/2/innate",
+     "ability": "innate",
+     "level": 2,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "bard/2/mend",
+     "ability": "mend",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "bard/2/song-of-battle",
+     "ability": "song-of-battle",
+     "level": 2,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/2/song-of-visit",
+     "ability": "song-of-visit",
+     "level": 2,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/3/awe",
+     "ability": "awe",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/3/battlefield-triage",
+     "ability": "battlefield-triage",
+     "level": 3,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "bard/3/break-concentration",
+     "ability": "break-concentration",
+     "level": 3,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/3/extension",
+     "ability": "extension",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "bard/3/equipment-shield-small",
+     "ability": "equipment-shield-small",
+     "level": 3,
+     "cost": 2,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/3/song-of-freedom",
+     "ability": "song-of-freedom",
+     "level": 3,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/4/amplification",
+     "ability": "amplification",
+     "level": 4,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "bard/4/equipment-weapon-long",
+     "ability": "equipment-weapon-long",
+     "level": 4,
+     "cost": 3,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/4/restoration",
+     "ability": "restoration",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "bard/4/sleight-of-mind",
+     "ability": "sleight-of-mind",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "bard/4/song-of-deflection",
+     "ability": "song-of-deflection",
+     "level": 4,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/4/song-of-power",
+     "ability": "song-of-power",
+     "level": 4,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/4/suppress-aura",
+     "ability": "suppress-aura",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "50'"
+    },
+    {
+     "id": "bard/4/swift",
+     "ability": "swift",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "bard/4/terror",
+     "ability": "terror",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/5/agoraphobia",
+     "ability": "agoraphobia",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/5/ambulant",
+     "ability": "ambulant",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "bard/5/discordia",
+     "ability": "discordia",
+     "level": 5,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/5/equipment-shield-medium",
+     "ability": "equipment-shield-medium",
+     "level": 5,
+     "cost": 3,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/5/heart-of-the-swarm",
+     "ability": "heart-of-the-swarm",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/5/lost",
+     "ability": "lost",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "bard/5/song-of-survival",
+     "ability": "song-of-survival",
+     "level": 5,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/6/combat-caster",
+     "ability": "combat-caster",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/6/dervish",
+     "ability": "dervish",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/6/equipment-armor-1-point",
+     "ability": "equipment-armor-1-point",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/6/legend",
+     "ability": "legend",
+     "level": 6,
+     "cost": 1,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "bard/6/silver-tongue",
+     "ability": "silver-tongue",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "bard/6/song-of-interference",
+     "ability": "song-of-interference",
+     "level": 6,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "bard/6/stun",
+     "ability": "stun",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    }
+   ],
+   "printed_pages": "52-53",
+   "source_file": "rules/classes/bard.md"
+  },
+  {
+   "id": "druid",
+   "name": "Druid",
+   "kind": "magic-user",
+   "description": "The Druid class is designed for versatile support and fighting, with a focus on empowering allies and hindering enemies.",
+   "examples": "Johnny Appleseed, Lady of the Lake, Baba Yaga, Bé Chuille",
+   "garb": {
+    "text": "Brown sash and medieval/sword and sorcery looking garb",
+    "sash_color": "brown"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 0,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "magic-staff"
+    ]
+   },
+   "look_the_part": {
+    "text": "1 extra magic point at the Druid's highest level.",
+    "magic_points": 1,
+    "choose": null,
+    "grants": []
+   },
+   "grants": [],
+   "choices": [],
+   "purchases": [
+    {
+     "id": "druid/1/barkskin",
+     "ability": "barkskin",
+     "level": 1,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x10",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/1/entangle",
+     "ability": "entangle",
+     "level": 1,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "2 Balls / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "druid/1/equipment-weapon-short",
+     "ability": "equipment-weapon-short",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/1/experienced",
+     "ability": "experienced",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/1/harden-armor",
+     "ability": "harden-armor",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/1/heat-weapon",
+     "ability": "heat-weapon",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "druid/1/mend",
+     "ability": "mend",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/2/corrosive-mist",
+     "ability": "corrosive-mist",
+     "level": 2,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/2/equipment-shield-small",
+     "ability": "equipment-shield-small",
+     "level": 2,
+     "cost": 4,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/2/force-bolt",
+     "ability": "force-bolt",
+     "level": 2,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "2 Balls / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "druid/2/gift-of-earth",
+     "ability": "gift-of-earth",
+     "level": 2,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/2/heal",
+     "ability": "heal",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/2/innate",
+     "ability": "innate",
+     "level": 2,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "druid/2/poison",
+     "ability": "poison",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/2/release",
+     "ability": "release",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/2/stoneform",
+     "ability": "stoneform",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x3",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "druid/3/attuned",
+     "ability": "attuned",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/3/bear-strength",
+     "ability": "bear-strength",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/3/dispel-magic",
+     "ability": "dispel-magic",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "druid/3/extension",
+     "ability": "extension",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "druid/3/gift-of-fire",
+     "ability": "gift-of-fire",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/3/greater-mend",
+     "ability": "greater-mend",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/3/icy-blast",
+     "ability": "icy-blast",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "druid/3/regeneration",
+     "ability": "regeneration",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/3/stoneskin",
+     "ability": "stoneskin",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/4/equipment-weapon-long",
+     "ability": "equipment-weapon-long",
+     "level": 4,
+     "cost": 4,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/4/flame-blade",
+     "ability": "flame-blade",
+     "level": 4,
+     "cost": 2,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/4/gift-of-water",
+     "ability": "gift-of-water",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/4/golem",
+     "ability": "golem",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/4/iceball",
+     "ability": "iceball",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "druid/4/lycanthropy",
+     "ability": "lycanthropy",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/4/swift",
+     "ability": "swift",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "druid/4/teleport",
+     "ability": "teleport",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "druid/5/ambulant",
+     "ability": "ambulant",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "druid/5/equipment-weapon-great",
+     "ability": "equipment-weapon-great",
+     "level": 5,
+     "cost": 5,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/5/essence-graft",
+     "ability": "essence-graft",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/5/gift-of-air",
+     "ability": "gift-of-air",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/5/heart-of-the-swarm",
+     "ability": "heart-of-the-swarm",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "druid/5/ironskin",
+     "ability": "ironskin",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/5/poison-glands",
+     "ability": "poison-glands",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/5/resurrect",
+     "ability": "resurrect",
+     "level": 5,
+     "cost": 2,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/5/troll-blood",
+     "ability": "troll-blood",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/6/avatar-of-nature",
+     "ability": "avatar-of-nature",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/6/call-lightning",
+     "ability": "call-lightning",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "druid/6/naturalize-magic",
+     "ability": "naturalize-magic",
+     "level": 6,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "druid/6/ranger",
+     "ability": "ranger",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/6/snaring-vines",
+     "ability": "snaring-vines",
+     "level": 6,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "druid/6/summoner",
+     "ability": "summoner",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "druid/6/toxic-blades",
+     "ability": "toxic-blades",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "druid/6/word-of-mending",
+     "ability": "word-of-mending",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    }
+   ],
+   "printed_pages": "54-55",
+   "source_file": "rules/classes/druid.md"
+  },
+  {
+   "id": "healer",
+   "name": "Healer",
+   "kind": "magic-user",
+   "description": "The Healer class is designed for support and protection, with a focus on restoring and fortifying allies.",
+   "examples": "Hippocrates, Chiron, Galenus, and the Hospitaller",
+   "garb": {
+    "text": "Red sash and medieval/sword and sorcery looking garb",
+    "sash_color": "red"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 0,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "magic-staff"
+    ]
+   },
+   "look_the_part": {
+    "text": "1 extra magic point at the Healer's highest level.",
+    "magic_points": 1,
+    "choose": null,
+    "grants": []
+   },
+   "grants": [],
+   "choices": [],
+   "purchases": [
+    {
+     "id": "healer/1/banish",
+     "ability": "banish",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/1/blessing-against-wounds",
+     "ability": "blessing-against-wounds",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/1/equipment-shield-small",
+     "ability": "equipment-shield-small",
+     "level": 1,
+     "cost": 2,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/1/equipment-weapon-short",
+     "ability": "equipment-weapon-short",
+     "level": 1,
+     "cost": 3,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/1/experienced",
+     "ability": "experienced",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/1/harden",
+     "ability": "harden",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/1/heal",
+     "ability": "heal",
+     "level": 1,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/1/release",
+     "ability": "release",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Life Charge x3",
+      "per": "life",
+      "uses": 2,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/2/adaptive-blessing",
+     "ability": "adaptive-blessing",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/2/entangle",
+     "ability": "entangle",
+     "level": 2,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "2 Balls / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "healer/2/equipment-weapon-hinged",
+     "ability": "equipment-weapon-hinged",
+     "level": 2,
+     "cost": 3,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/2/greater-release",
+     "ability": "greater-release",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/2/hold-person",
+     "ability": "hold-person",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/2/innate",
+     "ability": "innate",
+     "level": 2,
+     "cost": 2,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "healer/2/sever-spirit",
+     "ability": "sever-spirit",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/2/shove",
+     "ability": "shove",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/2/summon-dead",
+     "ability": "summon-dead",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "50'"
+    },
+    {
+     "id": "healer/3/adaptive-protection",
+     "ability": "adaptive-protection",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/3/astral-intervention",
+     "ability": "astral-intervention",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/3/equipment-shield-medium",
+     "ability": "equipment-shield-medium",
+     "level": 3,
+     "cost": 2,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/3/extension",
+     "ability": "extension",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "healer/3/greater-harden",
+     "ability": "greater-harden",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/3/iceball",
+     "ability": "iceball",
+     "level": 3,
+     "cost": 1,
+     "max": 3,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "healer/3/mend",
+     "ability": "mend",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/3/raise-dead",
+     "ability": "raise-dead",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/3/resurrect",
+     "ability": "resurrect",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x5",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 5,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/4/blessing-against-harm",
+     "ability": "blessing-against-harm",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/4/circle-of-protection",
+     "ability": "circle-of-protection",
+     "level": 4,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x10",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 10,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/4/dispel-magic",
+     "ability": "dispel-magic",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/4/greater-heal",
+     "ability": "greater-heal",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/4/imbue",
+     "ability": "imbue",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/4/protection-from-projectiles",
+     "ability": "protection-from-projectiles",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/4/swift",
+     "ability": "swift",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "healer/4/teleport",
+     "ability": "teleport",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/5/abeyance",
+     "ability": "abeyance",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "healer/5/ambulant",
+     "ability": "ambulant",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "healer/5/blessed-aura",
+     "ability": "blessed-aura",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/5/enlightened-soul",
+     "ability": "enlightened-soul",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/5/greater-resurrect",
+     "ability": "greater-resurrect",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/5/steal-life-essence",
+     "ability": "steal-life-essence",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "healer/5/undead-minion",
+     "ability": "undead-minion",
+     "level": 5,
+     "cost": 2,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/6/ancestral-armor",
+     "ability": "ancestral-armor",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/6/mass-healing",
+     "ability": "mass-healing",
+     "level": 6,
+     "cost": 1,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "healer/6/necromancer",
+     "ability": "necromancer",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/6/persistent",
+     "ability": "persistent",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "healer/6/phoenix-tears",
+     "ability": "phoenix-tears",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/6/priest",
+     "ability": "priest",
+     "level": 6,
+     "cost": 1,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "healer/6/protection-from-magic",
+     "ability": "protection-from-magic",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "healer/6/stun",
+     "ability": "stun",
+     "level": 6,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "healer/6/warder",
+     "ability": "warder",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    }
+   ],
+   "printed_pages": "56-57",
+   "source_file": "rules/classes/healer.md"
+  },
+  {
+   "id": "wizard",
+   "name": "Wizard",
+   "kind": "magic-user",
+   "description": "The Wizard class is designed for powerful ranged offense and battlefield control, with a focus on damaging and disrupting enemies.",
+   "examples": "Morgana le Fey, Merlin, The Wicked Witch of the West, Carman, Abe no Seimei",
+   "garb": {
+    "text": "Yellow sash and medieval/sword and sorcery looking garb",
+    "sash_color": "yellow"
+   },
+   "requirement": null,
+   "equipment": {
+    "armor_max_points": 0,
+    "shield_max_size": null,
+    "weapons": [
+     "dagger",
+     "magic-staff"
+    ]
+   },
+   "look_the_part": {
+    "text": "1 extra magic point at the Wizard's highest level.",
+    "magic_points": 1,
+    "choose": null,
+    "grants": []
+   },
+   "grants": [],
+   "choices": [],
+   "purchases": [
+    {
+     "id": "wizard/1/banish",
+     "ability": "banish",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/1/equipment-weapon-short",
+     "ability": "equipment-weapon-short",
+     "level": 1,
+     "cost": 2,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/1/experienced",
+     "ability": "experienced",
+     "level": 1,
+     "cost": 2,
+     "max": 2,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/1/force-barrier",
+     "ability": "force-barrier",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "wizard/1/force-bolt",
+     "ability": "force-bolt",
+     "level": 1,
+     "cost": 1,
+     "max": 8,
+     "category": "magical",
+     "frequency": {
+      "text": "3 Balls / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 3,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/1/heat-weapon",
+     "ability": "heat-weapon",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/1/mend",
+     "ability": "mend",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "wizard/1/shove",
+     "ability": "shove",
+     "level": 1,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life Charge x3",
+      "per": "life",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/2/astral-intervention",
+     "ability": "astral-intervention",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/2/break-concentration",
+     "ability": "break-concentration",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/2/entangle",
+     "ability": "entangle",
+     "level": 2,
+     "cost": 1,
+     "max": 3,
+     "category": "magical",
+     "frequency": {
+      "text": "2 Balls / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 2,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/2/innate",
+     "ability": "innate",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/2/planar-grounding",
+     "ability": "planar-grounding",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/2/release",
+     "ability": "release",
+     "level": 2,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "wizard/2/suppression-bolt",
+     "ability": "suppression-bolt",
+     "level": 2,
+     "cost": 1,
+     "max": 3,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/2/teleport",
+     "ability": "teleport",
+     "level": 2,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "wizard/3/dispel-magic",
+     "ability": "dispel-magic",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x3",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/3/dragged-below",
+     "ability": "dragged-below",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/3/extension",
+     "ability": "extension",
+     "level": 3,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/3/greater-mend",
+     "ability": "greater-mend",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "wizard/3/hold-person",
+     "ability": "hold-person",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/3/iceball",
+     "ability": "iceball",
+     "level": 3,
+     "cost": 1,
+     "max": 3,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/3/lightning-bolt",
+     "ability": "lightning-bolt",
+     "level": 3,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/3/ravage",
+     "ability": "ravage",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Life",
+      "per": "life",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/3/shatter-weapon",
+     "ability": "shatter-weapon",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/3/throw",
+     "ability": "throw",
+     "level": 3,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/4/destroy-armor",
+     "ability": "destroy-armor",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "2/Refresh",
+      "per": "refresh",
+      "uses": 2,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/4/dimensional-rift",
+     "ability": "dimensional-rift",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/4/fireball",
+     "ability": "fireball",
+     "level": 4,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/4/icy-blast",
+     "ability": "icy-blast",
+     "level": 4,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/4/shatter",
+     "ability": "shatter",
+     "level": 4,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/4/suppress-aura",
+     "ability": "suppress-aura",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "50'"
+    },
+    {
+     "id": "wizard/4/swift",
+     "ability": "swift",
+     "level": 4,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/4/vampirism",
+     "ability": "vampirism",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "wizard/4/wounding",
+     "ability": "wounding",
+     "level": 4,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh Charge x3",
+      "per": "refresh",
+      "uses": 1,
+      "charge": 3,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/5/ambulant",
+     "ability": "ambulant",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/5/blessing-against-harm",
+     "ability": "blessing-against-harm",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "wizard/5/contagion",
+     "ability": "contagion",
+     "level": 5,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "wizard/5/equipment-weapon-long",
+     "ability": "equipment-weapon-long",
+     "level": 5,
+     "cost": 4,
+     "max": 1,
+     "category": "trait",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/5/phase-bolt",
+     "ability": "phase-bolt",
+     "level": 5,
+     "cost": 1,
+     "max": 4,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/5/pyrotechnics",
+     "ability": "pyrotechnics",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "50'"
+    },
+    {
+     "id": "wizard/5/steal-life-essence",
+     "ability": "steal-life-essence",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Life",
+      "per": "life",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    },
+    {
+     "id": "wizard/5/void-touched",
+     "ability": "void-touched",
+     "level": 5,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "wizard/6/battlemage",
+     "ability": "battlemage",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/6/elemental-barrage",
+     "ability": "elemental-barrage",
+     "level": 6,
+     "cost": 1,
+     "max": 2,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Self"
+    },
+    {
+     "id": "wizard/6/evoker",
+     "ability": "evoker",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/6/finger-of-death",
+     "ability": "finger-of-death",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "20'"
+    },
+    {
+     "id": "wizard/6/persistent",
+     "ability": "persistent",
+     "level": 6,
+     "cost": 2,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/6/protection-from-magic",
+     "ability": "protection-from-magic",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Other"
+    },
+    {
+     "id": "wizard/6/sphere-of-annihilation",
+     "ability": "sphere-of-annihilation",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "magical",
+     "frequency": {
+      "text": "1 Ball / Unlimited",
+      "per": "unlimited",
+      "uses": null,
+      "charge": null,
+      "carry": {
+       "count": 1,
+       "unit": "ball"
+      }
+     },
+     "range": null
+    },
+    {
+     "id": "wizard/6/warlock",
+     "ability": "warlock",
+     "level": 6,
+     "cost": 2,
+     "max": 1,
+     "category": "archetype",
+     "frequency": null,
+     "range": null
+    },
+    {
+     "id": "wizard/6/word-of-mending",
+     "ability": "word-of-mending",
+     "level": 6,
+     "cost": 1,
+     "max": null,
+     "category": "magical",
+     "frequency": {
+      "text": "1/Refresh",
+      "per": "refresh",
+      "uses": 1,
+      "charge": null,
+      "carry": null
+     },
+     "range": "Touch"
+    }
+   ],
+   "printed_pages": "58-59",
+   "source_file": "rules/classes/wizard.md"
+  }
+ ],
+ "source_conflicts": [
+  {
+   "class": "scout",
+   "ability": "evolution",
+   "class_page_levels": [
+    1
+   ],
+   "ability_header_level": 4,
+   "used": "class_page"
+  },
+  {
+   "class": "scout",
+   "ability": "pinning-arrow",
+   "class_page_levels": [
+    4
+   ],
+   "ability_header_level": 5,
+   "used": "class_page"
+  }
+ ]
+}

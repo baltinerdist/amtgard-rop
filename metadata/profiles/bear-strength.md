@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Barbarian | 6th | - | - | - | - | - | - | - | - | through Raider |
 | Druid | 3rd | 1 | - | 1/Refresh | 1 | refresh | - | (m) | Other | - |
-| Barbarian | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

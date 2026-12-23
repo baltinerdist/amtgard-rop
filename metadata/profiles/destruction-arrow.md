@@ -25,7 +25,10 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Archer | 1st, 3rd, 5th | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 1st | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 3rd | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 5th | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Pick two of three |
+| Archer | 1st | - | - | 1 Arrow / Unlimited | 1 arrows | unlimited | - | (ex) | - | Look The Part |
 
 ## What it does
 

@@ -25,8 +25,9 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Barbarian | 2nd, 4th | - | - | 1/Refresh Charge x10 | 1 | refresh | x10 | (ex) | Self | Ambulant |
-| Barbarian | 1st | - | - | - | - | - | - | - | - | Look The Part |
+| Barbarian | 2nd | - | - | 1/Refresh Charge x10 | 1 | refresh | x10 | (ex) | Self | Ambulant |
+| Barbarian | 4th | - | - | 1/Refresh Charge x10 | 1 | refresh | x10 | (ex) | Self | Ambulant |
+| Barbarian | 1st | - | - | 1/Refresh Charge x10 | 1 | refresh | x10 | (ex) | Self | Ambulant; Look The Part |
 
 ## What it does
 

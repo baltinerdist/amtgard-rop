@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Paladin | 6th | - | - | - | - | - | - | - | - | through Guardian |
 | Healer | 4th | 1 | 2 | 2/Refresh | 2 | refresh | - | (m) | Other | - |
-| Paladin | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

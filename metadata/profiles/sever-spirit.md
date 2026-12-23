@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Monk | 6th | - | - | - | - | - | - | - | - | through Medium |
 | Healer | 2nd | 1 | - | 1/Life Charge x3 | 1 | life | x3 | (m) | 20' | - |
-| Monk | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 
@@ -67,7 +67,7 @@ Derived from the other records: abilities and traits that make their bearer immu
 
 | Protection | How | Who has it |
 | --- | --- | --- |
-| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard |
+| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard, Scout |
 | [Blessed Aura](blessed-aura.md) | Resistant to the next source | Healer |
 | [Blessing Against Harm](blessing-against-harm.md) | Resistant to the next source | Healer, Wizard |
 | [Sanctuary](sanctuary.md) | Unaffected by hostile actions within 20ft | Monk |

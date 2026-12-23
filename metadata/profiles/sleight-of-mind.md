@@ -25,6 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scout | 6th | - | - | - | - | - | - | - | - | through Apex |
 | Bard | 4th | 1 | - | 1/Refresh | 1 | refresh | - | (m) | Other | - |
 
 ## What it does

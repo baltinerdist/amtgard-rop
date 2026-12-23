@@ -25,8 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Warrior | 6th | - | - | - | - | - | - | - | - | through Juggernaut |
 | Druid | 1st | 1 | - | 1/Life | 1 | life | - | (m) | Other | - |
-| Warrior | 6th | - | - | - | - | - | - | - | - | - |
 
 ## What it does
 

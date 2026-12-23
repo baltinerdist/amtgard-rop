@@ -25,7 +25,8 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Scout | 2nd, 5th | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Touch | - |
+| Scout | 2nd | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Touch | - |
+| Scout | 5th | - | - | 1/Life Charge x3 | 1 | life | x3 | (ex) | Touch | - |
 | Bard | 1st | 1 | - | 1/Life | 1 | life | - | (m) | Touch | - |
 | Druid | 2nd | 1 | - | 1/Life | 1 | life | - | (m) | Touch | - |
 | Healer | 1st | 1 | - | 2/Life Charge x3 | 2 | life | x3 | (m) | Touch | - |

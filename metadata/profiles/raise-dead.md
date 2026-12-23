@@ -58,7 +58,7 @@ Derived from the other records: abilities and traits that make their bearer immu
 
 | Protection | How | Who has it |
 | --- | --- | --- |
-| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard |
+| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard, Scout |
 | [Golem](golem.md) | Immune | Druid |
 | [Immune to Death](immune-to-death.md) | Immune | Paladin |
 | [Protection from Evil](protection-from-evil.md) | Immune | Paladin |

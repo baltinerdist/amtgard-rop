@@ -25,10 +25,10 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bard | 1st | 2 | - | - | - | - | - | - | - | - |
-| Druid | 1st | 2 | - | - | - | - | - | - | - | - |
-| Healer | 1st | 3 | - | - | - | - | - | - | - | - |
-| Wizard | 1st | 2 | - | - | - | - | - | - | - | - |
+| Bard | 1st | 2 | 2 | - | - | - | - | - | - | - |
+| Druid | 1st | 2 | 2 | - | - | - | - | - | - | - |
+| Healer | 1st | 3 | 2 | - | - | - | - | - | - | - |
+| Wizard | 1st | 2 | 1 | - | - | - | - | - | - | - |
 
 ## What it does
 

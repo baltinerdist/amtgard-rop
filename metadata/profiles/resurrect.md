@@ -56,7 +56,7 @@ Derived from the other records: abilities and traits that make their bearer immu
 
 | Protection | How | Who has it |
 | --- | --- | --- |
-| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard |
+| [Sleight of Mind](sleight-of-mind.md) | Enchantments cannot be removed | Bard, Scout |
 | [Blessed Aura](blessed-aura.md) | Resistant to the next source | Healer |
 | [Blessing Against Harm](blessing-against-harm.md) | Resistant to the next source | Healer, Wizard |
 | [Sanctuary](sanctuary.md) | Unaffected by hostile actions within 20ft | Monk |

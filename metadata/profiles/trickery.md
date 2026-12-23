@@ -25,7 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Assassin | 1st | - | - | - | - | - | - | (ex) | Self | - |
+| Assassin | 1st | - | - | - | - | - | - | - | Self | - |
 
 ## What it does
 

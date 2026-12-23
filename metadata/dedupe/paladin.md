@@ -15,7 +15,7 @@ For 30 seconds a target within 20' may not attack or cast Magic at the caster or
 
 | Relation | Ability | On | Differences | Wording |
 | --- | --- | --- | --- | --- |
-| same-effects-different-numbers | [Terror](../profiles/terror.md) | Anti-Paladin 5th, Bard 4th, Anti-Paladin 1st | Must keep away: feet 20, 30 s vs feet 50, 30 s; school: Command vs Death | “20'” vs “50'” |
+| same-effects-different-numbers | [Terror](../profiles/terror.md) | Anti-Paladin 1st,5th, Bard 4th | Must keep away: feet 20, 30 s vs feet 50, 30 s; school: Command vs Death | “20'” vs “50'” |
 
 ## [Greater Heal](../profiles/greater-heal.md)
 
@@ -23,7 +23,7 @@ Heals all wounds on a touched player, even if they are Cursed.
 
 | Relation | Ability | On | Differences | Wording |
 | --- | --- | --- | --- | --- |
-| same-effects-different-numbers | [Heal](../profiles/heal.md) | Monk 4th, Scout 2nd,5th, Druid 2nd, Healer 1st, Monk 1st, Scout 1st | Heals wounds: amount all, instant vs amount one, instant; property only in Greater Heal: bypass-cursed | “All wounds are healed” vs “Target player heals a wound”; “Ignores the Cursed State .” vs nothing |
+| same-effects-different-numbers | [Heal](../profiles/heal.md) | Monk 1st,4th, Scout 1st,2nd,5th, Druid 2nd, Healer 1st | Heals wounds: amount all, instant vs amount one, instant; property only in Greater Heal: bypass-cursed | “All wounds are healed” vs “Target player heals a wound”; “Ignores the Cursed State .” vs nothing |
 | overlap | [Adrenaline](../profiles/adrenaline.md) | Barbarian 3rd | only Greater Heal: Heals wounds (target, amount all, instant); only Adrenaline: Heals wounds (caster, amount one, instant); requirement only in Adrenaline: immediately-after-kill; property only in Greater Heal: bypass-cursed; property only in Adrenaline: kill-trigger; range: Touch vs Self | “All wounds are healed” vs “Caster heals a wound”; “Ignores the Cursed State” vs “Kill Trigger” |
 
 ## [Greater Resurrect](../profiles/greater-resurrect.md)

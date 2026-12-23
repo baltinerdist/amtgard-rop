@@ -25,7 +25,7 @@ generated_by: scripts/meta_build.py
 
 | Class | Level | Cost | Max | Frequency | Uses | Per | Charge | (m)/(ex) | Range | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Barbarian | 1st | - | - | - | - | - | - | (ex) | Self | - |
+| Barbarian | 1st | - | - | - | - | - | - | - | Self | - |
 
 ## What it does
 
