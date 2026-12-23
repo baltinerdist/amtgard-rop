@@ -92,6 +92,7 @@
       "additionalProperties": false,
       "required": [
         "id",
+        "ability_id",
         "name",
         "kind",
         "type",
@@ -110,6 +111,11 @@
       "properties": {
         "id": {
           "$ref": "#/$defs/slug"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "name": {
           "type": "string",

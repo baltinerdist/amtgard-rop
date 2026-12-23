@@ -107,6 +107,7 @@
         "required": [
           "class",
           "ability",
+          "ability_id",
           "class_page_levels",
           "ability_header_level",
           "used"
@@ -117,6 +118,11 @@
           },
           "ability": {
             "$ref": "#/$defs/slug"
+          },
+          "ability_id": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
           },
           "class_page_levels": {
             "type": "array",
@@ -264,6 +270,7 @@
       "required": [
         "id",
         "ability",
+        "ability_id",
         "level",
         "choice",
         "category",
@@ -280,6 +287,11 @@
         "ability": {
           "$ref": "#/$defs/slug",
           "description": "id in abilities.json"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "level": {
           "type": "integer",
@@ -344,6 +356,7 @@
       "required": [
         "id",
         "ability",
+        "ability_id",
         "level",
         "category",
         "frequency",
@@ -359,6 +372,11 @@
         "ability": {
           "$ref": "#/$defs/slug",
           "description": "id in abilities.json"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "level": {
           "type": "integer",
@@ -458,6 +476,7 @@
       "required": [
         "id",
         "ability",
+        "ability_id",
         "level",
         "cost",
         "max",
@@ -474,6 +493,11 @@
         "ability": {
           "$ref": "#/$defs/slug",
           "description": "id in abilities.json"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "level": {
           "type": "integer",

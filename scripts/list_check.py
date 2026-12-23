@@ -41,19 +41,23 @@ def random_list(data, rnd):
     for r in chosen:
         count = rnd.choice([1, 1, 1, 2, 3]) if "cost" in r else rnd.choice([1] * 15 + [2])
         p = {"Count": count}
-        if rnd.random() < .5:
+        way = rnd.random()
+        if way < .25:
             p["Row"] = r["id"]
         else:
-            p["Ability"] = rnd.choice([r["ability"], names[r["ability"]]])
+            if way < .75:
+                p["AbilityId"] = r["ability_id"]
+            else:
+                p["Ability"] = rnd.choice([r["ability"], names[r["ability"]]])
             if rnd.random() < .8:
                 p["Level"] = "ltp" if r in ltp else r["level"]
         picks.append(p)
     exp = next((r for r in options if r["ability"] == "experienced"), None)
     if exp and picks and rnd.random() < .5:
-        picks = [p for p in picks if "experienced" not in (p.get("Row", "") + p.get("Ability", "")).lower()] + [{"Row": exp["id"]}]
+        picks = [p for p in picks if "experienced" not in (p.get("Row", "") + p.get("Ability", "")).lower() and p.get("AbilityId") != exp["ability_id"]] + [{"Row": exp["id"]}]
         rnd.choice(picks[:-1] or picks)["Experienced"] = rnd.choice([1, 1, 1, 1, 2])
     if rnd.random() < .03:
-        picks.append({"Ability": "Meteor Swarm"})
+        picks.append(rnd.choice([{"Ability": "Meteor Swarm"}, {"AbilityId": 9999}]))
     return {"Format": 1, "Edition": "V" + data["classes"]["edition"]["id"], "Class": rnd.choice([c["id"], c["name"]]), "Level": level, "LookThePart": look, "Picks": picks}
 
 

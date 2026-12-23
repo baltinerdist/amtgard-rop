@@ -33,6 +33,10 @@ Reviewed against ORK3 commit `1aac07c`.
 [`modifiers.json`](../../data/8.08/modifiers.json), minus those that have their own column. How to apply each `op` is in
 [the data README](../../data/README.md#applying-archetypes-and-experienced), and [`scripts/character.py`](../../scripts/character.py) is a working example.
 
+**`ability_id` is the permanent [Amtgard ID](../../data/README.md#amtgard-ids).** `ork_rop_ability` has one row per ability per edition, so Fireball's rules in V8.08
+and in a later edition are two rows with the same `ability_id`. `rop_ability_id` is the key of one such row, for joins inside an edition. Outside these
+tables, always use `ability_id`.
+
 ## Loading it
 
 ```bash
@@ -40,11 +44,22 @@ mariadb -u root -p ork < database/ork3/rules-of-play-schema.sql
 mariadb -u root -p ork < database/ork3/rules-of-play-8.08-data.sql   # prints nothing if every class matched ork_class
 ```
 
-Both can be run again. A reload updates rows in place and **keeps their ids**, so a saved spell list can point at `class_ability_id`. It
+Both can be run again. A reload updates rows in place and **keeps their ids**, and a new edition is added
+beside the old one. Saved spell lists should store the edition, class, level and `ability_id`. A reload
 deletes rows that are no longer in the rules. If a player table has a restricting foreign key to such a row, the whole load fails and
 changes nothing. The first edition loaded becomes current; a later one waits until someone sets `is_current`.
 
 ## Example queries
+
+How an ability changed from edition to edition:
+
+```sql
+SELECT e.name AS edition, a.name, a.type, a.range_text, a.effect
+FROM ork_rop_ability a
+JOIN ork_rop_edition e ON e.edition_id = a.edition_id
+WHERE a.ability_id = 62
+ORDER BY e.release_date;
+```
 
 The Wizard list, for a 4th level player:
 
@@ -53,7 +68,7 @@ SELECT r.level, a.name, r.cost, r.max_purchases, r.freq_text, r.range_text, a.sc
 FROM ork_rop_edition e
 JOIN ork_rop_class c ON c.edition_id = e.edition_id AND c.slug = 'wizard'
 JOIN ork_rop_class_ability r ON r.rop_class_id = c.rop_class_id AND r.source = 'purchase'
-JOIN ork_rop_ability a ON a.ability_id = r.ability_id
+JOIN ork_rop_ability a ON a.rop_ability_id = r.rop_ability_id
 WHERE e.is_current = 1 AND r.level <= 4
 ORDER BY r.level, r.sort_order;
 ```
@@ -66,7 +81,7 @@ FROM ork_class k
 JOIN ork_rop_class c ON c.class_id = k.class_id
 JOIN ork_rop_edition e ON e.edition_id = c.edition_id AND e.is_current = 1
 JOIN ork_rop_class_ability r ON r.rop_class_id = c.rop_class_id AND r.source = 'class'
-JOIN ork_rop_ability a ON a.ability_id = r.ability_id
+JOIN ork_rop_ability a ON a.rop_ability_id = r.rop_ability_id
 LEFT JOIN ork_rop_class_choice p ON p.class_choice_id = r.class_choice_id
 WHERE k.name = 'Scout' AND r.level <= 5
 ORDER BY r.level, r.sort_order;
@@ -78,7 +93,7 @@ Every class that gets Heal:
 SELECT c.name, r.source, r.level, r.cost, r.freq_text, r.range_text
 FROM ork_rop_edition e
 JOIN ork_rop_ability a ON a.edition_id = e.edition_id AND a.slug = 'heal'
-JOIN ork_rop_class_ability r ON r.ability_id = a.ability_id
+JOIN ork_rop_class_ability r ON r.rop_ability_id = a.rop_ability_id
 JOIN ork_rop_class c ON c.rop_class_id = r.rop_class_id
 WHERE e.is_current = 1
 ORDER BY c.sort_order, r.level;
@@ -90,9 +105,9 @@ What the Apex Archetype changes:
 SELECT x.sort_order, x.op, x.rule_text, g.name AS gains, GROUP_CONCAT(r.slug ORDER BY r.slug) AS applies_to
 FROM ork_rop_edition e
 JOIN ork_rop_ability a ON a.edition_id = e.edition_id AND a.slug = 'apex'
-JOIN ork_rop_modifier m ON m.ability_id = a.ability_id
+JOIN ork_rop_modifier m ON m.rop_ability_id = a.rop_ability_id
 JOIN ork_rop_modifier_effect x ON x.modifier_id = m.modifier_id
-LEFT JOIN ork_rop_ability g ON g.ability_id = x.ability_id
+LEFT JOIN ork_rop_ability g ON g.rop_ability_id = x.rop_ability_id
 LEFT JOIN ork_rop_modifier_effect_row l ON l.modifier_effect_id = x.modifier_effect_id
 LEFT JOIN ork_rop_class_ability r ON r.class_ability_id = l.class_ability_id
 WHERE e.is_current = 1
@@ -110,7 +125,7 @@ ORDER BY x.sort_order;
 * **Silent truncation:** the ORK runs MariaDB without strict mode, which cuts long text short without an error. The data file turns strict mode on for itself.
 * **No repeated rule:** the credits needed for each level are already in ORK3 as `ClassLevel::THRESHOLDS`. They match the rulebook, so they are not stored again.
 * **Left out:** `open_questions` and `source_conflicts` are reviewer notes and stay in the JSON. `granted_by_archetypes` can be read from
-  `ork_rop_modifier_effect.ability_id`.
+  `ork_rop_modifier_effect.rop_ability_id`.
 
 ## Before this goes into ORK3
 

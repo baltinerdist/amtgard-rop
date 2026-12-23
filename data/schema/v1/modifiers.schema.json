@@ -280,6 +280,7 @@
       "additionalProperties": false,
       "required": [
         "ability",
+        "ability_id",
         "category",
         "frequency",
         "range",
@@ -288,6 +289,11 @@
       "properties": {
         "ability": {
           "$ref": "#/$defs/slug"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "category": {
           "enum": [
@@ -439,12 +445,18 @@
               "additionalProperties": false,
               "required": [
                 "ability",
+                "ability_id",
                 "range",
                 "category"
               ],
               "properties": {
                 "ability": {
                   "$ref": "#/$defs/slug"
+                },
+                "ability_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
                 },
                 "range": {
                   "enum": [
@@ -745,6 +757,7 @@
       "additionalProperties": false,
       "required": [
         "ability",
+        "ability_id",
         "classes",
         "order",
         "changes",
@@ -755,6 +768,11 @@
         "ability": {
           "$ref": "#/$defs/slug",
           "description": "The Archetype or trait; id in abilities.json"
+        },
+        "ability_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Permanent Amtgard ID, the same in every edition; see ability-ids.json."
         },
         "classes": {
           "type": "array",

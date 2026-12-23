@@ -10,7 +10,8 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import class_data as C, interop_data as I, meta_source as MS, modifier_data as MD, rop_version as RV
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
+IDS = os.path.join(I.ROOT, "data", "ability-ids.json")
 EDITION = RV.VERSION.lstrip("V")
 OUT = os.path.join(I.ROOT, "data", EDITION)
 
@@ -87,7 +88,27 @@ def ability_record(e, records, granted, names, table_school):
                 open_questions=records[e["slug"]]["open_questions"], printed_page=e["_page"], source_file=e["source_file"])
 
 
+def ability_ids():
+    """slug: permanent number, for the abilities in this edition"""
+    return {e["slug"]: e["ability_id"] for e in json.load(open(IDS))["abilities"] if e["retired"] is None}
+
+
+def with_ids(x, ids):
+    """Beside every ability slug, its permanent number."""
+    if isinstance(x, list):
+        return [with_ids(v, ids) for v in x]
+    if not isinstance(x, dict):
+        return x
+    out = {}
+    for k, v in x.items():
+        out[k] = with_ids(v, ids)
+        if k == "ability":
+            out["ability_id"] = ids[v]
+    return out
+
+
 def build():
+    ids = ability_ids()
     ab = I.load_abilities()
     classes = C.load(ab)
     names = {c["name"]: c["id"] for c in classes}
@@ -104,6 +125,9 @@ def build():
         else:                                             # class traits: the text is the Immune mechanic
             e["_fields"] = {k: [I.clean(s["text"]) for s in e["sentences"] if s["field"] == k] for k in ("Effect", "Note")}
             e["_page"] = None
+    missing = sorted(set(entries) - set(ids))
+    if missing:
+        raise SystemExit(f"no Amtgard ID for {', '.join(missing)}: add them to data/ability-ids.json with the next free numbers")
     head = lambda name: {"$schema": f"../schema/v1/{name}.schema.json", "schema_version": SCHEMA_VERSION,
                          "edition": dict(id=EDITION, name=RV.NAME, date=RV.DATE),
                          "copyright": "Copyright Amtgard International. All rights reserved. See LICENSE."}
@@ -112,11 +136,12 @@ def build():
     class_records = [class_record(c) for c in classes]
     ability_records = [ability_record(e, records, granted, names, table_school) for _, e in sorted(entries.items())]
     sentences = {k: {x["id"]: I.clean(x["text"]) for x in e["sentences"]} for k, e in entries.items()}
-    return {"classes.json": dict(head("classes"), magic_points=magic_points(), class_levels=class_levels(),
+    ability_records = [{k2: v2 for k, v in a.items() for k2, v2 in ([(k, v), ("ability_id", ids[v])] if k == "id" else [(k, v)])} for a in ability_records]
+    return with_ids({"classes.json": dict(head("classes"), magic_points=magic_points(), class_levels=class_levels(),
                                  classes=class_records, source_conflicts=conflicts),
             "abilities.json": dict(head("abilities"), abilities=ability_records),
             "modifiers.json": dict(head("modifiers"), chargeable_spreads=dict(text=chargeable_rule()),
-                                   modifiers=MD.build(class_records, ability_records, sentences, frequency))}
+                                   modifiers=MD.build(class_records, ability_records, sentences, frequency))}, ids)
 
 
 def dumps(d):

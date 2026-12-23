@@ -1,6 +1,6 @@
 {
  "$schema": "../schema/v1/classes.schema.json",
- "schema_version": "1.1.0",
+ "schema_version": "1.2.0",
  "edition": {
   "id": "8.08",
   "name": "V8.08 \"Spongy\"",
@@ -75,6 +75,7 @@
      {
       "id": "anti-paladin/ltp/terror",
       "ability": "terror",
+      "ability_id": 170,
       "level": 1,
       "category": "magical",
       "frequency": {
@@ -93,6 +94,7 @@
     {
      "id": "anti-paladin/1/immune-to-command",
      "ability": "immune-to-command",
+     "ability_id": 87,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -103,6 +105,7 @@
     {
      "id": "anti-paladin/1/immune-to-flame",
      "ability": "immune-to-flame",
+     "ability_id": 89,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -113,6 +116,7 @@
     {
      "id": "anti-paladin/2/poison",
      "ability": "poison",
+     "ability_id": 117,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -129,6 +133,7 @@
     {
      "id": "anti-paladin/3/steal-life-essence",
      "ability": "steal-life-essence",
+     "ability_id": 159,
      "level": 3,
      "choice": null,
      "category": "magical",
@@ -145,6 +150,7 @@
     {
      "id": "anti-paladin/4/brutal-strike",
      "ability": "brutal-strike",
+     "ability_id": 29,
      "level": 4,
      "choice": null,
      "category": "extraordinary",
@@ -163,6 +169,7 @@
     {
      "id": "anti-paladin/5/terror",
      "ability": "terror",
+     "ability_id": 170,
      "level": 5,
      "choice": null,
      "category": "magical",
@@ -179,6 +186,7 @@
     {
      "id": "anti-paladin/6/flame-blade",
      "ability": "flame-blade",
+     "ability_id": 63,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -195,6 +203,7 @@
     {
      "id": "anti-paladin/6/infernal",
      "ability": "infernal",
+     "ability_id": 91,
      "level": 6,
      "choice": "anti-paladin/6/archetype",
      "category": "archetype",
@@ -205,6 +214,7 @@
     {
      "id": "anti-paladin/6/corruptor",
      "ability": "corruptor",
+     "ability_id": 36,
      "level": 6,
      "choice": "anti-paladin/6/archetype",
      "category": "archetype",
@@ -257,6 +267,7 @@
      {
       "id": "archer/ltp/destruction-arrow",
       "ability": "destruction-arrow",
+      "ability_id": 40,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -275,6 +286,7 @@
      {
       "id": "archer/ltp/poison-arrow",
       "ability": "poison-arrow",
+      "ability_id": 118,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -293,6 +305,7 @@
      {
       "id": "archer/ltp/pinning-arrow",
       "ability": "pinning-arrow",
+      "ability_id": 115,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -314,6 +327,7 @@
     {
      "id": "archer/1/reload",
      "ability": "reload",
+     "ability_id": 132,
      "level": 1,
      "choice": null,
      "category": "extraordinary",
@@ -330,6 +344,7 @@
     {
      "id": "archer/1/destruction-arrow",
      "ability": "destruction-arrow",
+     "ability_id": 40,
      "level": 1,
      "choice": "archer/1/pick",
      "category": "extraordinary",
@@ -349,6 +364,7 @@
     {
      "id": "archer/1/pinning-arrow",
      "ability": "pinning-arrow",
+     "ability_id": 115,
      "level": 1,
      "choice": "archer/1/pick",
      "category": "extraordinary",
@@ -368,6 +384,7 @@
     {
      "id": "archer/1/poison-arrow",
      "ability": "poison-arrow",
+     "ability_id": 118,
      "level": 1,
      "choice": "archer/1/pick",
      "category": "extraordinary",
@@ -387,6 +404,7 @@
     {
      "id": "archer/2/mend",
      "ability": "mend",
+     "ability_id": 105,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -403,6 +421,7 @@
     {
      "id": "archer/3/destruction-arrow",
      "ability": "destruction-arrow",
+     "ability_id": 40,
      "level": 3,
      "choice": "archer/3/pick",
      "category": "extraordinary",
@@ -422,6 +441,7 @@
     {
      "id": "archer/3/pinning-arrow",
      "ability": "pinning-arrow",
+     "ability_id": 115,
      "level": 3,
      "choice": "archer/3/pick",
      "category": "extraordinary",
@@ -441,6 +461,7 @@
     {
      "id": "archer/3/poison-arrow",
      "ability": "poison-arrow",
+     "ability_id": 118,
      "level": 3,
      "choice": "archer/3/pick",
      "category": "extraordinary",
@@ -460,6 +481,7 @@
     {
      "id": "archer/4/suppression-arrow",
      "ability": "suppression-arrow",
+     "ability_id": 166,
      "level": 4,
      "choice": null,
      "category": "extraordinary",
@@ -479,6 +501,7 @@
     {
      "id": "archer/5/destruction-arrow",
      "ability": "destruction-arrow",
+     "ability_id": 40,
      "level": 5,
      "choice": "archer/5/pick",
      "category": "extraordinary",
@@ -498,6 +521,7 @@
     {
      "id": "archer/5/pinning-arrow",
      "ability": "pinning-arrow",
+     "ability_id": 115,
      "level": 5,
      "choice": "archer/5/pick",
      "category": "extraordinary",
@@ -517,6 +541,7 @@
     {
      "id": "archer/5/poison-arrow",
      "ability": "poison-arrow",
+     "ability_id": 118,
      "level": 5,
      "choice": "archer/5/pick",
      "category": "extraordinary",
@@ -536,6 +561,7 @@
     {
      "id": "archer/6/phase-arrow",
      "ability": "phase-arrow",
+     "ability_id": 112,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -555,6 +581,7 @@
     {
      "id": "archer/6/sniper",
      "ability": "sniper",
+     "ability_id": 148,
      "level": 6,
      "choice": "archer/6/archetype",
      "category": "archetype",
@@ -565,6 +592,7 @@
     {
      "id": "archer/6/artificer",
      "ability": "artificer",
+     "ability_id": 10,
      "level": 6,
      "choice": "archer/6/archetype",
      "category": "archetype",
@@ -653,6 +681,7 @@
      {
       "id": "assassin/ltp/poison",
       "ability": "poison",
+      "ability_id": 117,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -668,6 +697,7 @@
      {
       "id": "assassin/ltp/poison-arrow",
       "ability": "poison-arrow",
+      "ability_id": 118,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -689,6 +719,7 @@
     {
      "id": "assassin/1/trickery",
      "ability": "trickery",
+     "ability_id": 174,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -699,6 +730,7 @@
     {
      "id": "assassin/1/assassinate",
      "ability": "assassinate",
+     "ability_id": 11,
      "level": 1,
      "choice": null,
      "category": "extraordinary",
@@ -717,6 +749,7 @@
     {
      "id": "assassin/1/shadow-step",
      "ability": "shadow-step",
+     "ability_id": 140,
      "level": 1,
      "choice": null,
      "category": "extraordinary",
@@ -733,6 +766,7 @@
     {
      "id": "assassin/2/poison",
      "ability": "poison",
+     "ability_id": 117,
      "level": 2,
      "choice": "assassin/2/pick",
      "category": "extraordinary",
@@ -749,6 +783,7 @@
     {
      "id": "assassin/2/poison-arrow",
      "ability": "poison-arrow",
+     "ability_id": 118,
      "level": 2,
      "choice": "assassin/2/pick",
      "category": "extraordinary",
@@ -768,6 +803,7 @@
     {
      "id": "assassin/3/blink",
      "ability": "blink",
+     "ability_id": 26,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -786,6 +822,7 @@
     {
      "id": "assassin/4/hold-person",
      "ability": "hold-person",
+     "ability_id": 82,
      "level": 4,
      "choice": null,
      "category": "magical",
@@ -802,6 +839,7 @@
     {
      "id": "assassin/5/teleport",
      "ability": "teleport",
+     "ability_id": 169,
      "level": 5,
      "choice": null,
      "category": "extraordinary",
@@ -818,6 +856,7 @@
     {
      "id": "assassin/6/coup-de-grace",
      "ability": "coup-de-grace",
+     "ability_id": 37,
      "level": 6,
      "choice": null,
      "category": "magical",
@@ -834,6 +873,7 @@
     {
      "id": "assassin/6/rogue",
      "ability": "rogue",
+     "ability_id": 135,
      "level": 6,
      "choice": "assassin/6/archetype",
      "category": "archetype",
@@ -844,6 +884,7 @@
     {
      "id": "assassin/6/spy",
      "ability": "spy",
+     "ability_id": 158,
      "level": 6,
      "choice": "assassin/6/archetype",
      "category": "archetype",
@@ -906,6 +947,7 @@
      {
       "id": "barbarian/ltp/rage",
       "ability": "rage",
+      "ability_id": 125,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -926,6 +968,7 @@
     {
      "id": "barbarian/1/berserk",
      "ability": "berserk",
+     "ability_id": 21,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -936,6 +979,7 @@
     {
      "id": "barbarian/1/immune-to-command",
      "ability": "immune-to-command",
+     "ability_id": 87,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -946,6 +990,7 @@
     {
      "id": "barbarian/1/immune-to-subdual",
      "ability": "immune-to-subdual",
+     "ability_id": 90,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -956,6 +1001,7 @@
     {
      "id": "barbarian/2/rage",
      "ability": "rage",
+     "ability_id": 125,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -974,6 +1020,7 @@
     {
      "id": "barbarian/3/adrenaline",
      "ability": "adrenaline",
+     "ability_id": 4,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -990,6 +1037,7 @@
     {
      "id": "barbarian/4/rage",
      "ability": "rage",
+     "ability_id": 125,
      "level": 4,
      "choice": null,
      "category": "extraordinary",
@@ -1008,6 +1056,7 @@
     {
      "id": "barbarian/5/brutal-strike",
      "ability": "brutal-strike",
+     "ability_id": 29,
      "level": 5,
      "choice": null,
      "category": "extraordinary",
@@ -1026,6 +1075,7 @@
     {
      "id": "barbarian/6/blood-and-thunder",
      "ability": "blood-and-thunder",
+     "ability_id": 27,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -1042,6 +1092,7 @@
     {
      "id": "barbarian/6/raider",
      "ability": "raider",
+     "ability_id": 126,
      "level": 6,
      "choice": "barbarian/6/archetype",
      "category": "archetype",
@@ -1052,6 +1103,7 @@
     {
      "id": "barbarian/6/berserker",
      "ability": "berserker",
+     "ability_id": 22,
      "level": 6,
      "choice": "barbarian/6/archetype",
      "category": "archetype",
@@ -1103,6 +1155,7 @@
      {
       "id": "monk/ltp/heal",
       "ability": "heal",
+      "ability_id": 79,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -1121,6 +1174,7 @@
     {
      "id": "monk/1/enlightened-soul",
      "ability": "enlightened-soul",
+     "ability_id": 47,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -1131,6 +1185,7 @@
     {
      "id": "monk/1/missile-block",
      "ability": "missile-block",
+     "ability_id": 106,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -1141,6 +1196,7 @@
     {
      "id": "monk/2/banish",
      "ability": "banish",
+     "ability_id": 16,
      "level": 2,
      "choice": null,
      "category": "magical",
@@ -1157,6 +1213,7 @@
     {
      "id": "monk/3/sanctuary",
      "ability": "sanctuary",
+     "ability_id": 137,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -1175,6 +1232,7 @@
     {
      "id": "monk/4/heal",
      "ability": "heal",
+     "ability_id": 79,
      "level": 4,
      "choice": null,
      "category": "extraordinary",
@@ -1191,6 +1249,7 @@
     {
      "id": "monk/5/resurrect",
      "ability": "resurrect",
+     "ability_id": 134,
      "level": 5,
      "choice": null,
      "category": "magical",
@@ -1207,6 +1266,7 @@
     {
      "id": "monk/6/innate",
      "ability": "innate",
+     "ability_id": 92,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -1223,6 +1283,7 @@
     {
      "id": "monk/6/medium",
      "ability": "medium",
+     "ability_id": 104,
      "level": 6,
      "choice": "monk/6/archetype",
      "category": "archetype",
@@ -1233,6 +1294,7 @@
     {
      "id": "monk/6/mystic",
      "ability": "mystic",
+     "ability_id": 108,
      "level": 6,
      "choice": "monk/6/archetype",
      "category": "archetype",
@@ -1287,6 +1349,7 @@
      {
       "id": "paladin/ltp/awe",
       "ability": "awe",
+      "ability_id": 15,
       "level": 1,
       "category": "magical",
       "frequency": {
@@ -1305,6 +1368,7 @@
     {
      "id": "paladin/1/immune-to-command",
      "ability": "immune-to-command",
+     "ability_id": 87,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -1315,6 +1379,7 @@
     {
      "id": "paladin/1/immune-to-death",
      "ability": "immune-to-death",
+     "ability_id": 88,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -1325,6 +1390,7 @@
     {
      "id": "paladin/2/greater-heal",
      "ability": "greater-heal",
+     "ability_id": 72,
      "level": 2,
      "choice": null,
      "category": "magical",
@@ -1341,6 +1407,7 @@
     {
      "id": "paladin/3/protection-from-evil",
      "ability": "protection-from-evil",
+     "ability_id": 121,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -1357,6 +1424,7 @@
     {
      "id": "paladin/4/greater-resurrect",
      "ability": "greater-resurrect",
+     "ability_id": 75,
      "level": 4,
      "choice": null,
      "category": "magical",
@@ -1373,6 +1441,7 @@
     {
      "id": "paladin/5/awe",
      "ability": "awe",
+     "ability_id": 15,
      "level": 5,
      "choice": null,
      "category": "magical",
@@ -1389,6 +1458,7 @@
     {
      "id": "paladin/6/protection-from-magic",
      "ability": "protection-from-magic",
+     "ability_id": 122,
      "level": 6,
      "choice": null,
      "category": "magical",
@@ -1405,6 +1475,7 @@
     {
      "id": "paladin/6/guardian",
      "ability": "guardian",
+     "ability_id": 76,
      "level": 6,
      "choice": "paladin/6/archetype",
      "category": "archetype",
@@ -1415,6 +1486,7 @@
     {
      "id": "paladin/6/inquisitor",
      "ability": "inquisitor",
+     "ability_id": 93,
      "level": 6,
      "choice": "paladin/6/archetype",
      "category": "archetype",
@@ -1469,6 +1541,7 @@
      {
       "id": "scout/ltp/heal",
       "ability": "heal",
+      "ability_id": 79,
       "level": 1,
       "category": "extraordinary",
       "frequency": {
@@ -1487,6 +1560,7 @@
     {
      "id": "scout/1/tracking",
      "ability": "tracking",
+     "ability_id": 173,
      "level": 1,
      "choice": null,
      "category": "extraordinary",
@@ -1505,6 +1579,7 @@
     {
      "id": "scout/1/evolution",
      "ability": "evolution",
+     "ability_id": 58,
      "level": 1,
      "choice": null,
      "category": "trait",
@@ -1515,6 +1590,7 @@
     {
      "id": "scout/2/heal",
      "ability": "heal",
+     "ability_id": 79,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -1531,6 +1607,7 @@
     {
      "id": "scout/2/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -1547,6 +1624,7 @@
     {
      "id": "scout/3/dispel-magic",
      "ability": "dispel-magic",
+     "ability_id": 43,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -1563,6 +1641,7 @@
     {
      "id": "scout/3/shadow-step",
      "ability": "shadow-step",
+     "ability_id": 140,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -1579,6 +1658,7 @@
     {
      "id": "scout/4/hold-person",
      "ability": "hold-person",
+     "ability_id": 82,
      "level": 4,
      "choice": "scout/4/pick",
      "category": "magical",
@@ -1595,6 +1675,7 @@
     {
      "id": "scout/4/pinning-arrow",
      "ability": "pinning-arrow",
+     "ability_id": 115,
      "level": 4,
      "choice": "scout/4/pick",
      "category": "extraordinary",
@@ -1614,6 +1695,7 @@
     {
      "id": "scout/5/heal",
      "ability": "heal",
+     "ability_id": 79,
      "level": 5,
      "choice": null,
      "category": "extraordinary",
@@ -1630,6 +1712,7 @@
     {
      "id": "scout/5/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 5,
      "choice": null,
      "category": "extraordinary",
@@ -1646,6 +1729,7 @@
     {
      "id": "scout/6/adaptive-protection",
      "ability": "adaptive-protection",
+     "ability_id": 3,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -1662,6 +1746,7 @@
     {
      "id": "scout/6/hunter",
      "ability": "hunter",
+     "ability_id": 83,
      "level": 6,
      "choice": "scout/6/archetype",
      "category": "archetype",
@@ -1672,6 +1757,7 @@
     {
      "id": "scout/6/apex",
      "ability": "apex",
+     "ability_id": 9,
      "level": 6,
      "choice": "scout/6/archetype",
      "category": "archetype",
@@ -1733,6 +1819,7 @@
      {
       "id": "warrior/ltp/insult",
       "ability": "insult",
+      "ability_id": 94,
       "level": 1,
       "category": "magical",
       "frequency": {
@@ -1753,6 +1840,7 @@
     {
      "id": "warrior/1/harden",
      "ability": "harden",
+     "ability_id": 77,
      "level": 1,
      "choice": null,
      "category": "extraordinary",
@@ -1769,6 +1857,7 @@
     {
      "id": "warrior/2/scavenge",
      "ability": "scavenge",
+     "ability_id": 138,
      "level": 2,
      "choice": null,
      "category": "extraordinary",
@@ -1785,6 +1874,7 @@
     {
      "id": "warrior/3/true-grit",
      "ability": "true-grit",
+     "ability_id": 176,
      "level": 3,
      "choice": null,
      "category": "extraordinary",
@@ -1801,6 +1891,7 @@
     {
      "id": "warrior/4/insult",
      "ability": "insult",
+     "ability_id": 94,
      "level": 4,
      "choice": null,
      "category": "magical",
@@ -1819,6 +1910,7 @@
     {
      "id": "warrior/5/shake-it-off",
      "ability": "shake-it-off",
+     "ability_id": 141,
      "level": 5,
      "choice": null,
      "category": "extraordinary",
@@ -1835,6 +1927,7 @@
     {
      "id": "warrior/6/ancestral-armor",
      "ability": "ancestral-armor",
+     "ability_id": 8,
      "level": 6,
      "choice": null,
      "category": "extraordinary",
@@ -1853,6 +1946,7 @@
     {
      "id": "warrior/6/marauder",
      "ability": "marauder",
+     "ability_id": 101,
      "level": 6,
      "choice": "warrior/6/archetype",
      "category": "archetype",
@@ -1863,6 +1957,7 @@
     {
      "id": "warrior/6/juggernaut",
      "ability": "juggernaut",
+     "ability_id": 96,
      "level": 6,
      "choice": "warrior/6/archetype",
      "category": "archetype",
@@ -1918,6 +2013,7 @@
     {
      "id": "bard/1/confidence",
      "ability": "confidence",
+     "ability_id": 33,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -1934,6 +2030,7 @@
     {
      "id": "bard/1/equipment-weapon-short",
      "ability": "equipment-weapon-short",
+     "ability_id": 55,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -1944,6 +2041,7 @@
     {
      "id": "bard/1/experienced",
      "ability": "experienced",
+     "ability_id": 59,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -1954,6 +2052,7 @@
     {
      "id": "bard/1/insult",
      "ability": "insult",
+     "ability_id": 94,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -1970,6 +2069,7 @@
     {
      "id": "bard/1/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -1986,6 +2086,7 @@
     {
      "id": "bard/1/shove",
      "ability": "shove",
+     "ability_id": 144,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -2002,6 +2103,7 @@
     {
      "id": "bard/1/song-of-determination",
      "ability": "song-of-determination",
+     "ability_id": 151,
      "level": 1,
      "cost": 1,
      "max": 1,
@@ -2018,6 +2120,7 @@
     {
      "id": "bard/2/empower",
      "ability": "empower",
+     "ability_id": 46,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2034,6 +2137,7 @@
     {
      "id": "bard/2/equipment-armor-1-point",
      "ability": "equipment-armor-1-point",
+     "ability_id": 49,
      "level": 2,
      "cost": 3,
      "max": 1,
@@ -2044,6 +2148,7 @@
     {
      "id": "bard/2/greater-release",
      "ability": "greater-release",
+     "ability_id": 74,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2060,6 +2165,7 @@
     {
      "id": "bard/2/innate",
      "ability": "innate",
+     "ability_id": 92,
      "level": 2,
      "cost": 1,
      "max": 4,
@@ -2076,6 +2182,7 @@
     {
      "id": "bard/2/mend",
      "ability": "mend",
+     "ability_id": 105,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2092,6 +2199,7 @@
     {
      "id": "bard/2/song-of-battle",
      "ability": "song-of-battle",
+     "ability_id": 149,
      "level": 2,
      "cost": 1,
      "max": 1,
@@ -2108,6 +2216,7 @@
     {
      "id": "bard/2/song-of-visit",
      "ability": "song-of-visit",
+     "ability_id": 156,
      "level": 2,
      "cost": 1,
      "max": 1,
@@ -2124,6 +2233,7 @@
     {
      "id": "bard/3/awe",
      "ability": "awe",
+     "ability_id": 15,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -2140,6 +2250,7 @@
     {
      "id": "bard/3/battlefield-triage",
      "ability": "battlefield-triage",
+     "ability_id": 18,
      "level": 3,
      "cost": 1,
      "max": 1,
@@ -2156,6 +2267,7 @@
     {
      "id": "bard/3/break-concentration",
      "ability": "break-concentration",
+     "ability_id": 28,
      "level": 3,
      "cost": 1,
      "max": 4,
@@ -2172,6 +2284,7 @@
     {
      "id": "bard/3/extension",
      "ability": "extension",
+     "ability_id": 60,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2188,6 +2301,7 @@
     {
      "id": "bard/3/equipment-shield-small",
      "ability": "equipment-shield-small",
+     "ability_id": 51,
      "level": 3,
      "cost": 2,
      "max": 1,
@@ -2198,6 +2312,7 @@
     {
      "id": "bard/3/song-of-freedom",
      "ability": "song-of-freedom",
+     "ability_id": 152,
      "level": 3,
      "cost": 1,
      "max": 1,
@@ -2214,6 +2329,7 @@
     {
      "id": "bard/4/amplification",
      "ability": "amplification",
+     "ability_id": 7,
      "level": 4,
      "cost": 1,
      "max": 4,
@@ -2230,6 +2346,7 @@
     {
      "id": "bard/4/equipment-weapon-long",
      "ability": "equipment-weapon-long",
+     "ability_id": 54,
      "level": 4,
      "cost": 3,
      "max": 1,
@@ -2240,6 +2357,7 @@
     {
      "id": "bard/4/restoration",
      "ability": "restoration",
+     "ability_id": 133,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -2256,6 +2374,7 @@
     {
      "id": "bard/4/sleight-of-mind",
      "ability": "sleight-of-mind",
+     "ability_id": 146,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -2272,6 +2391,7 @@
     {
      "id": "bard/4/song-of-deflection",
      "ability": "song-of-deflection",
+     "ability_id": 150,
      "level": 4,
      "cost": 1,
      "max": 1,
@@ -2288,6 +2408,7 @@
     {
      "id": "bard/4/song-of-power",
      "ability": "song-of-power",
+     "ability_id": 154,
      "level": 4,
      "cost": 1,
      "max": 1,
@@ -2304,6 +2425,7 @@
     {
      "id": "bard/4/suppress-aura",
      "ability": "suppress-aura",
+     "ability_id": 165,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -2320,6 +2442,7 @@
     {
      "id": "bard/4/swift",
      "ability": "swift",
+     "ability_id": 168,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -2336,6 +2459,7 @@
     {
      "id": "bard/4/terror",
      "ability": "terror",
+     "ability_id": 170,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -2352,6 +2476,7 @@
     {
      "id": "bard/5/agoraphobia",
      "ability": "agoraphobia",
+     "ability_id": 5,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -2368,6 +2493,7 @@
     {
      "id": "bard/5/ambulant",
      "ability": "ambulant",
+     "ability_id": 6,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -2384,6 +2510,7 @@
     {
      "id": "bard/5/discordia",
      "ability": "discordia",
+     "ability_id": 42,
      "level": 5,
      "cost": 1,
      "max": 1,
@@ -2400,6 +2527,7 @@
     {
      "id": "bard/5/equipment-shield-medium",
      "ability": "equipment-shield-medium",
+     "ability_id": 50,
      "level": 5,
      "cost": 3,
      "max": 1,
@@ -2410,6 +2538,7 @@
     {
      "id": "bard/5/heart-of-the-swarm",
      "ability": "heart-of-the-swarm",
+     "ability_id": 80,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -2426,6 +2555,7 @@
     {
      "id": "bard/5/lost",
      "ability": "lost",
+     "ability_id": 99,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -2442,6 +2572,7 @@
     {
      "id": "bard/5/song-of-survival",
      "ability": "song-of-survival",
+     "ability_id": 155,
      "level": 5,
      "cost": 1,
      "max": 1,
@@ -2458,6 +2589,7 @@
     {
      "id": "bard/6/combat-caster",
      "ability": "combat-caster",
+     "ability_id": 32,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -2468,6 +2600,7 @@
     {
      "id": "bard/6/dervish",
      "ability": "dervish",
+     "ability_id": 38,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -2478,6 +2611,7 @@
     {
      "id": "bard/6/equipment-armor-1-point",
      "ability": "equipment-armor-1-point",
+     "ability_id": 49,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -2488,6 +2622,7 @@
     {
      "id": "bard/6/legend",
      "ability": "legend",
+     "ability_id": 97,
      "level": 6,
      "cost": 1,
      "max": 1,
@@ -2498,6 +2633,7 @@
     {
      "id": "bard/6/silver-tongue",
      "ability": "silver-tongue",
+     "ability_id": 145,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -2514,6 +2650,7 @@
     {
      "id": "bard/6/song-of-interference",
      "ability": "song-of-interference",
+     "ability_id": 153,
      "level": 6,
      "cost": 1,
      "max": 1,
@@ -2530,6 +2667,7 @@
     {
      "id": "bard/6/stun",
      "ability": "stun",
+     "ability_id": 162,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -2578,6 +2716,7 @@
     {
      "id": "druid/1/barkskin",
      "ability": "barkskin",
+     "ability_id": 17,
      "level": 1,
      "cost": 1,
      "max": 2,
@@ -2594,6 +2733,7 @@
     {
      "id": "druid/1/entangle",
      "ability": "entangle",
+     "ability_id": 48,
      "level": 1,
      "cost": 1,
      "max": 2,
@@ -2613,6 +2753,7 @@
     {
      "id": "druid/1/equipment-weapon-short",
      "ability": "equipment-weapon-short",
+     "ability_id": 55,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -2623,6 +2764,7 @@
     {
      "id": "druid/1/experienced",
      "ability": "experienced",
+     "ability_id": 59,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -2633,6 +2775,7 @@
     {
      "id": "druid/1/harden-armor",
      "ability": "harden-armor",
+     "ability_id": 78,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -2649,6 +2792,7 @@
     {
      "id": "druid/1/heat-weapon",
      "ability": "heat-weapon",
+     "ability_id": 81,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -2665,6 +2809,7 @@
     {
      "id": "druid/1/mend",
      "ability": "mend",
+     "ability_id": 105,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -2681,6 +2826,7 @@
     {
      "id": "druid/2/corrosive-mist",
      "ability": "corrosive-mist",
+     "ability_id": 35,
      "level": 2,
      "cost": 1,
      "max": 1,
@@ -2697,6 +2843,7 @@
     {
      "id": "druid/2/equipment-shield-small",
      "ability": "equipment-shield-small",
+     "ability_id": 51,
      "level": 2,
      "cost": 4,
      "max": 1,
@@ -2707,6 +2854,7 @@
     {
      "id": "druid/2/force-bolt",
      "ability": "force-bolt",
+     "ability_id": 65,
      "level": 2,
      "cost": 1,
      "max": 2,
@@ -2726,6 +2874,7 @@
     {
      "id": "druid/2/gift-of-earth",
      "ability": "gift-of-earth",
+     "ability_id": 67,
      "level": 2,
      "cost": 1,
      "max": 2,
@@ -2742,6 +2891,7 @@
     {
      "id": "druid/2/heal",
      "ability": "heal",
+     "ability_id": 79,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2758,6 +2908,7 @@
     {
      "id": "druid/2/innate",
      "ability": "innate",
+     "ability_id": 92,
      "level": 2,
      "cost": 1,
      "max": 4,
@@ -2774,6 +2925,7 @@
     {
      "id": "druid/2/poison",
      "ability": "poison",
+     "ability_id": 117,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2790,6 +2942,7 @@
     {
      "id": "druid/2/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2806,6 +2959,7 @@
     {
      "id": "druid/2/stoneform",
      "ability": "stoneform",
+     "ability_id": 160,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -2822,6 +2976,7 @@
     {
      "id": "druid/3/attuned",
      "ability": "attuned",
+     "ability_id": 13,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2838,6 +2993,7 @@
     {
      "id": "druid/3/bear-strength",
      "ability": "bear-strength",
+     "ability_id": 20,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -2854,6 +3010,7 @@
     {
      "id": "druid/3/dispel-magic",
      "ability": "dispel-magic",
+     "ability_id": 43,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -2870,6 +3027,7 @@
     {
      "id": "druid/3/extension",
      "ability": "extension",
+     "ability_id": 60,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2886,6 +3044,7 @@
     {
      "id": "druid/3/gift-of-fire",
      "ability": "gift-of-fire",
+     "ability_id": 68,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2902,6 +3061,7 @@
     {
      "id": "druid/3/greater-mend",
      "ability": "greater-mend",
+     "ability_id": 73,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -2918,6 +3078,7 @@
     {
      "id": "druid/3/icy-blast",
      "ability": "icy-blast",
+     "ability_id": 85,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2934,6 +3095,7 @@
     {
      "id": "druid/3/regeneration",
      "ability": "regeneration",
+     "ability_id": 130,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -2950,6 +3112,7 @@
     {
      "id": "druid/3/stoneskin",
      "ability": "stoneskin",
+     "ability_id": 161,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -2966,6 +3129,7 @@
     {
      "id": "druid/4/equipment-weapon-long",
      "ability": "equipment-weapon-long",
+     "ability_id": 54,
      "level": 4,
      "cost": 4,
      "max": 1,
@@ -2976,6 +3140,7 @@
     {
      "id": "druid/4/flame-blade",
      "ability": "flame-blade",
+     "ability_id": 63,
      "level": 4,
      "cost": 2,
      "max": 2,
@@ -2992,6 +3157,7 @@
     {
      "id": "druid/4/gift-of-water",
      "ability": "gift-of-water",
+     "ability_id": 69,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3008,6 +3174,7 @@
     {
      "id": "druid/4/golem",
      "ability": "golem",
+     "ability_id": 70,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -3024,6 +3191,7 @@
     {
      "id": "druid/4/iceball",
      "ability": "iceball",
+     "ability_id": 84,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3043,6 +3211,7 @@
     {
      "id": "druid/4/lycanthropy",
      "ability": "lycanthropy",
+     "ability_id": 100,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3059,6 +3228,7 @@
     {
      "id": "druid/4/swift",
      "ability": "swift",
+     "ability_id": 168,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3075,6 +3245,7 @@
     {
      "id": "druid/4/teleport",
      "ability": "teleport",
+     "ability_id": 169,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3091,6 +3262,7 @@
     {
      "id": "druid/5/ambulant",
      "ability": "ambulant",
+     "ability_id": 6,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3107,6 +3279,7 @@
     {
      "id": "druid/5/equipment-weapon-great",
      "ability": "equipment-weapon-great",
+     "ability_id": 52,
      "level": 5,
      "cost": 5,
      "max": 1,
@@ -3117,6 +3290,7 @@
     {
      "id": "druid/5/essence-graft",
      "ability": "essence-graft",
+     "ability_id": 56,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -3133,6 +3307,7 @@
     {
      "id": "druid/5/gift-of-air",
      "ability": "gift-of-air",
+     "ability_id": 66,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3149,6 +3324,7 @@
     {
      "id": "druid/5/heart-of-the-swarm",
      "ability": "heart-of-the-swarm",
+     "ability_id": 80,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3165,6 +3341,7 @@
     {
      "id": "druid/5/ironskin",
      "ability": "ironskin",
+     "ability_id": 95,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3181,6 +3358,7 @@
     {
      "id": "druid/5/poison-glands",
      "ability": "poison-glands",
+     "ability_id": 119,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3197,6 +3375,7 @@
     {
      "id": "druid/5/resurrect",
      "ability": "resurrect",
+     "ability_id": 134,
      "level": 5,
      "cost": 2,
      "max": null,
@@ -3213,6 +3392,7 @@
     {
      "id": "druid/5/troll-blood",
      "ability": "troll-blood",
+     "ability_id": 175,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3229,6 +3409,7 @@
     {
      "id": "druid/6/avatar-of-nature",
      "ability": "avatar-of-nature",
+     "ability_id": 14,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -3239,6 +3420,7 @@
     {
      "id": "druid/6/call-lightning",
      "ability": "call-lightning",
+     "ability_id": 30,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -3255,6 +3437,7 @@
     {
      "id": "druid/6/naturalize-magic",
      "ability": "naturalize-magic",
+     "ability_id": 109,
      "level": 6,
      "cost": 1,
      "max": 2,
@@ -3271,6 +3454,7 @@
     {
      "id": "druid/6/ranger",
      "ability": "ranger",
+     "ability_id": 128,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -3281,6 +3465,7 @@
     {
      "id": "druid/6/snaring-vines",
      "ability": "snaring-vines",
+     "ability_id": 147,
      "level": 6,
      "cost": 1,
      "max": 1,
@@ -3297,6 +3482,7 @@
     {
      "id": "druid/6/summoner",
      "ability": "summoner",
+     "ability_id": 164,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -3307,6 +3493,7 @@
     {
      "id": "druid/6/toxic-blades",
      "ability": "toxic-blades",
+     "ability_id": 172,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -3323,6 +3510,7 @@
     {
      "id": "druid/6/word-of-mending",
      "ability": "word-of-mending",
+     "ability_id": 182,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -3371,6 +3559,7 @@
     {
      "id": "healer/1/banish",
      "ability": "banish",
+     "ability_id": 16,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -3387,6 +3576,7 @@
     {
      "id": "healer/1/blessing-against-wounds",
      "ability": "blessing-against-wounds",
+     "ability_id": 25,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -3403,6 +3593,7 @@
     {
      "id": "healer/1/equipment-shield-small",
      "ability": "equipment-shield-small",
+     "ability_id": 51,
      "level": 1,
      "cost": 2,
      "max": 1,
@@ -3413,6 +3604,7 @@
     {
      "id": "healer/1/equipment-weapon-short",
      "ability": "equipment-weapon-short",
+     "ability_id": 55,
      "level": 1,
      "cost": 3,
      "max": 2,
@@ -3423,6 +3615,7 @@
     {
      "id": "healer/1/experienced",
      "ability": "experienced",
+     "ability_id": 59,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -3433,6 +3626,7 @@
     {
      "id": "healer/1/harden",
      "ability": "harden",
+     "ability_id": 77,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -3449,6 +3643,7 @@
     {
      "id": "healer/1/heal",
      "ability": "heal",
+     "ability_id": 79,
      "level": 1,
      "cost": 1,
      "max": 1,
@@ -3465,6 +3660,7 @@
     {
      "id": "healer/1/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -3481,6 +3677,7 @@
     {
      "id": "healer/2/adaptive-blessing",
      "ability": "adaptive-blessing",
+     "ability_id": 2,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3497,6 +3694,7 @@
     {
      "id": "healer/2/entangle",
      "ability": "entangle",
+     "ability_id": 48,
      "level": 2,
      "cost": 1,
      "max": 4,
@@ -3516,6 +3714,7 @@
     {
      "id": "healer/2/equipment-weapon-hinged",
      "ability": "equipment-weapon-hinged",
+     "ability_id": 53,
      "level": 2,
      "cost": 3,
      "max": 1,
@@ -3526,6 +3725,7 @@
     {
      "id": "healer/2/greater-release",
      "ability": "greater-release",
+     "ability_id": 74,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3542,6 +3742,7 @@
     {
      "id": "healer/2/hold-person",
      "ability": "hold-person",
+     "ability_id": 82,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3558,6 +3759,7 @@
     {
      "id": "healer/2/innate",
      "ability": "innate",
+     "ability_id": 92,
      "level": 2,
      "cost": 2,
      "max": 2,
@@ -3574,6 +3776,7 @@
     {
      "id": "healer/2/sever-spirit",
      "ability": "sever-spirit",
+     "ability_id": 139,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3590,6 +3793,7 @@
     {
      "id": "healer/2/shove",
      "ability": "shove",
+     "ability_id": 144,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3606,6 +3810,7 @@
     {
      "id": "healer/2/summon-dead",
      "ability": "summon-dead",
+     "ability_id": 163,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -3622,6 +3827,7 @@
     {
      "id": "healer/3/adaptive-protection",
      "ability": "adaptive-protection",
+     "ability_id": 3,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3638,6 +3844,7 @@
     {
      "id": "healer/3/astral-intervention",
      "ability": "astral-intervention",
+     "ability_id": 12,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3654,6 +3861,7 @@
     {
      "id": "healer/3/equipment-shield-medium",
      "ability": "equipment-shield-medium",
+     "ability_id": 50,
      "level": 3,
      "cost": 2,
      "max": 1,
@@ -3664,6 +3872,7 @@
     {
      "id": "healer/3/extension",
      "ability": "extension",
+     "ability_id": 60,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -3680,6 +3889,7 @@
     {
      "id": "healer/3/greater-harden",
      "ability": "greater-harden",
+     "ability_id": 71,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3696,6 +3906,7 @@
     {
      "id": "healer/3/iceball",
      "ability": "iceball",
+     "ability_id": 84,
      "level": 3,
      "cost": 1,
      "max": 3,
@@ -3715,6 +3926,7 @@
     {
      "id": "healer/3/mend",
      "ability": "mend",
+     "ability_id": 105,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3731,6 +3943,7 @@
     {
      "id": "healer/3/raise-dead",
      "ability": "raise-dead",
+     "ability_id": 127,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3747,6 +3960,7 @@
     {
      "id": "healer/3/resurrect",
      "ability": "resurrect",
+     "ability_id": 134,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -3763,6 +3977,7 @@
     {
      "id": "healer/4/blessing-against-harm",
      "ability": "blessing-against-harm",
+     "ability_id": 24,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3779,6 +3994,7 @@
     {
      "id": "healer/4/circle-of-protection",
      "ability": "circle-of-protection",
+     "ability_id": 31,
      "level": 4,
      "cost": 1,
      "max": 1,
@@ -3795,6 +4011,7 @@
     {
      "id": "healer/4/dispel-magic",
      "ability": "dispel-magic",
+     "ability_id": 43,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -3811,6 +4028,7 @@
     {
      "id": "healer/4/greater-heal",
      "ability": "greater-heal",
+     "ability_id": 72,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -3827,6 +4045,7 @@
     {
      "id": "healer/4/imbue",
      "ability": "imbue",
+     "ability_id": 86,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3843,6 +4062,7 @@
     {
      "id": "healer/4/protection-from-projectiles",
      "ability": "protection-from-projectiles",
+     "ability_id": 123,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -3859,6 +4079,7 @@
     {
      "id": "healer/4/swift",
      "ability": "swift",
+     "ability_id": 168,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3875,6 +4096,7 @@
     {
      "id": "healer/4/teleport",
      "ability": "teleport",
+     "ability_id": 169,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -3891,6 +4113,7 @@
     {
      "id": "healer/5/abeyance",
      "ability": "abeyance",
+     "ability_id": 1,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3910,6 +4133,7 @@
     {
      "id": "healer/5/ambulant",
      "ability": "ambulant",
+     "ability_id": 6,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -3926,6 +4150,7 @@
     {
      "id": "healer/5/blessed-aura",
      "ability": "blessed-aura",
+     "ability_id": 23,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3942,6 +4167,7 @@
     {
      "id": "healer/5/enlightened-soul",
      "ability": "enlightened-soul",
+     "ability_id": 47,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -3958,6 +4184,7 @@
     {
      "id": "healer/5/greater-resurrect",
      "ability": "greater-resurrect",
+     "ability_id": 75,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -3974,6 +4201,7 @@
     {
      "id": "healer/5/steal-life-essence",
      "ability": "steal-life-essence",
+     "ability_id": 159,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -3990,6 +4218,7 @@
     {
      "id": "healer/5/undead-minion",
      "ability": "undead-minion",
+     "ability_id": 177,
      "level": 5,
      "cost": 2,
      "max": null,
@@ -4006,6 +4235,7 @@
     {
      "id": "healer/6/ancestral-armor",
      "ability": "ancestral-armor",
+     "ability_id": 8,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4022,6 +4252,7 @@
     {
      "id": "healer/6/mass-healing",
      "ability": "mass-healing",
+     "ability_id": 103,
      "level": 6,
      "cost": 1,
      "max": 1,
@@ -4038,6 +4269,7 @@
     {
      "id": "healer/6/necromancer",
      "ability": "necromancer",
+     "ability_id": 110,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4048,6 +4280,7 @@
     {
      "id": "healer/6/persistent",
      "ability": "persistent",
+     "ability_id": 111,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4064,6 +4297,7 @@
     {
      "id": "healer/6/phoenix-tears",
      "ability": "phoenix-tears",
+     "ability_id": 114,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4080,6 +4314,7 @@
     {
      "id": "healer/6/priest",
      "ability": "priest",
+     "ability_id": 120,
      "level": 6,
      "cost": 1,
      "max": 1,
@@ -4090,6 +4325,7 @@
     {
      "id": "healer/6/protection-from-magic",
      "ability": "protection-from-magic",
+     "ability_id": 122,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4106,6 +4342,7 @@
     {
      "id": "healer/6/stun",
      "ability": "stun",
+     "ability_id": 162,
      "level": 6,
      "cost": 1,
      "max": 4,
@@ -4122,6 +4359,7 @@
     {
      "id": "healer/6/warder",
      "ability": "warder",
+     "ability_id": 180,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4164,6 +4402,7 @@
     {
      "id": "wizard/1/banish",
      "ability": "banish",
+     "ability_id": 16,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -4180,6 +4419,7 @@
     {
      "id": "wizard/1/equipment-weapon-short",
      "ability": "equipment-weapon-short",
+     "ability_id": 55,
      "level": 1,
      "cost": 2,
      "max": 1,
@@ -4190,6 +4430,7 @@
     {
      "id": "wizard/1/experienced",
      "ability": "experienced",
+     "ability_id": 59,
      "level": 1,
      "cost": 2,
      "max": 2,
@@ -4200,6 +4441,7 @@
     {
      "id": "wizard/1/force-barrier",
      "ability": "force-barrier",
+     "ability_id": 64,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -4216,6 +4458,7 @@
     {
      "id": "wizard/1/force-bolt",
      "ability": "force-bolt",
+     "ability_id": 65,
      "level": 1,
      "cost": 1,
      "max": 8,
@@ -4235,6 +4478,7 @@
     {
      "id": "wizard/1/heat-weapon",
      "ability": "heat-weapon",
+     "ability_id": 81,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -4251,6 +4495,7 @@
     {
      "id": "wizard/1/mend",
      "ability": "mend",
+     "ability_id": 105,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -4267,6 +4512,7 @@
     {
      "id": "wizard/1/shove",
      "ability": "shove",
+     "ability_id": 144,
      "level": 1,
      "cost": 1,
      "max": null,
@@ -4283,6 +4529,7 @@
     {
      "id": "wizard/2/astral-intervention",
      "ability": "astral-intervention",
+     "ability_id": 12,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -4299,6 +4546,7 @@
     {
      "id": "wizard/2/break-concentration",
      "ability": "break-concentration",
+     "ability_id": 28,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -4315,6 +4563,7 @@
     {
      "id": "wizard/2/entangle",
      "ability": "entangle",
+     "ability_id": 48,
      "level": 2,
      "cost": 1,
      "max": 3,
@@ -4334,6 +4583,7 @@
     {
      "id": "wizard/2/innate",
      "ability": "innate",
+     "ability_id": 92,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -4350,6 +4600,7 @@
     {
      "id": "wizard/2/planar-grounding",
      "ability": "planar-grounding",
+     "ability_id": 116,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -4366,6 +4617,7 @@
     {
      "id": "wizard/2/release",
      "ability": "release",
+     "ability_id": 131,
      "level": 2,
      "cost": 1,
      "max": null,
@@ -4382,6 +4634,7 @@
     {
      "id": "wizard/2/suppression-bolt",
      "ability": "suppression-bolt",
+     "ability_id": 167,
      "level": 2,
      "cost": 1,
      "max": 3,
@@ -4401,6 +4654,7 @@
     {
      "id": "wizard/2/teleport",
      "ability": "teleport",
+     "ability_id": 169,
      "level": 2,
      "cost": 1,
      "max": 2,
@@ -4417,6 +4671,7 @@
     {
      "id": "wizard/3/dispel-magic",
      "ability": "dispel-magic",
+     "ability_id": 43,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4433,6 +4688,7 @@
     {
      "id": "wizard/3/dragged-below",
      "ability": "dragged-below",
+     "ability_id": 44,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4449,6 +4705,7 @@
     {
      "id": "wizard/3/extension",
      "ability": "extension",
+     "ability_id": 60,
      "level": 3,
      "cost": 1,
      "max": 2,
@@ -4465,6 +4722,7 @@
     {
      "id": "wizard/3/greater-mend",
      "ability": "greater-mend",
+     "ability_id": 73,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4481,6 +4739,7 @@
     {
      "id": "wizard/3/hold-person",
      "ability": "hold-person",
+     "ability_id": 82,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4497,6 +4756,7 @@
     {
      "id": "wizard/3/iceball",
      "ability": "iceball",
+     "ability_id": 84,
      "level": 3,
      "cost": 1,
      "max": 3,
@@ -4516,6 +4776,7 @@
     {
      "id": "wizard/3/lightning-bolt",
      "ability": "lightning-bolt",
+     "ability_id": 98,
      "level": 3,
      "cost": 1,
      "max": 4,
@@ -4535,6 +4796,7 @@
     {
      "id": "wizard/3/ravage",
      "ability": "ravage",
+     "ability_id": 129,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4551,6 +4813,7 @@
     {
      "id": "wizard/3/shatter-weapon",
      "ability": "shatter-weapon",
+     "ability_id": 143,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4567,6 +4830,7 @@
     {
      "id": "wizard/3/throw",
      "ability": "throw",
+     "ability_id": 171,
      "level": 3,
      "cost": 1,
      "max": null,
@@ -4583,6 +4847,7 @@
     {
      "id": "wizard/4/destroy-armor",
      "ability": "destroy-armor",
+     "ability_id": 39,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -4599,6 +4864,7 @@
     {
      "id": "wizard/4/dimensional-rift",
      "ability": "dimensional-rift",
+     "ability_id": 41,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -4615,6 +4881,7 @@
     {
      "id": "wizard/4/fireball",
      "ability": "fireball",
+     "ability_id": 62,
      "level": 4,
      "cost": 1,
      "max": 4,
@@ -4634,6 +4901,7 @@
     {
      "id": "wizard/4/icy-blast",
      "ability": "icy-blast",
+     "ability_id": 85,
      "level": 4,
      "cost": 1,
      "max": 4,
@@ -4650,6 +4918,7 @@
     {
      "id": "wizard/4/shatter",
      "ability": "shatter",
+     "ability_id": 142,
      "level": 4,
      "cost": 1,
      "max": 4,
@@ -4666,6 +4935,7 @@
     {
      "id": "wizard/4/suppress-aura",
      "ability": "suppress-aura",
+     "ability_id": 165,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -4682,6 +4952,7 @@
     {
      "id": "wizard/4/swift",
      "ability": "swift",
+     "ability_id": 168,
      "level": 4,
      "cost": 1,
      "max": 2,
@@ -4698,6 +4969,7 @@
     {
      "id": "wizard/4/vampirism",
      "ability": "vampirism",
+     "ability_id": 178,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -4714,6 +4986,7 @@
     {
      "id": "wizard/4/wounding",
      "ability": "wounding",
+     "ability_id": 183,
      "level": 4,
      "cost": 1,
      "max": null,
@@ -4730,6 +5003,7 @@
     {
      "id": "wizard/5/ambulant",
      "ability": "ambulant",
+     "ability_id": 6,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -4746,6 +5020,7 @@
     {
      "id": "wizard/5/blessing-against-harm",
      "ability": "blessing-against-harm",
+     "ability_id": 24,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -4762,6 +5037,7 @@
     {
      "id": "wizard/5/contagion",
      "ability": "contagion",
+     "ability_id": 34,
      "level": 5,
      "cost": 1,
      "max": null,
@@ -4778,6 +5054,7 @@
     {
      "id": "wizard/5/equipment-weapon-long",
      "ability": "equipment-weapon-long",
+     "ability_id": 54,
      "level": 5,
      "cost": 4,
      "max": 1,
@@ -4788,6 +5065,7 @@
     {
      "id": "wizard/5/phase-bolt",
      "ability": "phase-bolt",
+     "ability_id": 113,
      "level": 5,
      "cost": 1,
      "max": 4,
@@ -4807,6 +5085,7 @@
     {
      "id": "wizard/5/pyrotechnics",
      "ability": "pyrotechnics",
+     "ability_id": 124,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -4823,6 +5102,7 @@
     {
      "id": "wizard/5/steal-life-essence",
      "ability": "steal-life-essence",
+     "ability_id": 159,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -4839,6 +5119,7 @@
     {
      "id": "wizard/5/void-touched",
      "ability": "void-touched",
+     "ability_id": 179,
      "level": 5,
      "cost": 1,
      "max": 2,
@@ -4855,6 +5136,7 @@
     {
      "id": "wizard/6/battlemage",
      "ability": "battlemage",
+     "ability_id": 19,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4865,6 +5147,7 @@
     {
      "id": "wizard/6/elemental-barrage",
      "ability": "elemental-barrage",
+     "ability_id": 45,
      "level": 6,
      "cost": 1,
      "max": 2,
@@ -4881,6 +5164,7 @@
     {
      "id": "wizard/6/evoker",
      "ability": "evoker",
+     "ability_id": 57,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4891,6 +5175,7 @@
     {
      "id": "wizard/6/finger-of-death",
      "ability": "finger-of-death",
+     "ability_id": 61,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4907,6 +5192,7 @@
     {
      "id": "wizard/6/persistent",
      "ability": "persistent",
+     "ability_id": 111,
      "level": 6,
      "cost": 2,
      "max": null,
@@ -4923,6 +5209,7 @@
     {
      "id": "wizard/6/protection-from-magic",
      "ability": "protection-from-magic",
+     "ability_id": 122,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4939,6 +5226,7 @@
     {
      "id": "wizard/6/sphere-of-annihilation",
      "ability": "sphere-of-annihilation",
+     "ability_id": 157,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4958,6 +5246,7 @@
     {
      "id": "wizard/6/warlock",
      "ability": "warlock",
+     "ability_id": 181,
      "level": 6,
      "cost": 2,
      "max": 1,
@@ -4968,6 +5257,7 @@
     {
      "id": "wizard/6/word-of-mending",
      "ability": "word-of-mending",
+     "ability_id": 182,
      "level": 6,
      "cost": 1,
      "max": null,
@@ -4990,6 +5280,7 @@
   {
    "class": "scout",
    "ability": "evolution",
+   "ability_id": 58,
    "class_page_levels": [
     1
    ],
@@ -4999,6 +5290,7 @@
   {
    "class": "scout",
    "ability": "pinning-arrow",
+   "ability_id": 115,
    "class_page_levels": [
     4
    ],

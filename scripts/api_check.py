@@ -28,7 +28,7 @@ def frequency(f):
 
 
 def row(r):
-    out = dict(id=r["Row"], ability=r["Ability"], level=r["Level"], category=r["Category"], range=r["Range"], frequency=frequency(r["Frequency"]))
+    out = dict(id=r["Row"], ability=r["Ability"], ability_id=r["AbilityId"], level=r["Level"], category=r["Category"], range=r["Range"], frequency=frequency(r["Frequency"]))
     if r["Source"] == "purchase":
         return dict(out, cost=r["Cost"], max=r["MaxPurchases"])
     out["meta_magic"] = [m for m, k in (("ambulant", "IsAmbulant"), ("swift", "IsSwift")) if r[k]]
@@ -47,7 +47,7 @@ def class_record(o):
 
 def ability_record(a):
     i, m = a["Incantation"], a["Materials"]
-    return dict(id=a["Ability"], name=a["Name"], kind=a["Kind"], type=a["Type"], school=a["School"], range=a["Range"],
+    return dict(id=a["Ability"], ability_id=a["AbilityId"], name=a["Name"], kind=a["Kind"], type=a["Type"], school=a["School"], range=a["Range"],
                 incantation=i and dict(text=i["Text"], repetitions=i["Repetitions"], raw=i["Raw"]), materials=m and dict(text=m["Text"], kind=m["Kind"], colors=m["Colors"]),
                 effect=a["Effect"], limitations=a["Limitations"], note=a["Note"], printed_page=a["PrintedPage"])
 
@@ -60,7 +60,7 @@ def modifier(m):
         if "select" in ch:
             ch["rows"] = e["Rows"]
         changes.append(ch)
-    return dict(ability=m["Ability"], classes=m["Classes"], order=m["Order"], changes=changes, play_rules=m["PlayRules"], unclear=m["Unclear"])
+    return dict(ability=m["Ability"], ability_id=m["AbilityId"], classes=m["Classes"], order=m["Order"], changes=changes, play_rules=m["PlayRules"], unclear=m["Unclear"])
 
 
 if __name__ == "__main__":
@@ -84,7 +84,10 @@ if __name__ == "__main__":
         for r in s["Abilities"] + s["LookThePart"] + s["Purchases"]:
             lines.setdefault(r["Ability"], set()).add(r["Row"])
     for a in abilities:
-        one = call(url, "GetAbility", AbilityId=a["AbilityId"])
+        one = call(url, "GetAbility", AbilityId=a["AbilityId"], Edition=edition)
+        old = next(v for v in call(url, "GetAbilityHistory", AbilityId=a["AbilityId"])["Versions"] if v["Edition"] == edition)
+        if old["Ability"] != a or {c["Row"] for c in old["Classes"]} != {c["Row"] for c in one["Classes"]}:
+            problems.append(f"{a['Ability']}: GetAbilityHistory disagrees with GetAbility")
         if one["Ability"] != a or {c["Row"] for c in one["Classes"]} != lines.get(a["Ability"], set()):
             problems.append(f"{a['Ability']}: GetAbility disagrees with the other calls")
         if not given[a["Ability"]] <= {g["Ability"] for g in one["GrantedBy"]}:

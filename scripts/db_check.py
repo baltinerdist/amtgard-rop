@@ -107,13 +107,13 @@ def read_back(db, version):
     eid = ed["edition_id"]
     of_class = f"JOIN ork_rop_class c ON c.rop_class_id = x.rop_class_id WHERE c.edition_id = {eid}"
     weapons = group(db.rows(f"SELECT x.* FROM ork_rop_class_weapon x {of_class} ORDER BY x.rop_class_id, x.sort_order"), "rop_class_id")
-    ability = {r["ability_id"]: r for r in db.rows(f"SELECT * FROM ork_rop_ability WHERE edition_id = {eid} ORDER BY slug")}
+    ability = {r["rop_ability_id"]: r for r in db.rows(f"SELECT * FROM ork_rop_ability WHERE edition_id = {eid} ORDER BY slug")}
     choices = group(db.rows(f"SELECT x.* FROM ork_rop_class_choice x {of_class} ORDER BY x.rop_class_id, x.sort_order"), "rop_class_id")
     choice_slug = {r["class_choice_id"]: r["slug"] for rs in choices.values() for r in rs}
     lines = group(db.rows(f"SELECT x.* FROM ork_rop_class_ability x {of_class} ORDER BY x.rop_class_id, x.source, x.sort_order"), "rop_class_id")
 
     def line(r):
-        out = dict(id=r["slug"], ability=ability[r["ability_id"]]["slug"], level=num(r["level"]), category=r["category"], range=r["range_text"],
+        out = dict(id=r["slug"], ability=ability[r["rop_ability_id"]]["slug"], ability_id=num(ability[r["rop_ability_id"]]["ability_id"]), level=num(r["level"]), category=r["category"], range=r["range_text"],
                    frequency=dict(text=r["freq_text"], per=r["freq_per"], uses=num(r["freq_uses"]), charge=num(r["freq_charge"]),
                                   carry=dict(count=num(r["carry_count"]), unit=r["carry_unit"]) if r["carry_count"] else None) if r["freq_text"] else None)
         if r["source"] == "purchase":
@@ -136,7 +136,7 @@ def read_back(db, version):
             choices=[dict(id=x["slug"], level=num(x["level"]), choose=num(x["choose_count"]), optional=x["is_optional"] == "1",
                           options=[r["slug"] for r in by["class"] if r["class_choice_id"] == x["class_choice_id"]]) for x in choices.get(cid, [])]))
 
-    mods = db.rows(f"SELECT m.* FROM ork_rop_modifier m JOIN ork_rop_ability a ON a.ability_id = m.ability_id WHERE a.edition_id = {eid} ORDER BY a.slug")
+    mods = db.rows(f"SELECT m.* FROM ork_rop_modifier m JOIN ork_rop_ability a ON a.rop_ability_id = m.rop_ability_id WHERE a.edition_id = {eid} ORDER BY a.slug")
     mod_classes = group(db.rows("SELECT * FROM ork_rop_modifier_class"), "modifier_id")
     effects = group(db.rows("SELECT * FROM ork_rop_modifier_effect ORDER BY modifier_id, sort_order"), "modifier_id")
     notes = group(db.rows("SELECT * FROM ork_rop_modifier_note ORDER BY modifier_id, sort_order"), "modifier_id")
@@ -155,13 +155,13 @@ def read_back(db, version):
             if "select" in ch:
                 ch["rows"] = [r["slug"] for r in effect_rows.get(e["modifier_effect_id"], [])]
             given = ch.get("grant") or ch.get("with")
-            check(e["ability_id"] == (given and next(i for i, a in ability.items() if a["slug"] == given["ability"])), f"{m}: effect ability_id and settings disagree")
+            check(e["rop_ability_id"] == (given and next(i for i, a in ability.items() if a["slug"] == given["ability"])), f"{m}: effect rop_ability_id and settings disagree")
             changes.append(ch)
         note = lambda t: [n["body"] for n in notes.get(m["modifier_id"], []) if n["type"] == t]
-        modifiers.append(dict(ability=ability[m["ability_id"]]["slug"], classes=in_classes, order=num(m["apply_order"]), changes=changes,
+        modifiers.append(dict(ability=ability[m["rop_ability_id"]]["slug"], ability_id=num(ability[m["rop_ability_id"]]["ability_id"]), classes=in_classes, order=num(m["apply_order"]), changes=changes,
                               play_rules=note("play_rule"), unclear=note("unclear")))
 
-    abilities = [dict(id=a["slug"], name=a["name"], kind=a["kind"], type=a["type"], school=a["school"], range=a["range_text"],
+    abilities = [dict(id=a["slug"], ability_id=num(a["ability_id"]), name=a["name"], kind=a["kind"], type=a["type"], school=a["school"], range=a["range_text"],
                       incantation=dict(text=a["incantation_text"], repetitions=num(a["incantation_repeat"]), raw=a["incantation_raw"]) if a["incantation_raw"] else None,
                       materials=dict(text=a["material_text"], kind=a["material_kind"], colors=json.loads(a["material_colors"])) if a["material_text"] else None,
                       effect=a["effect"], limitations=a["limitations"], note=a["note"], printed_page=num(a["printed_page"]), source_file=a["source_file"])
@@ -201,7 +201,7 @@ def same(db, want, when, version):
     check(not diff, f"{when}: {len(diff)} differences, e.g. " + "; ".join(diff[:3]))
 
 
-STABLE = {"ork_rop_edition": ("edition_id", "version"), "ork_rop_class": ("rop_class_id", "slug"), "ork_rop_ability": ("ability_id", "slug"),
+STABLE = {"ork_rop_edition": ("edition_id", "version"), "ork_rop_class": ("rop_class_id", "slug"), "ork_rop_ability": ("rop_ability_id", "slug"),
           "ork_rop_class_choice": ("class_choice_id", "slug"), "ork_rop_class_ability": ("class_ability_id", "slug")}
 
 
@@ -227,12 +227,12 @@ def run(db, data, schema, seed):
     check(ids(db) == before, "ids changed when the data was loaded again")
 
     # The rules change: text and costs differ, a row is new to the data, other rows are gone from it
-    db.run("UPDATE ork_rop_ability SET effect = 'old text', note = NULL WHERE slug = 'heal'; UPDATE ork_rop_class_ability SET cost = 9, freq_uses = 7;"
+    db.run("UPDATE ork_rop_ability SET effect = 'old text', note = NULL WHERE slug = 'heal'; UPDATE ork_rop_ability SET slug = 'old-name', name = 'Old Name' WHERE slug = 'banish'; UPDATE ork_rop_class_ability SET cost = 9, freq_uses = 7;"
            "UPDATE ork_rop_class_choice SET choose_count = 3; UPDATE ork_rop_class SET armor_max_points = 9, class_id = NULL;"
-           "INSERT INTO ork_rop_ability (edition_id, slug, name, kind, type, school, effect, source_file)"
-           " SELECT edition_id, 'gone', 'Gone', 'ability', 'Verbal', 'Death', 'x', 'x' FROM ork_rop_edition;"
-           "INSERT INTO ork_rop_class_ability (rop_class_id, ability_id, slug, source, sort_order, level, category)"
-           " SELECT rop_class_id, ability_id, 'bard/1/gone', 'purchase', 99, 1, 'magical' FROM ork_rop_class c JOIN ork_rop_ability a ON a.slug = 'gone' WHERE c.slug = 'bard';"
+           "INSERT INTO ork_rop_ability (edition_id, ability_id, slug, name, kind, type, school, effect, source_file)"
+           " SELECT edition_id, 60000, 'gone', 'Gone', 'ability', 'Verbal', 'Death', 'x', 'x' FROM ork_rop_edition;"
+           "INSERT INTO ork_rop_class_ability (rop_class_id, rop_ability_id, slug, source, sort_order, level, category)"
+           " SELECT rop_class_id, rop_ability_id, 'bard/1/gone', 'purchase', 99, 1, 'magical' FROM ork_rop_class c JOIN ork_rop_ability a ON a.slug = 'gone' WHERE c.slug = 'bard';"
            "DELETE FROM ork_rop_class_ability WHERE slug = 'bard/1/heal' OR slug = 'wizard/1/banish';")
     db.run(seed)
     same(db, want, "after loading over older data", version)
@@ -253,8 +253,8 @@ def run(db, data, schema, seed):
     same(db, want, "after a value that does not fit", version)
 
     # A row the rules dropped, but a player's saved list still points at
-    db.run("INSERT INTO ork_rop_class_ability (rop_class_id, ability_id, slug, source, sort_order, level, category)"
-           " SELECT rop_class_id, ability_id, 'bard/1/gone', 'purchase', 99, 1, 'magical' FROM ork_rop_class c JOIN ork_rop_ability a ON a.slug = 'heal' WHERE c.slug = 'bard';"
+    db.run("INSERT INTO ork_rop_class_ability (rop_class_id, rop_ability_id, slug, source, sort_order, level, category)"
+           " SELECT rop_class_id, rop_ability_id, 'bard/1/gone', 'purchase', 99, 1, 'magical' FROM ork_rop_class c JOIN ork_rop_ability a ON a.slug = 'heal' WHERE c.slug = 'bard';"
            "CREATE TABLE saved (class_ability_id INT UNSIGNED NOT NULL, FOREIGN KEY (class_ability_id) REFERENCES ork_rop_class_ability (class_ability_id)) ENGINE=InnoDB;"
            "INSERT INTO saved SELECT class_ability_id FROM ork_rop_class_ability WHERE slug = 'bard/1/gone';")
     check(db.run(seed, fails=True), "a row in use was deleted")
@@ -270,6 +270,15 @@ def run(db, data, schema, seed):
     same(db, dict(want, edition=dict(want["edition"], id="99.1")), "the second edition", "99.1")
     check(now[t := "ork_rop_ability"] <= ids(db)[t], "a second edition changed the first one's ids")
     check(db.rows("SELECT version FROM ork_rop_edition WHERE is_current = 1") == [{"version": version}], "a second edition became current by itself")
+    # The same ability with new rules: found by its Amtgard ID in both editions, and the old rules are untouched
+    db.run("UPDATE ork_rop_ability a JOIN ork_rop_edition e USING (edition_id) SET a.effect = 'New rules', a.slug = 'big-fireball', a.name = 'Big Fireball' "
+           "WHERE e.version = '99.1' AND a.slug = 'fireball';")
+    fireball = next(a for a in want["abilities"] if a["id"] == "fireball")
+    both = db.rows("SELECT e.version, a.name, a.effect FROM ork_rop_ability a JOIN ork_rop_edition e USING (edition_id) "
+                   f"WHERE a.ability_id = {fireball['ability_id']} ORDER BY e.edition_id")
+    check(both == [dict(version=version, name="Fireball", effect=fireball["effect"]), dict(version="99.1", name="Big Fireball", effect="New rules")],
+          f"an ability is not the same in two editions: {both}")
+    same(db, want, "after changing an ability in the second edition", version)
     db.run("DELETE FROM ork_rop_edition WHERE version = '99.1';")
     same(db, want, "after deleting the second edition", version)
     counts = {t: db.rows(f"SELECT COUNT(*) AS n FROM {t}")[0]["n"] for t in re.findall(r"^CREATE TABLE IF NOT EXISTS (\w+)", schema, re.M)}

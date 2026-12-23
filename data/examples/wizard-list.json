@@ -6,9 +6,9 @@
   "LookThePart": true,
   "Name": "Warlock example",
   "Picks": [
-    {"Row": "wizard/6/warlock"},
-    {"Row": "wizard/4/fireball", "Count": 2},
-    {"Row": "wizard/1/experienced"},
-    {"Row": "wizard/3/ravage", "Experienced": 1}
+    {"AbilityId": 181, "Level": 6},
+    {"AbilityId": 62, "Level": 4, "Count": 2},
+    {"AbilityId": 59, "Level": 1},
+    {"AbilityId": 129, "Level": 3, "Experienced": 1}
   ]
 }

@@ -1,6 +1,6 @@
 {
  "$schema": "../schema/v1/abilities.schema.json",
- "schema_version": "1.1.0",
+ "schema_version": "1.2.0",
  "edition": {
   "id": "8.08",
   "name": "V8.08 \"Spongy\"",
@@ -10,6 +10,7 @@
  "abilities": [
   {
    "id": "abeyance",
+   "ability_id": 1,
    "name": "Abeyance",
    "kind": "ability",
    "type": "Magic Ball",
@@ -37,6 +38,7 @@
   },
   {
    "id": "adaptive-blessing",
+   "ability_id": 2,
    "name": "Adaptive Blessing",
    "kind": "ability",
    "type": "Enchantment",
@@ -67,6 +69,7 @@
   },
   {
    "id": "adaptive-protection",
+   "ability_id": 3,
    "name": "Adaptive Protection",
    "kind": "ability",
    "type": "Enchantment",
@@ -96,6 +99,7 @@
   },
   {
    "id": "adrenaline",
+   "ability_id": 4,
    "name": "Adrenaline",
    "kind": "ability",
    "type": "Verbal",
@@ -117,6 +121,7 @@
   },
   {
    "id": "agoraphobia",
+   "ability_id": 5,
    "name": "Agoraphobia",
    "kind": "ability",
    "type": "Verbal",
@@ -138,6 +143,7 @@
   },
   {
    "id": "ambulant",
+   "ability_id": 6,
    "name": "Ambulant",
    "kind": "ability",
    "type": "Meta-Magic",
@@ -159,6 +165,7 @@
   },
   {
    "id": "amplification",
+   "ability_id": 7,
    "name": "Amplification",
    "kind": "ability",
    "type": "Enchantment",
@@ -186,6 +193,7 @@
   },
   {
    "id": "ancestral-armor",
+   "ability_id": 8,
    "name": "Ancestral Armor",
    "kind": "ability",
    "type": "Enchantment",
@@ -213,6 +221,7 @@
   },
   {
    "id": "apex",
+   "ability_id": 9,
    "name": "Apex",
    "kind": "ability",
    "type": "Archetype",
@@ -230,6 +239,7 @@
   },
   {
    "id": "artificer",
+   "ability_id": 10,
    "name": "Artificer",
    "kind": "ability",
    "type": "Archetype",
@@ -249,6 +259,7 @@
   },
   {
    "id": "assassinate",
+   "ability_id": 11,
    "name": "Assassinate",
    "kind": "ability",
    "type": "Verbal",
@@ -272,6 +283,7 @@
   },
   {
    "id": "astral-intervention",
+   "ability_id": 12,
    "name": "Astral Intervention",
    "kind": "ability",
    "type": "Verbal",
@@ -295,6 +307,7 @@
   },
   {
    "id": "attuned",
+   "ability_id": 13,
    "name": "Attuned",
    "kind": "ability",
    "type": "Enchantment",
@@ -324,6 +337,7 @@
   },
   {
    "id": "avatar-of-nature",
+   "ability_id": 14,
    "name": "Avatar of Nature",
    "kind": "ability",
    "type": "Archetype",
@@ -341,6 +355,7 @@
   },
   {
    "id": "awe",
+   "ability_id": 15,
    "name": "Awe",
    "kind": "ability",
    "type": "Verbal",
@@ -364,6 +379,7 @@
   },
   {
    "id": "banish",
+   "ability_id": 16,
    "name": "Banish",
    "kind": "ability",
    "type": "Verbal",
@@ -388,6 +404,7 @@
   },
   {
    "id": "barkskin",
+   "ability_id": 17,
    "name": "Barkskin",
    "kind": "ability",
    "type": "Enchantment",
@@ -415,6 +432,7 @@
   },
   {
    "id": "battlefield-triage",
+   "ability_id": 18,
    "name": "Battlefield Triage",
    "kind": "ability",
    "type": "Enchantment",
@@ -442,6 +460,7 @@
   },
   {
    "id": "battlemage",
+   "ability_id": 19,
    "name": "Battlemage",
    "kind": "ability",
    "type": "Archetype",
@@ -459,6 +478,7 @@
   },
   {
    "id": "bear-strength",
+   "ability_id": 20,
    "name": "Bear Strength",
    "kind": "ability",
    "type": "Enchantment",
@@ -491,6 +511,7 @@
   },
   {
    "id": "berserk",
+   "ability_id": 21,
    "name": "Berserk",
    "kind": "ability",
    "type": "Enchantment",
@@ -514,6 +535,7 @@
   },
   {
    "id": "berserker",
+   "ability_id": 22,
    "name": "Berserker",
    "kind": "ability",
    "type": "Archetype",
@@ -531,6 +553,7 @@
   },
   {
    "id": "blessed-aura",
+   "ability_id": 23,
    "name": "Blessed Aura",
    "kind": "ability",
    "type": "Enchantment",
@@ -560,6 +583,7 @@
   },
   {
    "id": "blessing-against-harm",
+   "ability_id": 24,
    "name": "Blessing Against Harm",
    "kind": "ability",
    "type": "Enchantment",
@@ -587,6 +611,7 @@
   },
   {
    "id": "blessing-against-wounds",
+   "ability_id": 25,
    "name": "Blessing Against Wounds",
    "kind": "ability",
    "type": "Enchantment",
@@ -621,6 +646,7 @@
   },
   {
    "id": "blink",
+   "ability_id": 26,
    "name": "Blink",
    "kind": "ability",
    "type": "Verbal",
@@ -642,6 +668,7 @@
   },
   {
    "id": "blood-and-thunder",
+   "ability_id": 27,
    "name": "Blood and Thunder",
    "kind": "ability",
    "type": "Verbal",
@@ -665,6 +692,7 @@
   },
   {
    "id": "break-concentration",
+   "ability_id": 28,
    "name": "Break Concentration",
    "kind": "ability",
    "type": "Verbal",
@@ -686,6 +714,7 @@
   },
   {
    "id": "brutal-strike",
+   "ability_id": 29,
    "name": "Brutal Strike",
    "kind": "ability",
    "type": "Verbal",
@@ -709,6 +738,7 @@
   },
   {
    "id": "call-lightning",
+   "ability_id": 30,
    "name": "Call Lightning",
    "kind": "ability",
    "type": "Verbal",
@@ -730,6 +760,7 @@
   },
   {
    "id": "circle-of-protection",
+   "ability_id": 31,
    "name": "Circle of Protection",
    "kind": "ability",
    "type": "Verbal",
@@ -754,6 +785,7 @@
   },
   {
    "id": "combat-caster",
+   "ability_id": 32,
    "name": "Combat Caster",
    "kind": "ability",
    "type": "Archetype",
@@ -771,6 +803,7 @@
   },
   {
    "id": "confidence",
+   "ability_id": 33,
    "name": "Confidence",
    "kind": "ability",
    "type": "Verbal",
@@ -795,6 +828,7 @@
   },
   {
    "id": "contagion",
+   "ability_id": 34,
    "name": "Contagion",
    "kind": "ability",
    "type": "Enchantment",
@@ -822,6 +856,7 @@
   },
   {
    "id": "corrosive-mist",
+   "ability_id": 35,
    "name": "Corrosive Mist",
    "kind": "ability",
    "type": "Enchantment",
@@ -849,6 +884,7 @@
   },
   {
    "id": "corruptor",
+   "ability_id": 36,
    "name": "Corruptor",
    "kind": "ability",
    "type": "Archetype",
@@ -866,6 +902,7 @@
   },
   {
    "id": "coup-de-grace",
+   "ability_id": 37,
    "name": "Coup de Grace",
    "kind": "ability",
    "type": "Verbal",
@@ -887,6 +924,7 @@
   },
   {
    "id": "dervish",
+   "ability_id": 38,
    "name": "Dervish",
    "kind": "ability",
    "type": "Archetype",
@@ -904,6 +942,7 @@
   },
   {
    "id": "destroy-armor",
+   "ability_id": 39,
    "name": "Destroy Armor",
    "kind": "ability",
    "type": "Verbal",
@@ -925,6 +964,7 @@
   },
   {
    "id": "destruction-arrow",
+   "ability_id": 40,
    "name": "Destruction Arrow",
    "kind": "ability",
    "type": "Specialty Arrow",
@@ -952,6 +992,7 @@
   },
   {
    "id": "dimensional-rift",
+   "ability_id": 41,
    "name": "Dimensional Rift",
    "kind": "ability",
    "type": "Verbal",
@@ -973,6 +1014,7 @@
   },
   {
    "id": "discordia",
+   "ability_id": 42,
    "name": "Discordia",
    "kind": "ability",
    "type": "Enchantment",
@@ -1000,6 +1042,7 @@
   },
   {
    "id": "dispel-magic",
+   "ability_id": 43,
    "name": "Dispel Magic",
    "kind": "ability",
    "type": "Verbal",
@@ -1024,6 +1067,7 @@
   },
   {
    "id": "dragged-below",
+   "ability_id": 44,
    "name": "Dragged Below",
    "kind": "ability",
    "type": "Verbal",
@@ -1045,6 +1089,7 @@
   },
   {
    "id": "elemental-barrage",
+   "ability_id": 45,
    "name": "Elemental Barrage",
    "kind": "ability",
    "type": "Verbal",
@@ -1068,6 +1113,7 @@
   },
   {
    "id": "empower",
+   "ability_id": 46,
    "name": "Empower",
    "kind": "ability",
    "type": "Verbal",
@@ -1091,6 +1137,7 @@
   },
   {
    "id": "enlightened-soul",
+   "ability_id": 47,
    "name": "Enlightened Soul",
    "kind": "ability",
    "type": "Enchantment",
@@ -1118,6 +1165,7 @@
   },
   {
    "id": "entangle",
+   "ability_id": 48,
    "name": "Entangle",
    "kind": "ability",
    "type": "Magic Ball",
@@ -1145,6 +1193,7 @@
   },
   {
    "id": "equipment-armor-1-point",
+   "ability_id": 49,
    "name": "Equipment: Armor, 1 Point",
    "kind": "ability",
    "type": "Trait",
@@ -1162,6 +1211,7 @@
   },
   {
    "id": "equipment-shield-medium",
+   "ability_id": 50,
    "name": "Equipment: Shield, Medium",
    "kind": "ability",
    "type": "Trait",
@@ -1179,6 +1229,7 @@
   },
   {
    "id": "equipment-shield-small",
+   "ability_id": 51,
    "name": "Equipment: Shield, Small",
    "kind": "ability",
    "type": "Trait",
@@ -1196,6 +1247,7 @@
   },
   {
    "id": "equipment-weapon-great",
+   "ability_id": 52,
    "name": "Equipment: Weapon, Great",
    "kind": "ability",
    "type": "Trait",
@@ -1213,6 +1265,7 @@
   },
   {
    "id": "equipment-weapon-hinged",
+   "ability_id": 53,
    "name": "Equipment: Weapon, Hinged",
    "kind": "ability",
    "type": "Trait",
@@ -1230,6 +1283,7 @@
   },
   {
    "id": "equipment-weapon-long",
+   "ability_id": 54,
    "name": "Equipment: Weapon, Long",
    "kind": "ability",
    "type": "Trait",
@@ -1247,6 +1301,7 @@
   },
   {
    "id": "equipment-weapon-short",
+   "ability_id": 55,
    "name": "Equipment: Weapon, Short",
    "kind": "ability",
    "type": "Trait",
@@ -1264,6 +1319,7 @@
   },
   {
    "id": "essence-graft",
+   "ability_id": 56,
    "name": "Essence Graft",
    "kind": "ability",
    "type": "Enchantment",
@@ -1293,6 +1349,7 @@
   },
   {
    "id": "evoker",
+   "ability_id": 57,
    "name": "Evoker",
    "kind": "ability",
    "type": "Archetype",
@@ -1310,6 +1367,7 @@
   },
   {
    "id": "evolution",
+   "ability_id": 58,
    "name": "Evolution",
    "kind": "ability",
    "type": "Enchantment",
@@ -1329,6 +1387,7 @@
   },
   {
    "id": "experienced",
+   "ability_id": 59,
    "name": "Experienced",
    "kind": "ability",
    "type": "Trait",
@@ -1348,6 +1407,7 @@
   },
   {
    "id": "extension",
+   "ability_id": 60,
    "name": "Extension",
    "kind": "ability",
    "type": "Meta-Magic",
@@ -1369,6 +1429,7 @@
   },
   {
    "id": "finger-of-death",
+   "ability_id": 61,
    "name": "Finger of Death",
    "kind": "ability",
    "type": "Verbal",
@@ -1390,6 +1451,7 @@
   },
   {
    "id": "fireball",
+   "ability_id": 62,
    "name": "Fireball",
    "kind": "ability",
    "type": "Magic Ball",
@@ -1422,6 +1484,7 @@
   },
   {
    "id": "flame-blade",
+   "ability_id": 63,
    "name": "Flame Blade",
    "kind": "ability",
    "type": "Enchantment",
@@ -1450,6 +1513,7 @@
   },
   {
    "id": "force-barrier",
+   "ability_id": 64,
    "name": "Force Barrier",
    "kind": "ability",
    "type": "Verbal",
@@ -1471,6 +1535,7 @@
   },
   {
    "id": "force-bolt",
+   "ability_id": 65,
    "name": "Force Bolt",
    "kind": "ability",
    "type": "Magic Ball",
@@ -1503,6 +1568,7 @@
   },
   {
    "id": "gift-of-air",
+   "ability_id": 66,
    "name": "Gift of Air",
    "kind": "ability",
    "type": "Enchantment",
@@ -1534,6 +1600,7 @@
   },
   {
    "id": "gift-of-earth",
+   "ability_id": 67,
    "name": "Gift of Earth",
    "kind": "ability",
    "type": "Enchantment",
@@ -1561,6 +1628,7 @@
   },
   {
    "id": "gift-of-fire",
+   "ability_id": 68,
    "name": "Gift of Fire",
    "kind": "ability",
    "type": "Enchantment",
@@ -1591,6 +1659,7 @@
   },
   {
    "id": "gift-of-water",
+   "ability_id": 69,
    "name": "Gift of Water",
    "kind": "ability",
    "type": "Enchantment",
@@ -1619,6 +1688,7 @@
   },
   {
    "id": "golem",
+   "ability_id": 70,
    "name": "Golem",
    "kind": "ability",
    "type": "Enchantment",
@@ -1649,6 +1719,7 @@
   },
   {
    "id": "greater-harden",
+   "ability_id": 71,
    "name": "Greater Harden",
    "kind": "ability",
    "type": "Enchantment",
@@ -1681,6 +1752,7 @@
   },
   {
    "id": "greater-heal",
+   "ability_id": 72,
    "name": "Greater Heal",
    "kind": "ability",
    "type": "Verbal",
@@ -1702,6 +1774,7 @@
   },
   {
    "id": "greater-mend",
+   "ability_id": 73,
    "name": "Greater Mend",
    "kind": "ability",
    "type": "Verbal",
@@ -1728,6 +1801,7 @@
   },
   {
    "id": "greater-release",
+   "ability_id": 74,
    "name": "Greater Release",
    "kind": "ability",
    "type": "Verbal",
@@ -1751,6 +1825,7 @@
   },
   {
    "id": "greater-resurrect",
+   "ability_id": 75,
    "name": "Greater Resurrect",
    "kind": "ability",
    "type": "Verbal",
@@ -1772,6 +1847,7 @@
   },
   {
    "id": "guardian",
+   "ability_id": 76,
    "name": "Guardian",
    "kind": "ability",
    "type": "Archetype",
@@ -1789,6 +1865,7 @@
   },
   {
    "id": "harden",
+   "ability_id": 77,
    "name": "Harden",
    "kind": "ability",
    "type": "Enchantment",
@@ -1818,6 +1895,7 @@
   },
   {
    "id": "harden-armor",
+   "ability_id": 78,
    "name": "Harden Armor",
    "kind": "ability",
    "type": "Enchantment",
@@ -1850,6 +1928,7 @@
   },
   {
    "id": "heal",
+   "ability_id": 79,
    "name": "Heal",
    "kind": "ability",
    "type": "Verbal",
@@ -1871,6 +1950,7 @@
   },
   {
    "id": "heart-of-the-swarm",
+   "ability_id": 80,
    "name": "Heart of the Swarm",
    "kind": "ability",
    "type": "Enchantment",
@@ -1900,6 +1980,7 @@
   },
   {
    "id": "heat-weapon",
+   "ability_id": 81,
    "name": "Heat Weapon",
    "kind": "ability",
    "type": "Verbal",
@@ -1923,6 +2004,7 @@
   },
   {
    "id": "hold-person",
+   "ability_id": 82,
    "name": "Hold Person",
    "kind": "ability",
    "type": "Verbal",
@@ -1944,6 +2026,7 @@
   },
   {
    "id": "hunter",
+   "ability_id": 83,
    "name": "Hunter",
    "kind": "ability",
    "type": "Archetype",
@@ -1961,6 +2044,7 @@
   },
   {
    "id": "iceball",
+   "ability_id": 84,
    "name": "Iceball",
    "kind": "ability",
    "type": "Magic Ball",
@@ -1988,6 +2072,7 @@
   },
   {
    "id": "icy-blast",
+   "ability_id": 85,
    "name": "Icy Blast",
    "kind": "ability",
    "type": "Verbal",
@@ -2009,6 +2094,7 @@
   },
   {
    "id": "imbue",
+   "ability_id": 86,
    "name": "Imbue",
    "kind": "ability",
    "type": "Enchantment",
@@ -2043,6 +2129,7 @@
   },
   {
    "id": "immune-to-command",
+   "ability_id": 87,
    "name": "Immune to Command",
    "kind": "class-trait",
    "type": "Trait",
@@ -2062,6 +2149,7 @@
   },
   {
    "id": "immune-to-death",
+   "ability_id": 88,
    "name": "Immune to Death",
    "kind": "class-trait",
    "type": "Trait",
@@ -2081,6 +2169,7 @@
   },
   {
    "id": "immune-to-flame",
+   "ability_id": 89,
    "name": "Immune to Flame",
    "kind": "class-trait",
    "type": "Trait",
@@ -2098,6 +2187,7 @@
   },
   {
    "id": "immune-to-subdual",
+   "ability_id": 90,
    "name": "Immune to Subdual",
    "kind": "class-trait",
    "type": "Trait",
@@ -2117,6 +2207,7 @@
   },
   {
    "id": "infernal",
+   "ability_id": 91,
    "name": "Infernal",
    "kind": "ability",
    "type": "Archetype",
@@ -2136,6 +2227,7 @@
   },
   {
    "id": "innate",
+   "ability_id": 92,
    "name": "Innate",
    "kind": "ability",
    "type": "Meta-Magic",
@@ -2159,6 +2251,7 @@
   },
   {
    "id": "inquisitor",
+   "ability_id": 93,
    "name": "Inquisitor",
    "kind": "ability",
    "type": "Archetype",
@@ -2176,6 +2269,7 @@
   },
   {
    "id": "insult",
+   "ability_id": 94,
    "name": "Insult",
    "kind": "ability",
    "type": "Verbal",
@@ -2201,6 +2295,7 @@
   },
   {
    "id": "ironskin",
+   "ability_id": 95,
    "name": "Ironskin",
    "kind": "ability",
    "type": "Enchantment",
@@ -2228,6 +2323,7 @@
   },
   {
    "id": "juggernaut",
+   "ability_id": 96,
    "name": "Juggernaut",
    "kind": "ability",
    "type": "Archetype",
@@ -2245,6 +2341,7 @@
   },
   {
    "id": "legend",
+   "ability_id": 97,
    "name": "Legend",
    "kind": "ability",
    "type": "Archetype",
@@ -2262,6 +2359,7 @@
   },
   {
    "id": "lightning-bolt",
+   "ability_id": 98,
    "name": "Lightning Bolt",
    "kind": "ability",
    "type": "Magic Ball",
@@ -2289,6 +2387,7 @@
   },
   {
    "id": "lost",
+   "ability_id": 99,
    "name": "Lost",
    "kind": "ability",
    "type": "Verbal",
@@ -2310,6 +2409,7 @@
   },
   {
    "id": "lycanthropy",
+   "ability_id": 100,
    "name": "Lycanthropy",
    "kind": "ability",
    "type": "Enchantment",
@@ -2338,6 +2438,7 @@
   },
   {
    "id": "marauder",
+   "ability_id": 101,
    "name": "Marauder",
    "kind": "ability",
    "type": "Archetype",
@@ -2355,6 +2456,7 @@
   },
   {
    "id": "martyr",
+   "ability_id": 102,
    "name": "Martyr",
    "kind": "ability",
    "type": "Verbal",
@@ -2383,6 +2485,7 @@
   },
   {
    "id": "mass-healing",
+   "ability_id": 103,
    "name": "Mass Healing",
    "kind": "ability",
    "type": "Enchantment",
@@ -2412,6 +2515,7 @@
   },
   {
    "id": "medium",
+   "ability_id": 104,
    "name": "Medium",
    "kind": "ability",
    "type": "Archetype",
@@ -2429,6 +2533,7 @@
   },
   {
    "id": "mend",
+   "ability_id": 105,
    "name": "Mend",
    "kind": "ability",
    "type": "Verbal",
@@ -2455,6 +2560,7 @@
   },
   {
    "id": "missile-block",
+   "ability_id": 106,
    "name": "Missile Block",
    "kind": "ability",
    "type": "Enchantment",
@@ -2472,6 +2578,7 @@
   },
   {
    "id": "momentum",
+   "ability_id": 107,
    "name": "Momentum",
    "kind": "ability",
    "type": "Verbal",
@@ -2506,6 +2613,7 @@
   },
   {
    "id": "mystic",
+   "ability_id": 108,
    "name": "Mystic",
    "kind": "ability",
    "type": "Archetype",
@@ -2523,6 +2631,7 @@
   },
   {
    "id": "naturalize-magic",
+   "ability_id": 109,
    "name": "Naturalize Magic",
    "kind": "ability",
    "type": "Enchantment",
@@ -2552,6 +2661,7 @@
   },
   {
    "id": "necromancer",
+   "ability_id": 110,
    "name": "Necromancer",
    "kind": "ability",
    "type": "Archetype",
@@ -2569,6 +2679,7 @@
   },
   {
    "id": "persistent",
+   "ability_id": 111,
    "name": "Persistent",
    "kind": "ability",
    "type": "Meta-Magic",
@@ -2592,6 +2703,7 @@
   },
   {
    "id": "phase-arrow",
+   "ability_id": 112,
    "name": "Phase Arrow",
    "kind": "ability",
    "type": "Specialty Arrow",
@@ -2624,6 +2736,7 @@
   },
   {
    "id": "phase-bolt",
+   "ability_id": 113,
    "name": "Phase Bolt",
    "kind": "ability",
    "type": "Magic Ball",
@@ -2656,6 +2769,7 @@
   },
   {
    "id": "phoenix-tears",
+   "ability_id": 114,
    "name": "Phoenix Tears",
    "kind": "ability",
    "type": "Enchantment",
@@ -2691,6 +2805,7 @@
   },
   {
    "id": "pinning-arrow",
+   "ability_id": 115,
    "name": "Pinning Arrow",
    "kind": "ability",
    "type": "Specialty Arrow",
@@ -2723,6 +2838,7 @@
   },
   {
    "id": "planar-grounding",
+   "ability_id": 116,
    "name": "Planar Grounding",
    "kind": "ability",
    "type": "Verbal",
@@ -2746,6 +2862,7 @@
   },
   {
    "id": "poison",
+   "ability_id": 117,
    "name": "Poison",
    "kind": "ability",
    "type": "Enchantment",
@@ -2773,6 +2890,7 @@
   },
   {
    "id": "poison-arrow",
+   "ability_id": 118,
    "name": "Poison Arrow",
    "kind": "ability",
    "type": "Specialty Arrow",
@@ -2800,6 +2918,7 @@
   },
   {
    "id": "poison-glands",
+   "ability_id": 119,
    "name": "Poison Glands",
    "kind": "ability",
    "type": "Enchantment",
@@ -2827,6 +2946,7 @@
   },
   {
    "id": "priest",
+   "ability_id": 120,
    "name": "Priest",
    "kind": "ability",
    "type": "Archetype",
@@ -2846,6 +2966,7 @@
   },
   {
    "id": "protection-from-evil",
+   "ability_id": 121,
    "name": "Protection from Evil",
    "kind": "ability",
    "type": "Enchantment",
@@ -2873,6 +2994,7 @@
   },
   {
    "id": "protection-from-magic",
+   "ability_id": 122,
    "name": "Protection from Magic",
    "kind": "ability",
    "type": "Enchantment",
@@ -2903,6 +3025,7 @@
   },
   {
    "id": "protection-from-projectiles",
+   "ability_id": 123,
    "name": "Protection from Projectiles",
    "kind": "ability",
    "type": "Enchantment",
@@ -2932,6 +3055,7 @@
   },
   {
    "id": "pyrotechnics",
+   "ability_id": 124,
    "name": "Pyrotechnics",
    "kind": "ability",
    "type": "Verbal",
@@ -2953,6 +3077,7 @@
   },
   {
    "id": "rage",
+   "ability_id": 125,
    "name": "Rage",
    "kind": "ability",
    "type": "Verbal",
@@ -2974,6 +3099,7 @@
   },
   {
    "id": "raider",
+   "ability_id": 126,
    "name": "Raider",
    "kind": "ability",
    "type": "Archetype",
@@ -2991,6 +3117,7 @@
   },
   {
    "id": "raise-dead",
+   "ability_id": 127,
    "name": "Raise Dead",
    "kind": "ability",
    "type": "Verbal",
@@ -3014,6 +3141,7 @@
   },
   {
    "id": "ranger",
+   "ability_id": 128,
    "name": "Ranger",
    "kind": "ability",
    "type": "Archetype",
@@ -3031,6 +3159,7 @@
   },
   {
    "id": "ravage",
+   "ability_id": 129,
    "name": "Ravage",
    "kind": "ability",
    "type": "Verbal",
@@ -3054,6 +3183,7 @@
   },
   {
    "id": "regeneration",
+   "ability_id": 130,
    "name": "Regeneration",
    "kind": "ability",
    "type": "Enchantment",
@@ -3081,6 +3211,7 @@
   },
   {
    "id": "release",
+   "ability_id": 131,
    "name": "Release",
    "kind": "ability",
    "type": "Verbal",
@@ -3104,6 +3235,7 @@
   },
   {
    "id": "reload",
+   "ability_id": 132,
    "name": "Reload",
    "kind": "ability",
    "type": "Verbal",
@@ -3125,6 +3257,7 @@
   },
   {
    "id": "restoration",
+   "ability_id": 133,
    "name": "Restoration",
    "kind": "ability",
    "type": "Verbal",
@@ -3146,6 +3279,7 @@
   },
   {
    "id": "resurrect",
+   "ability_id": 134,
    "name": "Resurrect",
    "kind": "ability",
    "type": "Verbal",
@@ -3167,6 +3301,7 @@
   },
   {
    "id": "rogue",
+   "ability_id": 135,
    "name": "Rogue",
    "kind": "ability",
    "type": "Archetype",
@@ -3184,6 +3319,7 @@
   },
   {
    "id": "sacred-blades",
+   "ability_id": 136,
    "name": "Sacred Blades",
    "kind": "ability",
    "type": "Enchantment",
@@ -3219,6 +3355,7 @@
   },
   {
    "id": "sanctuary",
+   "ability_id": 137,
    "name": "Sanctuary",
    "kind": "ability",
    "type": "Verbal",
@@ -3242,6 +3379,7 @@
   },
   {
    "id": "scavenge",
+   "ability_id": 138,
    "name": "Scavenge",
    "kind": "ability",
    "type": "Verbal",
@@ -3263,6 +3401,7 @@
   },
   {
    "id": "sever-spirit",
+   "ability_id": 139,
    "name": "Sever Spirit",
    "kind": "ability",
    "type": "Verbal",
@@ -3291,6 +3430,7 @@
   },
   {
    "id": "shadow-step",
+   "ability_id": 140,
    "name": "Shadow Step",
    "kind": "ability",
    "type": "Verbal",
@@ -3314,6 +3454,7 @@
   },
   {
    "id": "shake-it-off",
+   "ability_id": 141,
    "name": "Shake It Off",
    "kind": "ability",
    "type": "Verbal",
@@ -3337,6 +3478,7 @@
   },
   {
    "id": "shatter",
+   "ability_id": 142,
    "name": "Shatter",
    "kind": "ability",
    "type": "Verbal",
@@ -3358,6 +3500,7 @@
   },
   {
    "id": "shatter-weapon",
+   "ability_id": 143,
    "name": "Shatter Weapon",
    "kind": "ability",
    "type": "Verbal",
@@ -3381,6 +3524,7 @@
   },
   {
    "id": "shove",
+   "ability_id": 144,
    "name": "Shove",
    "kind": "ability",
    "type": "Verbal",
@@ -3404,6 +3548,7 @@
   },
   {
    "id": "silver-tongue",
+   "ability_id": 145,
    "name": "Silver Tongue",
    "kind": "ability",
    "type": "Enchantment",
@@ -3431,6 +3576,7 @@
   },
   {
    "id": "sleight-of-mind",
+   "ability_id": 146,
    "name": "Sleight of Mind",
    "kind": "ability",
    "type": "Enchantment",
@@ -3465,6 +3611,7 @@
   },
   {
    "id": "snaring-vines",
+   "ability_id": 147,
    "name": "Snaring Vines",
    "kind": "ability",
    "type": "Enchantment",
@@ -3492,6 +3639,7 @@
   },
   {
    "id": "sniper",
+   "ability_id": 148,
    "name": "Sniper",
    "kind": "ability",
    "type": "Archetype",
@@ -3511,6 +3659,7 @@
   },
   {
    "id": "song-of-battle",
+   "ability_id": 149,
    "name": "Song of Battle",
    "kind": "ability",
    "type": "Enchantment",
@@ -3532,6 +3681,7 @@
   },
   {
    "id": "song-of-deflection",
+   "ability_id": 150,
    "name": "Song of Deflection",
    "kind": "ability",
    "type": "Enchantment",
@@ -3555,6 +3705,7 @@
   },
   {
    "id": "song-of-determination",
+   "ability_id": 151,
    "name": "Song of Determination",
    "kind": "ability",
    "type": "Enchantment",
@@ -3576,6 +3727,7 @@
   },
   {
    "id": "song-of-freedom",
+   "ability_id": 152,
    "name": "Song of Freedom",
    "kind": "ability",
    "type": "Enchantment",
@@ -3599,6 +3751,7 @@
   },
   {
    "id": "song-of-interference",
+   "ability_id": 153,
    "name": "Song of Interference",
    "kind": "ability",
    "type": "Enchantment",
@@ -3620,6 +3773,7 @@
   },
   {
    "id": "song-of-power",
+   "ability_id": 154,
    "name": "Song of Power",
    "kind": "ability",
    "type": "Enchantment",
@@ -3643,6 +3797,7 @@
   },
   {
    "id": "song-of-survival",
+   "ability_id": 155,
    "name": "Song of Survival",
    "kind": "ability",
    "type": "Enchantment",
@@ -3667,6 +3822,7 @@
   },
   {
    "id": "song-of-visit",
+   "ability_id": 156,
    "name": "Song of Visit",
    "kind": "ability",
    "type": "Enchantment",
@@ -3691,6 +3847,7 @@
   },
   {
    "id": "sphere-of-annihilation",
+   "ability_id": 157,
    "name": "Sphere of Annihilation",
    "kind": "ability",
    "type": "Magic Ball",
@@ -3720,6 +3877,7 @@
   },
   {
    "id": "spy",
+   "ability_id": 158,
    "name": "Spy",
    "kind": "ability",
    "type": "Archetype",
@@ -3739,6 +3897,7 @@
   },
   {
    "id": "steal-life-essence",
+   "ability_id": 159,
    "name": "Steal Life Essence",
    "kind": "ability",
    "type": "Verbal",
@@ -3762,6 +3921,7 @@
   },
   {
    "id": "stoneform",
+   "ability_id": 160,
    "name": "Stoneform",
    "kind": "ability",
    "type": "Verbal",
@@ -3785,6 +3945,7 @@
   },
   {
    "id": "stoneskin",
+   "ability_id": 161,
    "name": "Stoneskin",
    "kind": "ability",
    "type": "Enchantment",
@@ -3812,6 +3973,7 @@
   },
   {
    "id": "stun",
+   "ability_id": 162,
    "name": "Stun",
    "kind": "ability",
    "type": "Verbal",
@@ -3833,6 +3995,7 @@
   },
   {
    "id": "summon-dead",
+   "ability_id": 163,
    "name": "Summon Dead",
    "kind": "ability",
    "type": "Verbal",
@@ -3856,6 +4019,7 @@
   },
   {
    "id": "summoner",
+   "ability_id": 164,
    "name": "Summoner",
    "kind": "ability",
    "type": "Archetype",
@@ -3873,6 +4037,7 @@
   },
   {
    "id": "suppress-aura",
+   "ability_id": 165,
    "name": "Suppress Aura",
    "kind": "ability",
    "type": "Verbal",
@@ -3894,6 +4059,7 @@
   },
   {
    "id": "suppression-arrow",
+   "ability_id": 166,
    "name": "Suppression Arrow",
    "kind": "ability",
    "type": "Specialty Arrow",
@@ -3926,6 +4092,7 @@
   },
   {
    "id": "suppression-bolt",
+   "ability_id": 167,
    "name": "Suppression Bolt",
    "kind": "ability",
    "type": "Magic Ball",
@@ -3958,6 +4125,7 @@
   },
   {
    "id": "swift",
+   "ability_id": 168,
    "name": "Swift",
    "kind": "ability",
    "type": "Meta-Magic",
@@ -3984,6 +4152,7 @@
   },
   {
    "id": "teleport",
+   "ability_id": 169,
    "name": "Teleport",
    "kind": "ability",
    "type": "Verbal",
@@ -4007,6 +4176,7 @@
   },
   {
    "id": "terror",
+   "ability_id": 170,
    "name": "Terror",
    "kind": "ability",
    "type": "Verbal",
@@ -4030,6 +4200,7 @@
   },
   {
    "id": "throw",
+   "ability_id": 171,
    "name": "Throw",
    "kind": "ability",
    "type": "Verbal",
@@ -4053,6 +4224,7 @@
   },
   {
    "id": "toxic-blades",
+   "ability_id": 172,
    "name": "Toxic Blades",
    "kind": "ability",
    "type": "Enchantment",
@@ -4080,6 +4252,7 @@
   },
   {
    "id": "tracking",
+   "ability_id": 173,
    "name": "Tracking",
    "kind": "ability",
    "type": "Verbal",
@@ -4103,6 +4276,7 @@
   },
   {
    "id": "trickery",
+   "ability_id": 174,
    "name": "Trickery",
    "kind": "ability",
    "type": "Enchantment",
@@ -4122,6 +4296,7 @@
   },
   {
    "id": "troll-blood",
+   "ability_id": 175,
    "name": "Troll Blood",
    "kind": "ability",
    "type": "Enchantment",
@@ -4149,6 +4324,7 @@
   },
   {
    "id": "true-grit",
+   "ability_id": 176,
    "name": "True Grit",
    "kind": "ability",
    "type": "Verbal",
@@ -4170,6 +4346,7 @@
   },
   {
    "id": "undead-minion",
+   "ability_id": 177,
    "name": "Undead Minion",
    "kind": "ability",
    "type": "Enchantment",
@@ -4199,6 +4376,7 @@
   },
   {
    "id": "vampirism",
+   "ability_id": 178,
    "name": "Vampirism",
    "kind": "ability",
    "type": "Enchantment",
@@ -4229,6 +4407,7 @@
   },
   {
    "id": "void-touched",
+   "ability_id": 179,
    "name": "Void Touched",
    "kind": "ability",
    "type": "Enchantment",
@@ -4264,6 +4443,7 @@
   },
   {
    "id": "warder",
+   "ability_id": 180,
    "name": "Warder",
    "kind": "ability",
    "type": "Archetype",
@@ -4281,6 +4461,7 @@
   },
   {
    "id": "warlock",
+   "ability_id": 181,
    "name": "Warlock",
    "kind": "ability",
    "type": "Archetype",
@@ -4298,6 +4479,7 @@
   },
   {
    "id": "word-of-mending",
+   "ability_id": 182,
    "name": "Word of Mending",
    "kind": "ability",
    "type": "Verbal",
@@ -4319,6 +4501,7 @@
   },
   {
    "id": "wounding",
+   "ability_id": 183,
    "name": "Wounding",
    "kind": "ability",
    "type": "Verbal",

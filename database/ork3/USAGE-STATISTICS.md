@@ -10,8 +10,8 @@ accepted by the ORK team.** Reporting is optional for apps. There is no page or 
 * **Reading the API is not enough.** The ORK counts API calls (`ork_api_tally`), but looking a spell up says nothing about taking it. The generator has to send
   the finished list.
 * **An app gets something back:** a rules check, so its developer does not have to write one.
-* **One format** for every app: [`spell-list.schema.json`](../../data/schema/v1/spell-list.schema.json), with [examples](../../data/examples/). Picks can be
-  named by our row id or by ability name and level, so an app can keep its own ids.
+* **One format** for every app: [`spell-list.schema.json`](../../data/schema/v1/spell-list.schema.json), with [examples](../../data/examples/). Picks are
+  named by [Amtgard ID](../../data/README.md#amtgard-ids) and level. An app that does not have the IDs yet can send names; the ORK stores the ID.
 * **Nothing about the player is stored,** the same rule as `ork_api_tally`.
 * **Whole lists are stored, not totals.** Totals cannot answer "what do people take with it?" later.
 * **Only legal lists are stored,** which keeps out broken apps and most junk. `scripts/list_check.py` compares the ORK's check with
@@ -29,7 +29,7 @@ The format was compared with four public list builders in December 2026, by read
 | [Sappy Spellbook](https://github.com/Mythronn/mythronn.github.io) | title, level, Look The Part, two Experienced spells | position in the class's list |
 
 All of them have the class, Look The Part, a count for each spell and what Experienced is used on. Numbers and positions mean something only inside one app, and positions
-change when a spell is added. That is why the format uses names. Only Swiftgard records the rulebook version, which statistics need.
+change when a spell is added. That is why every ability now has one Amtgard ID for all apps. Only Swiftgard records the rulebook version, which statistics need.
 
 ## Making the percentages mean something
 
@@ -38,26 +38,30 @@ change when a spell is added. That is why the format uses names. Only Swiftgard 
 * **Start from the rulebook, not from the reports.** A spell nobody takes has no report rows, so it only shows up if the query starts from `ork_rop_class_ability`.
 * **Show the number of lists.** "0%" of 9 lists is not a reason to cut a spell.
 * **Look at each app separately too.** One popular generator's defaults or sample lists could decide the result.
-* **Compare within an edition.** Costs change between editions. The slug links the same spell across them.
+* **Compute percentages within an edition,** because costs and rules change. `ability_id` links the same ability across editions, so you can see whether
+  a rules change made more people take it.
 
 The core report, for one edition. It covers purchases, martial picks and Look The Part picks:
 
 ```sql
-SELECT c.name AS class, a.name AS ability, r.source, r.level, r.cost,
-       COUNT(l.list_report_id) AS lists_that_could, COUNT(p.row_slug) AS lists_with_it,
-       ROUND(100 * COUNT(p.row_slug) / NULLIF(COUNT(l.list_report_id), 0), 1) AS percent
+SELECT c.name AS class, a.ability_id, a.name AS ability, r.source, r.level, r.cost,
+       COUNT(l.list_report_id) AS lists_that_could, COUNT(p.ability_id) AS lists_with_it,
+       ROUND(100 * COUNT(p.ability_id) / NULLIF(COUNT(l.list_report_id), 0), 1) AS percent
 FROM ork_rop_edition e
 JOIN ork_rop_class c ON c.edition_id = e.edition_id
 JOIN ork_rop_class_ability r ON r.rop_class_id = c.rop_class_id
      AND (r.source = 'purchase' OR r.class_choice_id IS NOT NULL OR (r.source = 'look_the_part' AND c.ltp_choose IS NOT NULL))
-JOIN ork_rop_ability a ON a.ability_id = r.ability_id
+JOIN ork_rop_ability a ON a.rop_ability_id = r.rop_ability_id
 LEFT JOIN ork_rop_list_report l ON l.edition = e.version AND l.class_slug = c.slug AND l.level >= r.level
      AND (r.source <> 'look_the_part' OR l.look_the_part = 1)
-LEFT JOIN ork_rop_list_report_row p ON p.list_report_id = l.list_report_id AND p.row_slug = r.slug
+LEFT JOIN ork_rop_list_report_row p ON p.list_report_id = l.list_report_id AND p.ability_id = a.ability_id
+     AND p.level = IF(r.source = 'look_the_part', 0, r.level)
 WHERE e.version = '8.08'
-GROUP BY r.class_ability_id, c.name, a.name, r.source, r.level, r.cost
+GROUP BY r.class_ability_id, c.name, a.ability_id, a.name, r.source, r.level, r.cost
 ORDER BY percent, lists_that_could DESC;
 ```
+
+To compare editions, use `WHERE a.ability_id = 62` in place of the edition, and add `e.version` to `SELECT` and `GROUP BY`.
 
 An Archetype can forbid a spell. Those lists still count as lists that could have taken it.
 

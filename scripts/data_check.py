@@ -8,7 +8,7 @@
 5. Modifiers: every sentence of every Archetype and of Experienced is used, every quoted ability and frequency is in the sentence it
    cites, and gains, losses and purchase bans agree with the separately written records in metadata/source/records/.
 """
-import json, os, re, sys
+import hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_data as B
 from jsonschema import Draft202012Validator, FormatChecker
@@ -75,7 +75,39 @@ def check_modifiers(mods, ab, row_ids, archetypes):
             f"{slug}: cost changes differ from the record")
 
 
+# Numbers that apps have been told never change: a digest of "number first-slug" for those given in each released edition.
+# When an edition is released, add its line. A mismatch means an existing number was changed; do not fix it by editing the digest.
+ISSUED = {"8.08": "5357b30180806da10ca3490eed11172c683c54be9eb72790ec4f53b440ff8658"}
+
+
+def ability_ids():
+    """data/ability-ids.json: numbers run 1, 2, 3 ..., none was changed, and every edition in data/ agrees with it."""
+    folder = os.path.join(B.I.ROOT, "data")
+    reg = json.load(open(B.IDS))
+    schema = json.load(open(os.path.join(folder, "schema", "v1", "ability-ids.schema.json")))
+    Draft202012Validator.check_schema(schema)
+    for e in Draft202012Validator(schema).iter_errors(reg):
+        errs.append(f"ability-ids.json: {'/'.join(map(str, e.absolute_path))}: {e.message[:200]}")
+        return
+    entries = reg["abilities"]
+    err([e["ability_id"] for e in entries] != list(range(1, len(entries) + 1)), "ability-ids.json: the numbers must run 1, 2, 3 ... with none missing; retire an ability, never delete it")
+    slugs = [s for e in entries for s in [e["slug"], *e.get("former_slugs", [])]]
+    for s in {s for s in slugs if slugs.count(s) > 1}:
+        err(True, f"ability-ids.json: {s} is there twice")
+    for edition, digest in ISSUED.items():
+        text = "".join(f"{e['ability_id']} {e.get('former_slugs', [e['slug']])[0]}\n" for e in entries if e["added"] == edition)
+        err(hashlib.sha256(text.encode()).hexdigest() != digest, f"ability-ids.json: a number given in V{edition} was changed. Numbers are permanent")
+    number = lambda v: [int(n) for n in v.split(".")]
+    for edition in sorted(d for d in os.listdir(folder) if d[0].isdigit()):
+        got = {a["ability_id"]: a["id"] for a in json.load(open(os.path.join(folder, edition, "abilities.json")))["abilities"]}
+        want = {e["ability_id"]: {e["slug"], *e.get("former_slugs", [])} for e in entries
+                if number(e["added"]) <= number(edition) and (e["retired"] is None or number(e["retired"]) > number(edition))}
+        for n in sorted(got.keys() | want.keys()):
+            err(got.get(n) not in want.get(n, ()), f"ability {n} is {got.get(n)} in data/{edition} and {want.get(n)} in ability-ids.json")
+
+
 def main():
+    ability_ids()
     data = {}
     for n, want in B.build().items():
         path = os.path.join(B.OUT, n)
@@ -90,6 +122,9 @@ def main():
         return
     ab = {a["id"]: a for a in data["abilities.json"]["abilities"]}
     err(len(ab) != len(data["abilities.json"]["abilities"]), "duplicate ability ids")
+    names = {e["ability_id"]: e["name"] for e in json.load(open(B.IDS))["abilities"]}
+    for a in ab.values():
+        err(names.get(a["ability_id"]) != a["name"], f"{a['id']}: ability-ids.json calls it {names.get(a['ability_id'])}")
     seen, rows_checked, used = set(), 0, set()
     archetypes = {}
     for c in data["classes.json"]["classes"]:

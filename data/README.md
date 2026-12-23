@@ -5,6 +5,7 @@ builder needs: who gets what, at what level, at what cost and how often, and wha
 
 | Path | What it is |
 | --- | --- |
+| [`ability-ids.json`](ability-ids.json) | The permanent Amtgard ID of every ability, spell, Trait and Archetype, for all editions |
 | [`8.08/classes.json`](8.08/classes.json) | The 12 playable classes: equipment, garb, Look The Part, abilities by level, choices, spell lists, magic point rules, credits per level |
 | [`8.08/abilities.json`](8.08/abilities.json) | All 183 abilities: type, School, range, incantation, materials and rule text |
 | [`8.08/modifiers.json`](8.08/modifiers.json) | What each of the 28 Archetypes, and Experienced, changes: abilities, frequencies, costs, purchase bans and equipment |
@@ -14,9 +15,22 @@ builder needs: who gets what, at what level, at what cost and how often, and wha
 > **Permission:** the rules and this data belong to Amtgard International. Publishing them here does not license them for use in other
 > projects. See [`LICENSE`](../LICENSE).
 
+## Amtgard IDs
+
+**Every ability has one permanent number, `ability_id`. Use it as the key in your app, your saved lists and anything you exchange.** Fireball is 62.
+
+* **It never changes and is never used for anything else,** also when an ability is renamed, moved to another level, reworded or dropped.
+* **The number says which ability; the edition says which rules.** If Fireball works differently in V9, it is still 62: `8.08/abilities.json` keeps the
+  V8.08 rules and the V9 folder has the new ones. Save the edition with every list.
+* To name one line of a class, use the class, the level (or `ltp`) and the `ability_id`. Martial classes can have an ability at two levels.
+* The text ids (`fireball`, `wizard/4/fireball`) are for reading. They follow the name, so they can change in a new edition.
+* The numbers mean nothing by themselves. The first 183 are in alphabetical order; new abilities get the next free number.
+
+**The numbers are proposed.** They become official when Amtgard International adopts them. Until then they are kept to the same rule.
+
 ## How it fits together
 
-* `ability` on a class row is the `id` of an entry in `abilities.json`.
+* `ability_id` on a class row or change is the ability's Amtgard ID; `ability` is the `id` of the same entry in `abilities.json`.
 * **Martial classes** have `grants`, one row per printed line. Scout has `scout/2/heal` and `scout/5/heal`: both apply, so a 5th level
   Scout has two uses. A row with a `choice` is only gained if picked; `choices` says how many to take.
 * **Magic Users** have `purchases` with a `cost` and `max`. `max: null` means no limit.
@@ -74,13 +88,27 @@ prints the final list.
 ## Versions
 
 The folder is the rulebook edition. `schema_version` is the shape of the data: a new field raises the minor number, a removed or changed
-field raises the major number and gets a new `schema/v2/` folder. Row and ability ids are stable within an edition.
+field raises the major number and gets a new `schema/v2/` folder. `ability_id` is the same in every
+edition; the text ids are stable within one.
+
+For a new edition, in [`ability-ids.json`](ability-ids.json):
+
+| What happened to the ability | What to do |
+| --- | --- |
+| Its rules, level or cost changed | Nothing. The new edition's files hold the new rules |
+| It was renamed | Change `slug` and `name`, and add the old slug to `former_slugs` |
+| It is new | Add it at the end with the next number and `added` |
+| It was dropped | Set `retired` to the edition. Never delete it. If it returns, clear `retired` |
+| It was replaced by something that is really another ability | Retire the old one and add the new one |
+
+Whether a changed ability is still the same one is for the rules team to decide. The build stops if an ability has no number, and `data_check.py` fails if
+a number was changed, reused or removed. Keep the older edition's folder.
 
 ## Rebuilding
 
 ```bash
 python3 scripts/build_data.py       # rebuild from rules/ and metadata/source/
-python3 scripts/data_check.py       # schemas, references, every class row and modifier compared with the rule text (pip install jsonschema)
+python3 scripts/data_check.py       # Amtgard IDs, schemas, references, every class row and modifier compared with the rule text (pip install jsonschema)
 python3 scripts/character_test.py   # characters worked out by hand, including the book's own examples
 python3 scripts/build_sql.py        # the same data as database tables, see ../database/ork3/
 python3 scripts/check_all.py        # every check in the repository; GitHub runs it on each push

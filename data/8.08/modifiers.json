@@ -1,6 +1,6 @@
 {
  "$schema": "../schema/v1/modifiers.schema.json",
- "schema_version": "1.1.0",
+ "schema_version": "1.2.0",
  "edition": {
   "id": "8.08",
   "name": "V8.08 \"Spongy\"",
@@ -13,6 +13,7 @@
  "modifiers": [
   {
    "ability": "apex",
+   "ability_id": 9,
    "classes": [
     "scout"
    ],
@@ -39,6 +40,7 @@
      "text": "Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).",
      "grant": {
       "ability": "mend",
+      "ability_id": 105,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -56,6 +58,7 @@
      "text": "Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).",
      "grant": {
       "ability": "sleight-of-mind",
+      "ability_id": 146,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -74,6 +77,7 @@
   },
   {
    "ability": "artificer",
+   "ability_id": 10,
    "classes": [
     "archer"
    ],
@@ -114,6 +118,7 @@
      "text": "Gain Greater Mend 2/Refresh Charge x10 (ex).",
      "grant": {
       "ability": "greater-mend",
+      "ability_id": 73,
       "category": "extraordinary",
       "frequency": {
        "text": "2/Refresh Charge x10",
@@ -153,6 +158,7 @@
      "text": "- Pinning Arrow 3 Arrows / Unlimited (ex)",
      "grant": {
       "ability": "pinning-arrow",
+      "ability_id": 115,
       "category": "extraordinary",
       "frequency": {
        "text": "3 Arrows / Unlimited",
@@ -173,6 +179,7 @@
      "text": "- Phase Arrow 2 Arrows / Unlimited (ex)",
      "grant": {
       "ability": "phase-arrow",
+      "ability_id": 112,
       "category": "extraordinary",
       "frequency": {
        "text": "2 Arrows / Unlimited",
@@ -193,6 +200,7 @@
      "text": "- Suppression Arrow 2 Arrows / Unlimited (ex)",
      "grant": {
       "ability": "suppression-arrow",
+      "ability_id": 166,
       "category": "extraordinary",
       "frequency": {
        "text": "2 Arrows / Unlimited",
@@ -213,6 +221,7 @@
      "text": "Look the Part becomes a fourth Pinning Arrow.",
      "grant": {
       "ability": "pinning-arrow",
+      "ability_id": 115,
       "category": "extraordinary",
       "frequency": {
        "text": "1 Arrow / Unlimited",
@@ -237,6 +246,7 @@
   },
   {
    "ability": "avatar-of-nature",
+   "ability_id": 14,
    "classes": [
     "druid"
    ],
@@ -279,6 +289,7 @@
   },
   {
    "ability": "battlemage",
+   "ability_id": 19,
    "classes": [
     "wizard"
    ],
@@ -338,6 +349,7 @@
   },
   {
    "ability": "berserker",
+   "ability_id": 22,
    "classes": [
     "barbarian"
    ],
@@ -360,6 +372,7 @@
      "text": "Gain Momentum Unlimited (ex) (Ambulant).",
      "grant": {
       "ability": "momentum",
+      "ability_id": 107,
       "category": "extraordinary",
       "frequency": {
        "text": "Unlimited",
@@ -385,6 +398,7 @@
   },
   {
    "ability": "combat-caster",
+   "ability_id": 32,
    "classes": [
     "bard"
    ],
@@ -397,6 +411,7 @@
   },
   {
    "ability": "corruptor",
+   "ability_id": 36,
    "classes": [
     "anti-paladin"
    ],
@@ -419,6 +434,7 @@
      "text": "Gain Void Touched (Self) 2/Refresh (m).",
      "grant": {
       "ability": "void-touched",
+      "ability_id": 179,
       "category": "magical",
       "frequency": {
        "text": "2/Refresh",
@@ -468,6 +484,7 @@
   },
   {
    "ability": "dervish",
+   "ability_id": 38,
    "classes": [
     "bard"
    ],
@@ -524,6 +541,7 @@
   },
   {
    "ability": "evoker",
+   "ability_id": 57,
    "classes": [
     "wizard"
    ],
@@ -585,6 +603,7 @@
   },
   {
    "ability": "experienced",
+   "ability_id": 59,
    "classes": [
     "bard",
     "druid",
@@ -704,6 +723,7 @@
   },
   {
    "ability": "guardian",
+   "ability_id": 76,
    "classes": [
     "paladin"
    ],
@@ -728,6 +748,7 @@
      "text": "Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).",
      "grant": {
       "ability": "imbue",
+      "ability_id": 86,
       "category": "magical",
       "frequency": {
        "text": "1/Life",
@@ -745,6 +766,7 @@
      "text": "Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).",
      "grant": {
       "ability": "martyr",
+      "ability_id": 102,
       "category": "extraordinary",
       "frequency": {
        "text": "2/Life Charge x3",
@@ -765,6 +787,7 @@
   },
   {
    "ability": "hunter",
+   "ability_id": 83,
    "classes": [
     "scout"
    ],
@@ -849,6 +872,7 @@
   },
   {
    "ability": "infernal",
+   "ability_id": 91,
    "classes": [
     "anti-paladin"
    ],
@@ -871,6 +895,7 @@
      "text": "Gain Fireball 2 Balls / Unlimited (m).",
      "grant": {
       "ability": "fireball",
+      "ability_id": 62,
       "category": "magical",
       "frequency": {
        "text": "2 Balls / Unlimited",
@@ -921,6 +946,7 @@
   },
   {
    "ability": "inquisitor",
+   "ability_id": 93,
    "classes": [
     "paladin"
    ],
@@ -943,6 +969,7 @@
      "text": "Gain Sacred Blades (Self) 1/Life (ex)",
      "grant": {
       "ability": "sacred-blades",
+      "ability_id": 136,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -961,6 +988,7 @@
   },
   {
    "ability": "juggernaut",
+   "ability_id": 96,
    "classes": [
     "warrior"
    ],
@@ -985,6 +1013,7 @@
      "text": "Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift).",
      "grant": {
       "ability": "harden-armor",
+      "ability_id": 78,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -1002,6 +1031,7 @@
      "text": "Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift).",
      "grant": {
       "ability": "phoenix-tears",
+      "ability_id": 114,
       "category": "extraordinary",
       "frequency": {
        "text": "3/Refresh",
@@ -1021,6 +1051,7 @@
      "text": "Replace Harden with Greater Harden (Self) (ex) at the same frequency.",
      "with": {
       "ability": "greater-harden",
+      "ability_id": 71,
       "range": "Self",
       "category": "extraordinary"
      },
@@ -1039,6 +1070,7 @@
   },
   {
    "ability": "legend",
+   "ability_id": 97,
    "classes": [
     "bard"
    ],
@@ -1078,6 +1110,7 @@
   },
   {
    "ability": "marauder",
+   "ability_id": 101,
    "classes": [
     "warrior"
    ],
@@ -1088,6 +1121,7 @@
      "text": "Gain Momentum Unlimited (ex) (Ambulant).",
      "grant": {
       "ability": "momentum",
+      "ability_id": 107,
       "category": "extraordinary",
       "frequency": {
        "text": "Unlimited",
@@ -1155,6 +1189,7 @@
   },
   {
    "ability": "medium",
+   "ability_id": 104,
    "classes": [
     "monk"
    ],
@@ -1165,6 +1200,7 @@
      "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
      "grant": {
       "ability": "blessing-against-wounds",
+      "ability_id": 25,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -1182,6 +1218,7 @@
      "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
      "grant": {
       "ability": "sever-spirit",
+      "ability_id": 139,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life Charge x3",
@@ -1199,6 +1236,7 @@
      "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
      "grant": {
       "ability": "swift",
+      "ability_id": 168,
       "category": "extraordinary",
       "frequency": {
        "text": "2/Life",
@@ -1243,6 +1281,7 @@
   },
   {
    "ability": "mystic",
+   "ability_id": 108,
    "classes": [
     "monk"
    ],
@@ -1265,6 +1304,7 @@
      "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
      "grant": {
       "ability": "force-bolt",
+      "ability_id": 65,
       "category": "magical",
       "frequency": {
        "text": "3 Balls / Unlimited",
@@ -1285,6 +1325,7 @@
      "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
      "grant": {
       "ability": "phase-bolt",
+      "ability_id": 113,
       "category": "magical",
       "frequency": {
        "text": "1 Ball / Unlimited",
@@ -1305,6 +1346,7 @@
      "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
      "grant": {
       "ability": "suppression-bolt",
+      "ability_id": 167,
       "category": "magical",
       "frequency": {
        "text": "2 Balls / Unlimited",
@@ -1333,6 +1375,7 @@
   },
   {
    "ability": "necromancer",
+   "ability_id": 110,
    "classes": [
     "healer"
    ],
@@ -1387,6 +1430,7 @@
   },
   {
    "ability": "priest",
+   "ability_id": 120,
    "classes": [
     "healer"
    ],
@@ -1440,6 +1484,7 @@
   },
   {
    "ability": "raider",
+   "ability_id": 126,
    "classes": [
     "barbarian"
    ],
@@ -1464,6 +1509,7 @@
      "text": "Gain Bear Strength (Self) 1/Life (ex).",
      "grant": {
       "ability": "bear-strength",
+      "ability_id": 20,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -1481,6 +1527,7 @@
      "text": "Look the Part becomes an additional use of Brutal Strike.",
      "grant": {
       "ability": "brutal-strike",
+      "ability_id": 29,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life Charge x3",
@@ -1501,6 +1548,7 @@
   },
   {
    "ability": "ranger",
+   "ability_id": 128,
    "classes": [
     "druid"
    ],
@@ -1571,6 +1619,7 @@
   },
   {
    "ability": "rogue",
+   "ability_id": 135,
    "classes": [
     "assassin"
    ],
@@ -1592,6 +1641,7 @@
   },
   {
    "ability": "sniper",
+   "ability_id": 148,
    "classes": [
     "archer"
    ],
@@ -1639,6 +1689,7 @@
      "text": "Gain Momentum Unlimited (ex) (Ambulant).",
      "grant": {
       "ability": "momentum",
+      "ability_id": 107,
       "category": "extraordinary",
       "frequency": {
        "text": "Unlimited",
@@ -1658,6 +1709,7 @@
      "text": "Look the Part becomes Mend 1/Life (ex).",
      "grant": {
       "ability": "mend",
+      "ability_id": 105,
       "category": "extraordinary",
       "frequency": {
        "text": "1/Life",
@@ -1681,6 +1733,7 @@
   },
   {
    "ability": "spy",
+   "ability_id": 158,
    "classes": [
     "assassin"
    ],
@@ -1715,6 +1768,7 @@
   },
   {
    "ability": "summoner",
+   "ability_id": 164,
    "classes": [
     "druid"
    ],
@@ -1793,6 +1847,7 @@
   },
   {
    "ability": "warder",
+   "ability_id": 180,
    "classes": [
     "healer"
    ],
@@ -1851,6 +1906,7 @@
   },
   {
    "ability": "warlock",
+   "ability_id": 181,
    "classes": [
     "wizard"
    ],

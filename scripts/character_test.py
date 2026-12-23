@@ -139,10 +139,16 @@ for f in sorted(os.listdir(folder)):
     build, problems = X.from_list(D, lst)
     check(f"{f} satisfies the schema", [e.message for e in schema.iter_errors(lst)], [])
     check(f"{f} is legal", problems + X.resolve(D, build)["problems"], [])
-    by_name = [dict({k: v for k, v in p.items() if k != "Row"}, Ability=p["Row"].split("/")[2], Level=int(p["Row"].split("/")[1]))
-               if "Row" in p else p for p in lst["Picks"]]
-    check(f"{f} by name", X.from_list(D, dict(lst, Picks=by_name)), (build, []))
-for bad in ({"Level": 7}, {"Edition": 8.08}, {"Picks": [{}]}, {"Picks": [{"Row": "Fireball"}]}, {"LookThePart": "yes"}):
+    ids = {a["id"]: a["ability_id"] for a in D["abilities"]["abilities"]}
+    for way in ("AbilityId", "Row", "Ability"):
+        picks = []
+        for row, n in build["take"].items():
+            _, level, slug = row.split("/")
+            level = level if level == "ltp" else int(level)
+            name = {"AbilityId": {"AbilityId": ids[slug], "Level": level, "Ability": "our own name for it"}, "Row": {"Row": row}, "Ability": {"Ability": slug, "Level": level}}[way]
+            picks.append(dict(name, Count=n, Experienced=build["experienced"].count(row)))
+        check(f"{f} by {way}", X.from_list(D, dict(lst, Picks=picks)), (build, []))
+for bad in ({"Level": 7}, {"Edition": 8.08}, {"Picks": [{}]}, {"Picks": [{"Row": "Fireball"}]}, {"Picks": [{"AbilityId": "62"}]}, {"LookThePart": "yes"}):
     check(f"schema refuses {bad}", schema.is_valid(dict(lst, **bad)), False)
 check("a name that is there twice needs a Level", len(X.from_list(D, dict(lst, Picks=[{"Ability": "Poison Arrow"}]))[1]), 1)
 

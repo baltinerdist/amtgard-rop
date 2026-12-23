@@ -52,8 +52,13 @@
   "$defs": {
     "pick": {
       "type": "object",
-      "description": "One line of the class. Name it by Row, or by Ability and Level.",
+      "description": "One line of the class. Name it by AbilityId, the ability's Amtgard ID, with Level. An app that does not have the IDs yet can send Row, or Ability with Level.",
       "anyOf": [
+        {
+          "required": [
+            "AbilityId"
+          ]
+        },
         {
           "required": [
             "Row"
@@ -66,15 +71,20 @@
         }
       ],
       "properties": {
+        "AbilityId": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The Amtgard ID of the ability, from ability-ids.json. The same in every edition."
+        },
         "Row": {
           "type": "string",
           "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$",
-          "description": "The id of the class line, such as wizard/4/fireball. Wins over Ability and Level."
+          "description": "The class line as text, such as wizard/4/fireball. Used if there is no AbilityId."
         },
         "Ability": {
           "type": "string",
           "minLength": 1,
-          "description": "Slug or name of the ability."
+          "description": "Name or slug of the ability. Used if there is no AbilityId and no Row."
         },
         "Level": {
           "enum": [
@@ -86,7 +96,7 @@
             6,
             "ltp"
           ],
-          "description": "The level the line is printed at, or ltp for Look The Part. Needed with Ability when the class has it more than once."
+          "description": "The level the line is printed at, or ltp for Look The Part. Needed when the class has the ability more than once."
         },
         "Count": {
           "type": "integer",

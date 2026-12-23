@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amtgard-rop:schema:v1:ability-ids",
+  "title": "Amtgard ability IDs",
+  "description": "The registry of permanent ability numbers, for every rulebook edition.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "about",
+    "abilities"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "about": {
+      "type": "string"
+    },
+    "abilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ability_id",
+          "slug",
+          "name",
+          "added",
+          "retired"
+        ],
+        "properties": {
+          "ability_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "description": "The permanent number."
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "The current slug, the id in abilities.json. May change if the ability is renamed."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The current name."
+          },
+          "added": {
+            "type": "string",
+            "pattern": "^\\d+(\\.\\d+)+$",
+            "description": "The edition the number was given in."
+          },
+          "retired": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+(\\.\\d+)+$",
+            "description": "The first edition without the ability, or null."
+          },
+          "former_slugs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "minItems": 1,
+            "description": "Earlier slugs, oldest first, if it was renamed."
+          }
+        }
+      }
+    }
+  }
+}

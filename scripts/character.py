@@ -56,7 +56,7 @@ def change_row(row, ch):
 
 
 def from_list(data, lst):
-    """(build, problems) for a list in the standard format. A pick is named by Row, or by Ability and Level."""
+    """(build, problems) for a list in the standard format. A pick is named by AbilityId, Row or Ability, the first it has; Level picks between lines."""
     cls = next(c for c in data["classes"]["classes"] if lst["Class"].lower() in (c["id"], c["name"].lower()))
     names = {a["id"]: a["name"].lower() for a in data["abilities"]["abilities"]}
     look = cls["look_the_part"]
@@ -64,13 +64,14 @@ def from_list(data, lst):
     always = {r["id"] for r in cls["grants"] if r["choice"] is None} | ({r["id"] for r in look["grants"]} if not look["choose"] else set())
     take, experienced, problems = {}, [], []
     for p in lst["Picks"]:
-        row = p.get("Row")
+        row = None if p.get("AbilityId") else p.get("Row")
         if not row:
-            found = [r["id"] for r in rows if p["Ability"].lower() in (r["ability"], names[r["ability"]])
+            name = p.get("AbilityId") or p["Ability"]
+            found = [r["id"] for r in rows if (r["ability_id"] == name if p.get("AbilityId") else name.lower() in (r["ability"], names[r["ability"]]))
                      and p.get("Level") in (None, "ltp" if r in look["grants"] else r["level"])]
             found = [i for i in found if i not in always] or found
             if len(found) != 1:
-                problems.append(f"{p['Ability']}: " + ("on the list more than once, Level is needed" if found else f"not on the {cls['name']} list"))
+                problems.append(f"{name}: " + ("on the list more than once, Level is needed" if found else f"not on the {cls['name']} list"))
                 continue
             row = found[0]
         take[row] = take.get(row, 0) + p.get("Count", 1)
