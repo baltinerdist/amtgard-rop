@@ -157,7 +157,8 @@ def readme():
     o.append("- [`viewer/ability-chords.html`](viewer/ability-chords.html) \u2014 chord diagram of the same data (blue = shared, green = works, red = blocked).\n")
     o.append("## Developer data set\n")
     o.append("- [`data/`](data/README.md) \u2014 class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase "
-             "limits, frequencies, choices and equipment, for spell list and class builders. Built by `scripts/build_data.py`, checked by `scripts/data_check.py`.\n")
+             "limits, frequencies, choices, equipment and what each Archetype changes, for spell list and class builders. Built by `scripts/build_data.py`, "
+             "checked by `scripts/data_check.py`; `scripts/character.py` checks a character's list with it.\n")
     o.append("## Ability metadata\n")
     o.append("- [`metadata/`](metadata/README.md) \u2014 a structured description of every ability, spell, trait, archetype, Meta-Magic and "
              "Equipment trait: each effect with who it lands on, for how long and under what conditions, requirements, limits, how it ends, "

@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Build data/<edition>/classes.json and abilities.json: the developer data set described by data/schema/v1/.
+"""Build data/<edition>/classes.json, abilities.json and modifiers.json: the developer data set described by data/schema/v1/.
 
   build_data.py            write the files
   build_data.py --check    fail if the committed files differ from what the sources produce
 
-Deterministic: everything comes from rules/ and metadata/source/records/. Check the result with scripts/data_check.py.
+Deterministic: everything comes from rules/ and metadata/source/. Check the result with scripts/data_check.py.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import class_data as C, interop_data as I, meta_source as MS, rop_version as RV
+import class_data as C, interop_data as I, meta_source as MS, modifier_data as MD, rop_version as RV
 
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "1.1.0"
 EDITION = RV.VERSION.lstrip("V")
 OUT = os.path.join(I.ROOT, "data", EDITION)
 
@@ -20,12 +20,11 @@ def nil(s):
 
 
 def frequency(f):
-    """null for always-on rows. 'N Balls / Unlimited' limits how many balls are carried, not how often the ability is used."""
+    """null for always-on rows. 'N Balls / Unlimited' limits how many balls are carried, not how often the ability is used;
+    '1 Arrow / Life' (Sniper) limits both."""
     if f["per"] is None:
         return None
     carry = dict(count=f["uses"], unit=f["unit"][:-1]) if f["unit"] else None
-    if carry and f["per"] != "unlimited":
-        raise ValueError(f"no rule for the uses of {f['raw']!r}")
     return dict(text=f["raw"], per=f["per"], uses=None if f["per"] == "unlimited" else f["uses"], charge=f["charge"], carry=carry)
 
 
@@ -60,6 +59,11 @@ def magic_points():
     text = texts.pop()
     m = re.match(r"Magic Users may purchase (\w+) magic points from each level\. Unused points from higher levels can be rolled down to lower levels\.", text)
     return dict(points_per_level=C.NUM[m.group(1)], unused_points_roll_down=True, text=text)
+
+
+def chargeable_rule():
+    t = open(os.path.join(I.CL, "_overview.md")).read()
+    return re.search(r"When an ability is made chargeable .*?Look the Part\.", t).group(0)
 
 
 def class_levels():
@@ -105,9 +109,14 @@ def build():
                          "copyright": "Copyright Amtgard International. All rights reserved. See LICENSE."}
     conflicts = [dict(**{"class": names[x["cls"]]}, ability=x["ability"], class_page_levels=x["class_page_levels"],
                       ability_header_level=x["ability_header_level"], used="class_page") for x in C.header_conflicts(classes, ab, granted)]
+    class_records = [class_record(c) for c in classes]
+    ability_records = [ability_record(e, records, granted, names, table_school) for _, e in sorted(entries.items())]
+    sentences = {k: {x["id"]: I.clean(x["text"]) for x in e["sentences"]} for k, e in entries.items()}
     return {"classes.json": dict(head("classes"), magic_points=magic_points(), class_levels=class_levels(),
-                                 classes=[class_record(c) for c in classes], source_conflicts=conflicts),
-            "abilities.json": dict(head("abilities"), abilities=[ability_record(e, records, granted, names, table_school) for _, e in sorted(entries.items())])}
+                                 classes=class_records, source_conflicts=conflicts),
+            "abilities.json": dict(head("abilities"), abilities=ability_records),
+            "modifiers.json": dict(head("modifiers"), chargeable_spreads=dict(text=chargeable_rule()),
+                                   modifiers=MD.build(class_records, ability_records, sentences, frequency))}
 
 
 def dumps(d):
@@ -127,4 +136,5 @@ if __name__ == "__main__":
             open(os.path.join(OUT, n), "w").write(dumps(d))
         c = files["classes.json"]["classes"]
         print(f"wrote data/{EDITION}: {len(c)} classes, {sum(len(x['grants']) for x in c)} grants, {sum(len(x['look_the_part']['grants']) for x in c)} "
-              f"Look The Part grants, {sum(len(x['purchases']) for x in c)} purchases, {len(files['abilities.json']['abilities'])} abilities")
+              f"Look The Part grants, {sum(len(x['purchases']) for x in c)} purchases, {len(files['abilities.json']['abilities'])} abilities, "
+              f"{len(files['modifiers.json']['modifiers'])} modifiers")

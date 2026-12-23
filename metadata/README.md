@@ -89,4 +89,4 @@ See [`PLAN.md`](PLAN.md). In short:
 When the rulebook changes, rerun `scripts/gen_abilities.py --write`, then `scripts/meta_check.py`. Every sentence whose wording changed, and every sentence
 added or removed, is reported as an error on its record (the check compares against `source/sentences.json`). Fix those records, run
 `scripts/meta_check.py --snapshot`, then `scripts/meta_build.py`, `scripts/meta_acceptance.py` (fails if any tested answer changed),
-`scripts/build_meta_explorer.py`, `scripts/build_data.py` and `scripts/data_check.py` (the [developer data set](../data/README.md)).
+`scripts/build_meta_explorer.py`, `scripts/build_data.py`, `scripts/data_check.py` and `scripts/character_test.py` (the [developer data set](../data/README.md)).

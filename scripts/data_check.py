@@ -5,6 +5,8 @@
 2. The schemas are valid and the files satisfy them.
 3. Every id is unique and every reference resolves.
 4. Round trip: every row, written back out in the book's notation, is found in its class page, and the class page has no other rows.
+5. Modifiers: every sentence of every Archetype and of Experienced is used, every quoted ability and frequency is in the sentence it
+   cites, and gains, losses and purchase bans agree with the separately written records in metadata/source/records/.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +33,46 @@ def printed(r, name):
     f = " " + r["frequency"]["text"] if r["frequency"] else ""
     tail = f"{f} ({TAG[r['category']]})" + "".join(f" ({m})" for m in r["meta_magic"])
     return {norm(name + tail), norm(f"{name} ({r['range']}){tail}")}
+
+
+def check_modifiers(mods, ab, row_ids, archetypes):
+    src = json.load(open(B.MD.SRC))
+    entries = B.MS.load()
+    names = {a["name"]: i for i, a in ab.items()}
+    want = {a for s in archetypes.values() for a in s} | {"experienced"}
+    err({m["ability"] for m in mods} != want, f"modifiers do not cover exactly the Archetypes and Experienced: {want ^ {m['ability'] for m in mods}}")
+    for m in mods:
+        slug, s = m["ability"], src[m["ability"]]
+        text = {x["id"]: x["text"] for x in entries[slug]["sentences"]}
+        cited = {i for ch in s["changes"] for i in ch["from"]} | set(s.get("play_rules", []))
+        err(cited != set(text), f"{slug}: sentences not used, or unknown: {sorted(cited ^ set(text))}")
+        for ch in s["changes"]:
+            quote = " ".join(text[i] for i in ch["from"]).lower()
+            if ch["op"] != "look_the_part":                      # Look The Part changes are not always printed with a frequency
+                err(ch.get("printed", "").lower() not in quote, f"{slug}: {ch.get('printed')!r} is not in {quote!r}")
+            for w, n in (("charge", "x{}"), ("armor_max_points", "{}pts")):
+                if ch.get(w):
+                    err(n.format(ch[w]) not in quote, f"{slug}: {w} {ch[w]} is not in {quote!r}")
+        for ch in m["changes"]:
+            for i in ch.get("rows", []):
+                err(i not in row_ids or i.split("/")[0] not in m["classes"], f"{slug}: bad row {i}")
+        rec = json.load(open(os.path.join(B.I.ROOT, "metadata", "source", "records", slug + ".json")))
+        fx = lambda kind, key: sorted(names[e["params"][key]] for e in rec["effects"] if e["kind"] == kind and e["params"].get(key) in names)
+        gains = sorted(c["grant"]["ability"] for c in m["changes"] if c["op"] == "gain")
+        err(gains != fx("ability.grant", "ability"), f"{slug}: gains {gains} differ from the record")
+        for e in rec["effects"]:
+            g = next((c["grant"] for c in m["changes"] if c["op"] == "gain" and c["grant"]["ability"] == names.get(e["params"].get("ability"))), None)
+            if e["kind"] == "ability.grant" and g:               # a missing gain is already reported above
+                want = (f"{g['frequency']['text']} ({TAG[g['category']]})", g["meta_magic"])
+                p = e["params"]
+                err(want[0] not in p["frequency"] or want[1] != ([p["meta"].lower()] if "meta" in p else []), f"{slug}: {g} differs from the record {p}")
+        lost = {i.split("/")[2] for c in m["changes"] if c["op"] == "lose" for i in c["rows"]}
+        if slug != "artificer":                                  # its loss is worded 'rather than the normal amount'
+            err(lost != set(fx("ability.remove", "ability")) - {"swift"}, f"{slug}: losses {sorted(lost)} differ from the record")
+        bans = sum(c["op"] == "forbid_purchase" for c in m["changes"])
+        err(bans != sum(e["kind"] == "economy.purchase-restrict" for e in rec["effects"]), f"{slug}: purchase bans differ from the record")
+        err(sum(c.get("field") == "cost" or "cost" in c.get("values", {}) for c in m["changes"]) != sum(e["kind"] == "economy.cost" for e in rec["effects"]),
+            f"{slug}: cost changes differ from the record")
 
 
 def main():
@@ -104,6 +146,7 @@ def main():
         for g in a["granted_by_archetypes"]:
             err(g["archetype"] not in archetypes.get(g["class"], ()), f"{a['id']}: {g['class']} has no archetype {g['archetype']}")
             used.add(a["id"])
+    check_modifiers(data["modifiers.json"]["modifiers"], ab, seen, archetypes)
     for x in data["classes.json"]["source_conflicts"]:
         err(x["ability"] not in ab, f"conflict names unknown ability {x['ability']}")
     print(f"{rows_checked} class rows round-tripped, {len(ab)} abilities; not on any class list: {sorted(set(ab) - used) or 'none'}")

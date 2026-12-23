@@ -1,0 +1,129 @@
+{
+ "apex": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["evolution", "hold-person", "pinning-arrow"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Mend 1/Life (ex)"},
+  {"op": "gain", "from": ["E1"], "printed": "Sleight of Mind (Self) 1/Life (ex)"}]},
+ "artificer": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"types": ["Specialty Arrow"]}},
+  {"op": "equipment", "from": ["E1"], "shield_max_size": "small"},
+  {"op": "gain", "from": ["E2"], "printed": "Greater Mend 2/Refresh Charge x10 (ex)"},
+  {"op": "set", "from": ["E3"], "select": {"abilities": ["mend"]}, "printed": "2/Life Charge x3 (ex)"},
+  {"op": "gain", "from": ["L2"], "printed": "Pinning Arrow 3 Arrows / Unlimited (ex)"},
+  {"op": "gain", "from": ["L3"], "printed": "Phase Arrow 2 Arrows / Unlimited (ex)"},
+  {"op": "gain", "from": ["L4"], "printed": "Suppression Arrow 2 Arrows / Unlimited (ex)"},
+  {"op": "look_the_part", "from": ["L5"], "printed": "Pinning Arrow 1 Arrow / Unlimited (ex)"}],
+  "play_rules": ["E4", "N1"]},
+ "avatar-of-nature": {"changes": [
+  {"op": "set", "from": ["E1", "E2"], "select": {"types": ["Enchantment"], "max_level": 4, "except": ["golem"]}, "range": "Self"}]},
+ "battlemage": {"changes": [
+  {"op": "set", "from": ["E1"], "select": {"abilities": ["ambulant"]}, "printed": "Unlimited"},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"types": ["Enchantment", "Magic Ball"]}}],
+  "unclear": ["The text does not say whether Ambulant must still be purchased. It is applied to a purchased Ambulant, as Evoker's note requires for Elemental Barrage."]},
+ "berserker": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["blood-and-thunder"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Momentum Unlimited (ex) (Ambulant)"},
+  {"op": "equipment", "from": ["L1"], "armor_max_points": 0}]},
+ "combat-caster": {"changes": [], "play_rules": ["E1"]},
+ "corruptor": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["flame-blade"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Void Touched (Self) 2/Refresh (m)"},
+  {"op": "set", "from": ["E2"], "select": {"abilities": ["terror"]}, "printed": "1/Life Charge x10 (m)"},
+  {"op": "equipment", "from": ["L1"], "forbid_weapons": ["great", "javelin"]}]},
+ "dervish": {"changes": [
+  {"op": "multiply", "from": ["E1"], "select": {"equipment": true}, "field": "cost", "by": 2},
+  {"op": "multiply", "from": ["E2", "E3"], "select": {"types": ["Verbal"]}, "field": "uses", "by": 2}]},
+ "evoker": {"changes": [
+  {"op": "set", "from": ["E1", "N1"], "select": {"abilities": ["elemental-barrage"]}, "charge": 10},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"types": ["Verbal"], "ranges": ["20'", "50'"]}}]},
+ "experienced": {"changes": [
+  {"op": "set", "from": ["E1", "L1"], "select": {"types": ["Verbal"], "max_level": 4, "per": ["life"]}, "charge": 5, "option_group": "frequency", "pick_rows": 1},
+  {"op": "set", "from": ["E1", "L1"], "select": {"types": ["Verbal"], "max_level": 4, "per": ["refresh"]}, "charge": 10, "option_group": "frequency", "pick_rows": 1}],
+  "play_rules": ["E2"],
+  "unclear": ["The text does not say what happens to a Verbal that already has a Charge value. The new value replaces the old one.",
+   "The text says 'a single Verbal purchased'. When the same Verbal is bought more than once, it is applied to one of the copies.",
+   "With Necromancer, a per-life Death Verbal would become both Charge x5 and Charge x3. Experienced is applied first, so the result is x3."]},
+ "guardian": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["protection-from-evil", "protection-from-magic"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Imbue (Touch) 1/Life (m)"},
+  {"op": "gain", "from": ["E1"], "printed": "Martyr (Other) 2/Life Charge x3 (ex)"}],
+  "play_rules": ["L2"]},
+ "hunter": {"changes": [
+  {"op": "lose", "from": ["L2"], "select": {"abilities": ["evolution", "release"]}},
+  {"op": "equipment", "from": ["E1", "L1"], "allow_weapons": ["great", "javelin"], "shield_max_size": null},
+  {"op": "set", "from": ["E2", "E3", "N1"], "select": {"abilities": ["hold-person"]}, "printed": "1/Life Charge x3 (m)", "option_group": "level-4-choice"},
+  {"op": "set", "from": ["E2", "E4", "N1"], "select": {"abilities": ["pinning-arrow"]}, "printed": "2 Arrows / Unlimited (ex)", "option_group": "level-4-choice"}]},
+ "infernal": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["steal-life-essence"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Fireball 2 Balls / Unlimited (m)"},
+  {"op": "set", "from": ["E2"], "select": {"abilities": ["flame-blade"]}, "printed": "(Self) 2/Refresh Charge x5"},
+  {"op": "equipment", "from": ["L1"], "shield_max_size": null}],
+  "unclear": ["Flame Blade's new frequency has no (m) or (ex). It stays (ex), as on the class page."]},
+ "inquisitor": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["greater-resurrect"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Sacred Blades (Self) 1/Life (ex)"}]},
+ "juggernaut": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["ancestral-armor", "true-grit"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Harden Armor (Self) 1/Life (ex)"},
+  {"op": "gain", "from": ["E1"], "printed": "Phoenix Tears (Self) 3/Refresh (ex) (Swift)"},
+  {"op": "replace", "from": ["E2"], "select": {"abilities": ["harden"]}, "printed": "Greater Harden (Self) (ex)"}]},
+ "legend": {"changes": [
+  {"op": "multiply", "from": ["E1", "E2"], "select": {"abilities": ["extension"]}, "field": "uses", "by": 2},
+  {"op": "forbid_purchase", "from": ["E3"], "select": {"abilities": ["swift"]}}],
+  "play_rules": ["E3"]},
+ "marauder": {"changes": [
+  {"op": "gain", "from": ["E1"], "printed": "Momentum Unlimited (ex) (Ambulant)"},
+  {"op": "set", "from": ["E2"], "select": {"abilities": ["insult"]}, "printed": "1/Life Charge x5 (m) (Ambulant)"},
+  {"op": "set", "from": ["L3"], "select": {"abilities": ["ancestral-armor"]}, "charge": null},
+  {"op": "equipment", "from": ["L1", "L2"], "armor_max_points": 4, "shield_max_size": "medium"}]},
+ "medium": {"changes": [
+  {"op": "gain", "from": ["E1"], "printed": "Blessing Against Wounds (Touch) 1/Life (ex)"},
+  {"op": "gain", "from": ["E1"], "printed": "Sever Spirit 1/Life Charge x3 (ex)"},
+  {"op": "gain", "from": ["E1"], "printed": "Swift 2/Life (ex)"},
+  {"op": "set", "from": ["E2"], "select": {"schools": ["Spirit"]}, "charge": 3},
+  {"op": "equipment", "from": ["L1"], "armor_max_points": 0, "forbid_weapons": ["great"]}]},
+ "mystic": {"changes": [
+  {"op": "lose", "from": ["L2"], "select": {"abilities": ["resurrect"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Force Bolt 3 Balls / Unlimited (m)"},
+  {"op": "gain", "from": ["E1"], "printed": "Phase Bolt 1 Ball / Unlimited (m)"},
+  {"op": "gain", "from": ["E1"], "printed": "Suppression Bolt 2 Balls / Unlimited (m)"},
+  {"op": "equipment", "from": ["L1"], "forbid_weapons": ["heavy-thrown"]}]},
+ "necromancer": {"changes": [
+  {"op": "set", "from": ["E1"], "select": {"schools": ["Death"]}, "charge": 3},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"schools": ["Protection"]}}],
+  "play_rules": ["E2"]},
+ "priest": {"changes": [
+  {"op": "set", "from": ["E2"], "select": {"types": ["Meta-Magic"]}, "printed": "1/Life Charge x3"},
+  {"op": "set", "from": ["E3"], "select": {"abilities": ["heal"]}, "cost": 0}],
+  "play_rules": ["E1"]},
+ "raider": {"changes": [
+  {"op": "lose", "from": ["L1"], "select": {"abilities": ["rage"]}},
+  {"op": "gain", "from": ["E1"], "printed": "Bear Strength (Self) 1/Life (ex)"},
+  {"op": "look_the_part", "from": ["E2"], "printed": "Brutal Strike 1/Life Charge x3 (ex) (Ambulant)"}]},
+ "ranger": {"changes": [
+  {"op": "equipment", "from": ["E1"], "allow_weapons": ["bow"]},
+  {"op": "set", "from": ["E2"], "select": {"equipment": true}, "cost": 0},
+  {"op": "multiply", "from": ["E3"], "select": {"types": ["Enchantment"]}, "field": "cost", "by": 2}]},
+ "rogue": {"changes": [
+  {"op": "equipment", "from": ["L1"], "forbid_weapons": ["bow", "long"]}],
+  "play_rules": ["E1"]},
+ "sniper": {"changes": [
+  {"op": "set", "from": ["E2"], "select": {"types": ["Specialty Arrow"]}, "printed": "1 Arrow / Life Charge x3"},
+  {"op": "gain", "from": ["E3"], "printed": "Momentum Unlimited (ex) (Ambulant)"},
+  {"op": "look_the_part", "from": ["E4"], "printed": "Mend 1/Life (ex)"}],
+  "play_rules": ["E1", "L1"],
+  "unclear": ["'The frequency of each type of Specialty Arrow ability' could mean one use per type in total, or one use for each time the type was picked. It is applied to each row, so a type picked twice has two uses."]},
+ "spy": {"changes": [
+  {"op": "set", "from": ["E1"], "select": {"abilities": ["blink", "shadow-step"]}, "charge": 3, "category": "extraordinary"},
+  {"op": "equipment", "from": ["L1"], "armor_max_points": 0}]},
+ "summoner": {"changes": [
+  {"op": "multiply", "from": ["E1", "E2"], "select": {"types": ["Enchantment"]}, "field": "uses", "by": 2},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"types": ["Verbal"], "ranges": ["20'", "50'"]}},
+  {"op": "forbid_purchase", "from": ["L2"], "select": {"equipment": true, "min_level": 3}}]},
+ "warder": {"changes": [
+  {"op": "multiply", "from": ["E1", "E2"], "select": {"schools": ["Protection"]}, "field": "uses", "by": 2},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"schools": ["Death", "Command", "Subdual"]}}]},
+ "warlock": {"changes": [
+  {"op": "multiply", "from": ["E1", "E2"], "select": {"types": ["Verbal", "Magic Ball"], "schools": ["Death", "Flame"]}, "field": "uses", "by": 2},
+  {"op": "forbid_purchase", "from": ["L1"], "select": {"types": ["Verbal", "Magic Ball"], "not_schools": ["Death", "Flame"]}}],
+  "unclear": ["The examples only show Verbals. For Magic Balls, double the uses is read as double the balls carried, because the Magic Balls rules treat the number carried as the uses allowed."]}
+}

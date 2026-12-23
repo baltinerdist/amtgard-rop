@@ -1,0 +1,796 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amtgard-rop:schema:v1:modifiers",
+  "title": "Amtgard Archetype and Experienced changes",
+  "description": "What each Archetype, and Experienced, does to a class's ability list, costs and equipment.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "edition",
+    "copyright",
+    "chargeable_spreads",
+    "modifiers"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to this schema.",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "Semantic version of the data shape, separate from the rulebook edition.",
+      "minLength": 1,
+      "pattern": "^1\\.\\d+\\.\\d+$"
+    },
+    "edition": {
+      "$ref": "#/$defs/edition"
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chargeable_spreads": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Applies to martial classes after all changes: if any row of an ability has a charge, its other per-life and per-refresh rows get it too, Look The Part included."
+    },
+    "modifiers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/modifier"
+      }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "class_id": {
+      "enum": [
+        "anti-paladin",
+        "archer",
+        "assassin",
+        "barbarian",
+        "bard",
+        "druid",
+        "healer",
+        "monk",
+        "paladin",
+        "scout",
+        "warrior",
+        "wizard"
+      ]
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "date"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Edition number; also the folder name under data/.",
+          "minLength": 1,
+          "pattern": "^\\d+\\.\\d+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date"
+        }
+      },
+      "description": "The rulebook edition the data describes."
+    },
+    "frequency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "per",
+        "uses",
+        "charge",
+        "carry"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "As printed.",
+          "minLength": 1
+        },
+        "per": {
+          "enum": [
+            "life",
+            "refresh",
+            "unlimited"
+          ]
+        },
+        "uses": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "Uses per life or refresh. null when per is unlimited."
+        },
+        "charge": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "The N in 'Charge xN'. null when it cannot be Charged."
+        },
+        "carry": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "count",
+                "unit"
+              ],
+              "properties": {
+                "count": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "unit": {
+                  "enum": [
+                    "ball",
+                    "arrow"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "How many balls or arrows may be brought to the field ('2 Balls / Unlimited'). This is not a number of uses."
+        }
+      }
+    },
+    "select": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "abilities": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "Verbal",
+              "Enchantment",
+              "Magic Ball",
+              "Specialty Arrow",
+              "Trait",
+              "Archetype",
+              "Meta-Magic"
+            ]
+          }
+        },
+        "schools": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "Command",
+              "Death",
+              "Flame",
+              "Neutral",
+              "Protection",
+              "Sorcery",
+              "Spirit",
+              "Subdual"
+            ]
+          }
+        },
+        "not_schools": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "Command",
+              "Death",
+              "Flame",
+              "Neutral",
+              "Protection",
+              "Sorcery",
+              "Spirit",
+              "Subdual"
+            ]
+          }
+        },
+        "ranges": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "20'",
+              "50'"
+            ]
+          }
+        },
+        "per": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "life",
+              "refresh"
+            ]
+          }
+        },
+        "min_level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "max_level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "equipment": {
+          "const": true,
+          "description": "the Equipment: ... traits"
+        },
+        "except": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        }
+      },
+      "minProperties": 1,
+      "description": "Which abilities the rule is about; every key must match. Informational: use rows."
+    },
+    "grant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ability",
+        "category",
+        "frequency",
+        "range",
+        "meta_magic"
+      ],
+      "properties": {
+        "ability": {
+          "$ref": "#/$defs/slug"
+        },
+        "category": {
+          "enum": [
+            "trait",
+            "extraordinary",
+            "magical",
+            "archetype"
+          ],
+          "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+        },
+        "frequency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/frequency"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "null for Traits and Archetypes, which are always on."
+        },
+        "range": {
+          "enum": [
+            "Self",
+            "Other",
+            "Touch",
+            "20'",
+            "50'",
+            "Unlimited",
+            null
+          ],
+          "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+        },
+        "meta_magic": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ambulant",
+              "swift"
+            ]
+          },
+          "description": "Meta-Magic printed after the ability, e.g. (Ambulant)."
+        }
+      }
+    },
+    "change": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "select",
+            "rows"
+          ],
+          "properties": {
+            "op": {
+              "const": "lose"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "select": {
+              "$ref": "#/$defs/select"
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$"
+              },
+              "description": "Every class row this change applies to, already worked out from select. Rows the change could not alter are left out."
+            }
+          },
+          "description": "Remove the rows."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "grant"
+          ],
+          "properties": {
+            "op": {
+              "const": "gain"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "grant": {
+              "$ref": "#/$defs/grant"
+            }
+          },
+          "description": "Add an ability."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "grant"
+          ],
+          "properties": {
+            "op": {
+              "const": "look_the_part"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "grant": {
+              "$ref": "#/$defs/grant"
+            }
+          },
+          "description": "If the player has Look The Part, its ability becomes this one."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "with",
+            "select",
+            "rows"
+          ],
+          "properties": {
+            "op": {
+              "const": "replace"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "with": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ability",
+                "range",
+                "category"
+              ],
+              "properties": {
+                "ability": {
+                  "$ref": "#/$defs/slug"
+                },
+                "range": {
+                  "enum": [
+                    "Self",
+                    "Other",
+                    "Touch",
+                    "20'",
+                    "50'",
+                    "Unlimited",
+                    null
+                  ],
+                  "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+                },
+                "category": {
+                  "enum": [
+                    "trait",
+                    "extraordinary",
+                    "magical",
+                    "archetype"
+                  ],
+                  "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+                }
+              }
+            },
+            "select": {
+              "$ref": "#/$defs/select"
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$"
+              },
+              "description": "Every class row this change applies to, already worked out from select. Rows the change could not alter are left out."
+            }
+          },
+          "description": "Turn the rows into another ability, keeping their frequency."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "values",
+            "select",
+            "rows"
+          ],
+          "properties": {
+            "op": {
+              "const": "set"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "values": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {
+                "charge": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": "Changes only the Charge value and keeps the uses."
+                },
+                "category": {
+                  "enum": [
+                    "trait",
+                    "extraordinary",
+                    "magical",
+                    "archetype"
+                  ],
+                  "description": "The book's (T), (ex), (m) and (A). Everything a Magic User buys is magical, apart from Traits and Archetypes."
+                },
+                "range": {
+                  "enum": [
+                    "Self",
+                    "Other",
+                    "Touch",
+                    "20'",
+                    "50'",
+                    "Unlimited",
+                    null
+                  ],
+                  "description": "Range for this class. null when the ability has none (Magic Balls, arrows, Meta-Magic, most Traits)."
+                },
+                "cost": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "frequency": {
+                  "$ref": "#/$defs/frequency",
+                  "description": "Replaces the whole frequency."
+                },
+                "meta_magic": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "ambulant",
+                      "swift"
+                    ]
+                  },
+                  "description": "Meta-Magic printed after the ability, e.g. (Ambulant)."
+                }
+              },
+              "minProperties": 1
+            },
+            "select": {
+              "$ref": "#/$defs/select"
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$"
+              },
+              "description": "Every class row this change applies to, already worked out from select. Rows the change could not alter are left out."
+            },
+            "option_group": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Only one change in the group is used. For Hunter, the one whose row the player has."
+            },
+            "pick_rows": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "The player picks this many of rows (one purchase of it), instead of all rows changing."
+            }
+          },
+          "description": "Overwrite the given fields; fields that are absent stay as they are."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "field",
+            "by",
+            "select",
+            "rows"
+          ],
+          "properties": {
+            "op": {
+              "const": "multiply"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "field": {
+              "enum": [
+                "uses",
+                "cost"
+              ],
+              "description": "uses also multiplies carry.count for balls and arrows."
+            },
+            "by": {
+              "type": "integer",
+              "minimum": 2
+            },
+            "select": {
+              "$ref": "#/$defs/select"
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$"
+              },
+              "description": "Every class row this change applies to, already worked out from select. Rows the change could not alter are left out."
+            }
+          },
+          "description": "Multiply a number on the rows."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text",
+            "select",
+            "rows"
+          ],
+          "properties": {
+            "op": {
+              "const": "forbid_purchase"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "select": {
+              "$ref": "#/$defs/select"
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z-]+/([1-6]|ltp)/[a-z0-9-]+$"
+              },
+              "description": "Every class row this change applies to, already worked out from select. Rows the change could not alter are left out."
+            }
+          },
+          "description": "The rows may not be bought."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "text"
+          ],
+          "properties": {
+            "op": {
+              "const": "equipment"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The rule text this comes from."
+            },
+            "allow_weapons": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "all-melee",
+                  "dagger",
+                  "short",
+                  "long",
+                  "hinged",
+                  "great",
+                  "magic-staff",
+                  "bow",
+                  "javelin",
+                  "light-thrown",
+                  "heavy-thrown",
+                  "rock"
+                ]
+              }
+            },
+            "forbid_weapons": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "all-melee",
+                  "dagger",
+                  "short",
+                  "long",
+                  "hinged",
+                  "great",
+                  "magic-staff",
+                  "bow",
+                  "javelin",
+                  "light-thrown",
+                  "heavy-thrown",
+                  "rock"
+                ]
+              },
+              "description": "Overrides all-melee."
+            },
+            "armor_max_points": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shield_max_size": {
+              "enum": [
+                "small",
+                "medium",
+                "large",
+                null
+              ],
+              "description": "Largest shield allowed; null means none."
+            }
+          },
+          "description": "Change the class's equipment. Absent keys do not change; shield_max_size null means no shields."
+        }
+      ]
+    },
+    "modifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ability",
+        "classes",
+        "order",
+        "changes",
+        "play_rules",
+        "unclear"
+      ],
+      "properties": {
+        "ability": {
+          "$ref": "#/$defs/slug",
+          "description": "The Archetype or trait; id in abilities.json"
+        },
+        "classes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/class_id"
+          }
+        },
+        "order": {
+          "type": "integer",
+          "description": "Apply lower numbers first when a player has several."
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/change"
+          },
+          "description": "Apply in this order."
+        },
+        "play_rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Rule text that matters on the field but does not change the ability list. Show it to the player."
+        },
+        "unclear": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Where the text can be read more than one way, and the reading used. Not official rulings."
+        }
+      }
+    }
+  }
+}

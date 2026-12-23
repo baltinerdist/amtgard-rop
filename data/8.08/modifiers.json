@@ -1,0 +1,1936 @@
+{
+ "$schema": "../schema/v1/modifiers.schema.json",
+ "schema_version": "1.1.0",
+ "edition": {
+  "id": "8.08",
+  "name": "V8.08 \"Spongy\"",
+  "date": "2026-07-25"
+ },
+ "copyright": "Copyright Amtgard International. All rights reserved. See LICENSE.",
+ "chargeable_spreads": {
+  "text": "When an ability is made chargeable at a higher level or through an Archetype, all instances of that ability gained through the class are made chargeable, including Look the Part."
+ },
+ "modifiers": [
+  {
+   "ability": "apex",
+   "classes": [
+    "scout"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Evolution, Hold Person, and Pinning Arrow",
+     "select": {
+      "abilities": [
+       "evolution",
+       "hold-person",
+       "pinning-arrow"
+      ]
+     },
+     "rows": [
+      "scout/1/evolution",
+      "scout/4/hold-person",
+      "scout/4/pinning-arrow"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).",
+     "grant": {
+      "ability": "mend",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).",
+     "grant": {
+      "ability": "sleight-of-mind",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     }
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "artificer",
+   "classes": [
+    "archer"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Rather than the normal amount of Specialty Arrows for an Archer, gain:",
+     "select": {
+      "types": [
+       "Specialty Arrow"
+      ]
+     },
+     "rows": [
+      "archer/1/destruction-arrow",
+      "archer/1/pinning-arrow",
+      "archer/1/poison-arrow",
+      "archer/3/destruction-arrow",
+      "archer/3/pinning-arrow",
+      "archer/3/poison-arrow",
+      "archer/4/suppression-arrow",
+      "archer/5/destruction-arrow",
+      "archer/5/pinning-arrow",
+      "archer/5/poison-arrow",
+      "archer/6/phase-arrow",
+      "archer/ltp/destruction-arrow",
+      "archer/ltp/poison-arrow",
+      "archer/ltp/pinning-arrow"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May wield a Small shield.",
+     "shield_max_size": "small"
+    },
+    {
+     "op": "gain",
+     "text": "Gain Greater Mend 2/Refresh Charge x10 (ex).",
+     "grant": {
+      "ability": "greater-mend",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "2/Refresh Charge x10",
+       "per": "refresh",
+       "uses": 2,
+       "charge": 10,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "set",
+     "text": "Mend becomes 2/Life Charge x3 (ex).",
+     "values": {
+      "frequency": {
+       "text": "2/Life Charge x3",
+       "per": "life",
+       "uses": 2,
+       "charge": 3,
+       "carry": null
+      },
+      "category": "extraordinary"
+     },
+     "select": {
+      "abilities": [
+       "mend"
+      ]
+     },
+     "rows": [
+      "archer/2/mend"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "- Pinning Arrow 3 Arrows / Unlimited (ex)",
+     "grant": {
+      "ability": "pinning-arrow",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "3 Arrows / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 3,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "- Phase Arrow 2 Arrows / Unlimited (ex)",
+     "grant": {
+      "ability": "phase-arrow",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "2 Arrows / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 2,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "- Suppression Arrow 2 Arrows / Unlimited (ex)",
+     "grant": {
+      "ability": "suppression-arrow",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "2 Arrows / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 2,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "look_the_part",
+     "text": "Look the Part becomes a fourth Pinning Arrow.",
+     "grant": {
+      "ability": "pinning-arrow",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1 Arrow / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    }
+   ],
+   "play_rules": [
+    "Casting Mend on weapons or shields does not consume a use of Mend.",
+    "Must still have a use of Mend remaining to cast on weapons or shields."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "avatar-of-nature",
+   "classes": [
+    "druid"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "All the caster's Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.",
+     "values": {
+      "range": "Self"
+     },
+     "select": {
+      "types": [
+       "Enchantment"
+      ],
+      "max_level": 4,
+      "except": [
+       "golem"
+      ]
+     },
+     "rows": [
+      "druid/1/barkskin",
+      "druid/1/harden-armor",
+      "druid/2/corrosive-mist",
+      "druid/2/gift-of-earth",
+      "druid/2/poison",
+      "druid/3/attuned",
+      "druid/3/bear-strength",
+      "druid/3/gift-of-fire",
+      "druid/3/regeneration",
+      "druid/3/stoneskin",
+      "druid/4/flame-blade",
+      "druid/4/gift-of-water",
+      "druid/4/lycanthropy"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "battlemage",
+   "classes": [
+    "wizard"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "Use of Ambulant becomes unlimited.",
+     "values": {
+      "frequency": {
+       "text": "Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": null
+      }
+     },
+     "select": {
+      "abilities": [
+       "ambulant"
+      ]
+     },
+     "rows": [
+      "wizard/5/ambulant"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "May not purchase Enchantments or Magic Balls.",
+     "select": {
+      "types": [
+       "Enchantment",
+       "Magic Ball"
+      ]
+     },
+     "rows": [
+      "wizard/1/force-bolt",
+      "wizard/2/entangle",
+      "wizard/2/suppression-bolt",
+      "wizard/3/iceball",
+      "wizard/3/lightning-bolt",
+      "wizard/4/fireball",
+      "wizard/4/vampirism",
+      "wizard/5/blessing-against-harm",
+      "wizard/5/contagion",
+      "wizard/5/phase-bolt",
+      "wizard/5/void-touched",
+      "wizard/6/protection-from-magic",
+      "wizard/6/sphere-of-annihilation"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": [
+    "The text does not say whether Ambulant must still be purchased. It is applied to a purchased Ambulant, as Evoker's note requires for Elemental Barrage."
+   ]
+  },
+  {
+   "ability": "berserker",
+   "classes": [
+    "barbarian"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "May not wear Armor, and lose all instances of Blood and Thunder.",
+     "select": {
+      "abilities": [
+       "blood-and-thunder"
+      ]
+     },
+     "rows": [
+      "barbarian/6/blood-and-thunder"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Momentum Unlimited (ex) (Ambulant).",
+     "grant": {
+      "ability": "momentum",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    },
+    {
+     "op": "equipment",
+     "text": "May not wear Armor, and lose all instances of Blood and Thunder.",
+     "armor_max_points": 0
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "combat-caster",
+   "classes": [
+    "bard"
+   ],
+   "order": 2,
+   "changes": [],
+   "play_rules": [
+    "Does not require an empty hand to cast abilities."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "corruptor",
+   "classes": [
+    "anti-paladin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "May not wield Great Weapons or Javelins and lose all instances of Flame Blade.",
+     "select": {
+      "abilities": [
+       "flame-blade"
+      ]
+     },
+     "rows": [
+      "anti-paladin/6/flame-blade"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Void Touched (Self) 2/Refresh (m).",
+     "grant": {
+      "ability": "void-touched",
+      "category": "magical",
+      "frequency": {
+       "text": "2/Refresh",
+       "per": "refresh",
+       "uses": 2,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "set",
+     "text": "All uses of Terror become 1/Life Charge x10 (m).",
+     "values": {
+      "frequency": {
+       "text": "1/Life Charge x10",
+       "per": "life",
+       "uses": 1,
+       "charge": 10,
+       "carry": null
+      },
+      "category": "magical"
+     },
+     "select": {
+      "abilities": [
+       "terror"
+      ]
+     },
+     "rows": [
+      "anti-paladin/5/terror",
+      "anti-paladin/ltp/terror"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May not wield Great Weapons or Javelins and lose all instances of Flame Blade.",
+     "forbid_weapons": [
+      "great",
+      "javelin"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "dervish",
+   "classes": [
+    "bard"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "multiply",
+     "text": "Equipment costs are doubled.",
+     "field": "cost",
+     "by": 2,
+     "select": {
+      "equipment": true
+     },
+     "rows": [
+      "bard/1/equipment-weapon-short",
+      "bard/2/equipment-armor-1-point",
+      "bard/3/equipment-shield-small",
+      "bard/4/equipment-weapon-long",
+      "bard/5/equipment-shield-medium",
+      "bard/6/equipment-armor-1-point"
+     ]
+    },
+    {
+     "op": "multiply",
+     "text": "Each Verbal purchased gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life, 1/Refresh becomes 2/Refresh.",
+     "field": "uses",
+     "by": 2,
+     "select": {
+      "types": [
+       "Verbal"
+      ]
+     },
+     "rows": [
+      "bard/1/confidence",
+      "bard/1/insult",
+      "bard/1/release",
+      "bard/1/shove",
+      "bard/2/empower",
+      "bard/2/greater-release",
+      "bard/2/mend",
+      "bard/3/awe",
+      "bard/3/break-concentration",
+      "bard/4/restoration",
+      "bard/4/suppress-aura",
+      "bard/4/terror",
+      "bard/5/agoraphobia",
+      "bard/5/lost",
+      "bard/6/stun"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "evoker",
+   "classes": [
+    "wizard"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "Elemental Barrage becomes Charge x10. Elemental Barrage must still be purchased.",
+     "values": {
+      "charge": 10
+     },
+     "select": {
+      "abilities": [
+       "elemental-barrage"
+      ]
+     },
+     "rows": [
+      "wizard/6/elemental-barrage"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "May not purchase Verbals with a range of 20' or 50'.",
+     "select": {
+      "types": [
+       "Verbal"
+      ],
+      "ranges": [
+       "20'",
+       "50'"
+      ]
+     },
+     "rows": [
+      "wizard/1/banish",
+      "wizard/1/heat-weapon",
+      "wizard/1/shove",
+      "wizard/2/astral-intervention",
+      "wizard/2/break-concentration",
+      "wizard/2/planar-grounding",
+      "wizard/3/dispel-magic",
+      "wizard/3/dragged-below",
+      "wizard/3/hold-person",
+      "wizard/3/ravage",
+      "wizard/3/shatter-weapon",
+      "wizard/3/throw",
+      "wizard/4/destroy-armor",
+      "wizard/4/dimensional-rift",
+      "wizard/4/icy-blast",
+      "wizard/4/shatter",
+      "wizard/4/suppress-aura",
+      "wizard/4/wounding",
+      "wizard/5/pyrotechnics",
+      "wizard/6/finger-of-death"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "experienced",
+   "classes": [
+    "bard",
+    "druid",
+    "healer",
+    "wizard"
+   ],
+   "order": 1,
+   "changes": [
+    {
+     "op": "set",
+     "text": "A single per-life Verbal purchased becomes Charge x5 in addition to the normal frequency OR a single per-refresh Verbal purchased becomes Charge x10 in addition to the normal frequency. Verbal must be 4th level or lower.",
+     "values": {
+      "charge": 5
+     },
+     "select": {
+      "types": [
+       "Verbal"
+      ],
+      "max_level": 4,
+      "per": [
+       "life"
+      ]
+     },
+     "rows": [
+      "bard/1/insult",
+      "bard/1/release",
+      "bard/1/shove",
+      "bard/2/mend",
+      "bard/3/awe",
+      "bard/3/break-concentration",
+      "druid/1/heat-weapon",
+      "druid/1/mend",
+      "druid/2/heal",
+      "druid/2/release",
+      "druid/3/icy-blast",
+      "druid/4/teleport",
+      "healer/1/banish",
+      "healer/1/release",
+      "healer/2/hold-person",
+      "healer/2/sever-spirit",
+      "healer/2/shove",
+      "healer/2/summon-dead",
+      "healer/3/astral-intervention",
+      "healer/3/mend",
+      "healer/3/raise-dead",
+      "healer/4/greater-heal",
+      "healer/4/teleport",
+      "wizard/1/banish",
+      "wizard/1/force-barrier",
+      "wizard/1/heat-weapon",
+      "wizard/1/mend",
+      "wizard/1/shove",
+      "wizard/2/astral-intervention",
+      "wizard/2/break-concentration",
+      "wizard/2/release",
+      "wizard/2/teleport",
+      "wizard/3/hold-person",
+      "wizard/3/ravage"
+     ],
+     "option_group": "frequency",
+     "pick_rows": 1
+    },
+    {
+     "op": "set",
+     "text": "A single per-life Verbal purchased becomes Charge x5 in addition to the normal frequency OR a single per-refresh Verbal purchased becomes Charge x10 in addition to the normal frequency. Verbal must be 4th level or lower.",
+     "values": {
+      "charge": 10
+     },
+     "select": {
+      "types": [
+       "Verbal"
+      ],
+      "max_level": 4,
+      "per": [
+       "refresh"
+      ]
+     },
+     "rows": [
+      "bard/1/confidence",
+      "bard/2/empower",
+      "bard/2/greater-release",
+      "bard/4/restoration",
+      "bard/4/suppress-aura",
+      "bard/4/terror",
+      "druid/2/stoneform",
+      "druid/3/dispel-magic",
+      "druid/3/greater-mend",
+      "healer/2/greater-release",
+      "healer/3/resurrect",
+      "healer/4/circle-of-protection",
+      "healer/4/dispel-magic",
+      "wizard/2/planar-grounding",
+      "wizard/3/dispel-magic",
+      "wizard/3/dragged-below",
+      "wizard/3/greater-mend",
+      "wizard/3/shatter-weapon",
+      "wizard/3/throw",
+      "wizard/4/destroy-armor",
+      "wizard/4/dimensional-rift",
+      "wizard/4/icy-blast",
+      "wizard/4/shatter",
+      "wizard/4/suppress-aura",
+      "wizard/4/wounding"
+     ],
+     "option_group": "frequency",
+     "pick_rows": 1
+    }
+   ],
+   "play_rules": [
+    "This Verbal must be determined before the game begins and cannot be changed."
+   ],
+   "unclear": [
+    "The text does not say what happens to a Verbal that already has a Charge value. The new value replaces the old one.",
+    "The text says 'a single Verbal purchased'. When the same Verbal is bought more than once, it is applied to one of the copies.",
+    "With Necromancer, a per-life Death Verbal would become both Charge x5 and Charge x3. Experienced is applied first, so the result is x3."
+   ]
+  },
+  {
+   "ability": "guardian",
+   "classes": [
+    "paladin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Protection from Evil and Protection from Magic.",
+     "select": {
+      "abilities": [
+       "protection-from-evil",
+       "protection-from-magic"
+      ]
+     },
+     "rows": [
+      "paladin/3/protection-from-evil",
+      "paladin/6/protection-from-magic"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).",
+     "grant": {
+      "ability": "imbue",
+      "category": "magical",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).",
+     "grant": {
+      "ability": "martyr",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "2/Life Charge x3",
+       "per": "life",
+       "uses": 2,
+       "charge": 3,
+       "carry": null
+      },
+      "range": "Other",
+      "meta_magic": []
+     }
+    }
+   ],
+   "play_rules": [
+    "May only have one instance of Imbue active at a time."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "hunter",
+   "classes": [
+    "scout"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Evolution and Release.",
+     "select": {
+      "abilities": [
+       "evolution",
+       "release"
+      ]
+     },
+     "rows": [
+      "scout/1/evolution",
+      "scout/2/release",
+      "scout/5/release"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May wield Great weapons and Javelins. May not wield shields.",
+     "allow_weapons": [
+      "great",
+      "javelin"
+     ],
+     "shield_max_size": null
+    },
+    {
+     "op": "set",
+     "text": "Pick one: - Hold Person becomes 1/Life Charge x3 (m). Gain the benefit of an option only if that ability was chosen at level 4.",
+     "values": {
+      "frequency": {
+       "text": "1/Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": null
+      },
+      "category": "magical"
+     },
+     "select": {
+      "abilities": [
+       "hold-person"
+      ]
+     },
+     "rows": [
+      "scout/4/hold-person"
+     ],
+     "option_group": "level-4-choice"
+    },
+    {
+     "op": "set",
+     "text": "Pick one: - Pinning Arrow becomes 2 Arrows / Unlimited (ex) Gain the benefit of an option only if that ability was chosen at level 4.",
+     "values": {
+      "frequency": {
+       "text": "2 Arrows / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 2,
+        "unit": "arrow"
+       }
+      },
+      "category": "extraordinary"
+     },
+     "select": {
+      "abilities": [
+       "pinning-arrow"
+      ]
+     },
+     "rows": [
+      "scout/4/pinning-arrow"
+     ],
+     "option_group": "level-4-choice"
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "infernal",
+   "classes": [
+    "anti-paladin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "May not wield shields and lose all instances of Steal Life Essence.",
+     "select": {
+      "abilities": [
+       "steal-life-essence"
+      ]
+     },
+     "rows": [
+      "anti-paladin/3/steal-life-essence"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Fireball 2 Balls / Unlimited (m).",
+     "grant": {
+      "ability": "fireball",
+      "category": "magical",
+      "frequency": {
+       "text": "2 Balls / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 2,
+        "unit": "ball"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "set",
+     "text": "Flame Blade becomes (Self) 2/Refresh Charge x5.",
+     "values": {
+      "frequency": {
+       "text": "2/Refresh Charge x5",
+       "per": "refresh",
+       "uses": 2,
+       "charge": 5,
+       "carry": null
+      },
+      "range": "Self"
+     },
+     "select": {
+      "abilities": [
+       "flame-blade"
+      ]
+     },
+     "rows": [
+      "anti-paladin/6/flame-blade"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May not wield shields and lose all instances of Steal Life Essence.",
+     "shield_max_size": null
+    }
+   ],
+   "play_rules": [],
+   "unclear": [
+    "Flame Blade's new frequency has no (m) or (ex). It stays (ex), as on the class page."
+   ]
+  },
+  {
+   "ability": "inquisitor",
+   "classes": [
+    "paladin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Greater Resurrect.",
+     "select": {
+      "abilities": [
+       "greater-resurrect"
+      ]
+     },
+     "rows": [
+      "paladin/4/greater-resurrect"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Sacred Blades (Self) 1/Life (ex)",
+     "grant": {
+      "ability": "sacred-blades",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     }
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "juggernaut",
+   "classes": [
+    "warrior"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Ancestral Armor and True Grit.",
+     "select": {
+      "abilities": [
+       "ancestral-armor",
+       "true-grit"
+      ]
+     },
+     "rows": [
+      "warrior/3/true-grit",
+      "warrior/6/ancestral-armor"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift).",
+     "grant": {
+      "ability": "harden-armor",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift).",
+     "grant": {
+      "ability": "phoenix-tears",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "3/Refresh",
+       "per": "refresh",
+       "uses": 3,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": [
+       "swift"
+      ]
+     }
+    },
+    {
+     "op": "replace",
+     "text": "Replace Harden with Greater Harden (Self) (ex) at the same frequency.",
+     "with": {
+      "ability": "greater-harden",
+      "range": "Self",
+      "category": "extraordinary"
+     },
+     "select": {
+      "abilities": [
+       "harden"
+      ]
+     },
+     "rows": [
+      "warrior/1/harden"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "legend",
+   "classes": [
+    "bard"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "multiply",
+     "text": "Each Extension purchased gives double the uses. Example: 1/Life becomes 2/Life.",
+     "field": "uses",
+     "by": 2,
+     "select": {
+      "abilities": [
+       "extension"
+      ]
+     },
+     "rows": [
+      "bard/3/extension"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "Swift may not be purchased or used.",
+     "select": {
+      "abilities": [
+       "swift"
+      ]
+     },
+     "rows": [
+      "bard/4/swift"
+     ]
+    }
+   ],
+   "play_rules": [
+    "Swift may not be purchased or used."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "marauder",
+   "classes": [
+    "warrior"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "gain",
+     "text": "Gain Momentum Unlimited (ex) (Ambulant).",
+     "grant": {
+      "ability": "momentum",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "text": "Insult becomes 1/Life Charge x5 (m) (Ambulant).",
+     "values": {
+      "frequency": {
+       "text": "1/Life Charge x5",
+       "per": "life",
+       "uses": 1,
+       "charge": 5,
+       "carry": null
+      },
+      "category": "magical",
+      "meta_magic": [
+       "ambulant"
+      ]
+     },
+     "select": {
+      "abilities": [
+       "insult"
+      ]
+     },
+     "rows": [
+      "warrior/4/insult",
+      "warrior/ltp/insult"
+     ]
+    },
+    {
+     "op": "set",
+     "text": "Ancestral Armor is no longer chargeable.",
+     "values": {
+      "charge": null
+     },
+     "select": {
+      "abilities": [
+       "ancestral-armor"
+      ]
+     },
+     "rows": [
+      "warrior/6/ancestral-armor"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "Maximum Armor becomes 4pts. May not wield Large shields.",
+     "armor_max_points": 4,
+     "shield_max_size": "medium"
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "medium",
+   "classes": [
+    "monk"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "gain",
+     "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
+     "grant": {
+      "ability": "blessing-against-wounds",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
+     "grant": {
+      "ability": "sever-spirit",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": null
+      },
+      "range": "20'",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex).",
+     "grant": {
+      "ability": "swift",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "2/Life",
+       "per": "life",
+       "uses": 2,
+       "charge": null,
+       "carry": null
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "set",
+     "text": "Abilities in the Spirit school become Charge x3.",
+     "values": {
+      "charge": 3
+     },
+     "select": {
+      "schools": [
+       "Spirit"
+      ]
+     },
+     "rows": [
+      "monk/2/banish",
+      "monk/4/heal",
+      "monk/5/resurrect",
+      "monk/ltp/heal"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May not wear Armor nor wield Great weapons.",
+     "forbid_weapons": [
+      "great"
+     ],
+     "armor_max_points": 0
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "mystic",
+   "classes": [
+    "monk"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Resurrect.",
+     "select": {
+      "abilities": [
+       "resurrect"
+      ]
+     },
+     "rows": [
+      "monk/5/resurrect"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
+     "grant": {
+      "ability": "force-bolt",
+      "category": "magical",
+      "frequency": {
+       "text": "3 Balls / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 3,
+        "unit": "ball"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
+     "grant": {
+      "ability": "phase-bolt",
+      "category": "magical",
+      "frequency": {
+       "text": "1 Ball / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 1,
+        "unit": "ball"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "gain",
+     "text": "Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).",
+     "grant": {
+      "ability": "suppression-bolt",
+      "category": "magical",
+      "frequency": {
+       "text": "2 Balls / Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": {
+        "count": 2,
+        "unit": "ball"
+       }
+      },
+      "range": null,
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "equipment",
+     "text": "May not wield Heavy Thrown.",
+     "forbid_weapons": [
+      "heavy-thrown"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "necromancer",
+   "classes": [
+    "healer"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "All abilities purchased in the Death School become Charge x3.",
+     "values": {
+      "charge": 3
+     },
+     "select": {
+      "schools": [
+       "Death"
+      ]
+     },
+     "rows": [
+      "healer/3/raise-dead",
+      "healer/5/steal-life-essence",
+      "healer/5/undead-minion"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "Bearer may not purchase any abilities from the Protection School.",
+     "select": {
+      "schools": [
+       "Protection"
+      ]
+     },
+     "rows": [
+      "healer/1/blessing-against-wounds",
+      "healer/1/harden",
+      "healer/2/adaptive-blessing",
+      "healer/3/adaptive-protection",
+      "healer/3/greater-harden",
+      "healer/4/blessing-against-harm",
+      "healer/4/circle-of-protection",
+      "healer/4/imbue",
+      "healer/4/protection-from-projectiles",
+      "healer/5/blessed-aura",
+      "healer/5/enlightened-soul",
+      "healer/6/ancestral-armor",
+      "healer/6/protection-from-magic"
+     ]
+    }
+   ],
+   "play_rules": [
+    "Bearer may have a combined total of five Undead Minion Enchantments."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "priest",
+   "classes": [
+    "healer"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "All Meta-Magics purchased become 1/Life Charge x3.",
+     "values": {
+      "frequency": {
+       "text": "1/Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": null
+      }
+     },
+     "select": {
+      "types": [
+       "Meta-Magic"
+      ]
+     },
+     "rows": [
+      "healer/2/innate",
+      "healer/3/extension",
+      "healer/4/swift",
+      "healer/5/ambulant",
+      "healer/6/persistent"
+     ]
+    },
+    {
+     "op": "set",
+     "text": "Heal costs zero points.",
+     "values": {
+      "cost": 0
+     },
+     "select": {
+      "abilities": [
+       "heal"
+      ]
+     },
+     "rows": [
+      "healer/1/heal"
+     ]
+    }
+   ],
+   "play_rules": [
+    "Meta-Magic may only be used on Spirit abilities."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "raider",
+   "classes": [
+    "barbarian"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "lose",
+     "text": "Lose all instances of Rage.",
+     "select": {
+      "abilities": [
+       "rage"
+      ]
+     },
+     "rows": [
+      "barbarian/2/rage",
+      "barbarian/4/rage",
+      "barbarian/ltp/rage"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Bear Strength (Self) 1/Life (ex).",
+     "grant": {
+      "ability": "bear-strength",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": []
+     }
+    },
+    {
+     "op": "look_the_part",
+     "text": "Look the Part becomes an additional use of Brutal Strike.",
+     "grant": {
+      "ability": "brutal-strike",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": null
+      },
+      "range": "Unlimited",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "ranger",
+   "classes": [
+    "druid"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "equipment",
+     "text": "May use Bows.",
+     "allow_weapons": [
+      "bow"
+     ]
+    },
+    {
+     "op": "set",
+     "text": "The cost of all available Equipment is reduced to zero points.",
+     "values": {
+      "cost": 0
+     },
+     "select": {
+      "equipment": true
+     },
+     "rows": [
+      "druid/1/equipment-weapon-short",
+      "druid/2/equipment-shield-small",
+      "druid/4/equipment-weapon-long",
+      "druid/5/equipment-weapon-great"
+     ]
+    },
+    {
+     "op": "multiply",
+     "text": "Enchantment costs are doubled.",
+     "field": "cost",
+     "by": 2,
+     "select": {
+      "types": [
+       "Enchantment"
+      ]
+     },
+     "rows": [
+      "druid/1/barkskin",
+      "druid/1/harden-armor",
+      "druid/2/corrosive-mist",
+      "druid/2/gift-of-earth",
+      "druid/2/poison",
+      "druid/3/attuned",
+      "druid/3/bear-strength",
+      "druid/3/gift-of-fire",
+      "druid/3/regeneration",
+      "druid/3/stoneskin",
+      "druid/4/flame-blade",
+      "druid/4/gift-of-water",
+      "druid/4/golem",
+      "druid/4/lycanthropy",
+      "druid/5/essence-graft",
+      "druid/5/gift-of-air",
+      "druid/5/heart-of-the-swarm",
+      "druid/5/ironskin",
+      "druid/5/poison-glands",
+      "druid/5/troll-blood",
+      "druid/6/naturalize-magic",
+      "druid/6/snaring-vines",
+      "druid/6/toxic-blades"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "rogue",
+   "classes": [
+    "assassin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "equipment",
+     "text": "May not wield Bows nor Long weapons.",
+     "forbid_weapons": [
+      "bow",
+      "long"
+     ]
+    }
+   ],
+   "play_rules": [
+    "Regain a use of Coup de Grace upon killing an enemy with a thrown weapon."
+   ],
+   "unclear": []
+  },
+  {
+   "ability": "sniper",
+   "classes": [
+    "archer"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "The frequency of each type of Specialty Arrow ability becomes 1 Arrow / Life Charge x3.",
+     "values": {
+      "frequency": {
+       "text": "1 Arrow / Life Charge x3",
+       "per": "life",
+       "uses": 1,
+       "charge": 3,
+       "carry": {
+        "count": 1,
+        "unit": "arrow"
+       }
+      }
+     },
+     "select": {
+      "types": [
+       "Specialty Arrow"
+      ]
+     },
+     "rows": [
+      "archer/1/destruction-arrow",
+      "archer/1/pinning-arrow",
+      "archer/1/poison-arrow",
+      "archer/3/destruction-arrow",
+      "archer/3/pinning-arrow",
+      "archer/3/poison-arrow",
+      "archer/4/suppression-arrow",
+      "archer/5/destruction-arrow",
+      "archer/5/pinning-arrow",
+      "archer/5/poison-arrow",
+      "archer/6/phase-arrow",
+      "archer/ltp/destruction-arrow",
+      "archer/ltp/poison-arrow",
+      "archer/ltp/pinning-arrow"
+     ]
+    },
+    {
+     "op": "gain",
+     "text": "Gain Momentum Unlimited (ex) (Ambulant).",
+     "grant": {
+      "ability": "momentum",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "Unlimited",
+       "per": "unlimited",
+       "uses": null,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Self",
+      "meta_magic": [
+       "ambulant"
+      ]
+     }
+    },
+    {
+     "op": "look_the_part",
+     "text": "Look the Part becomes Mend 1/Life (ex).",
+     "grant": {
+      "ability": "mend",
+      "category": "extraordinary",
+      "frequency": {
+       "text": "1/Life",
+       "per": "life",
+       "uses": 1,
+       "charge": null,
+       "carry": null
+      },
+      "range": "Touch",
+      "meta_magic": []
+     }
+    }
+   ],
+   "play_rules": [
+    "May physically carry any number of Specialty Arrows of each type.",
+    "May not fire normal arrows."
+   ],
+   "unclear": [
+    "'The frequency of each type of Specialty Arrow ability' could mean one use per type in total, or one use for each time the type was picked. It is applied to each row, so a type picked twice has two uses."
+   ]
+  },
+  {
+   "ability": "spy",
+   "classes": [
+    "assassin"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "set",
+     "text": "Blink and Shadow Step become Charge x3 (ex).",
+     "values": {
+      "charge": 3,
+      "category": "extraordinary"
+     },
+     "select": {
+      "abilities": [
+       "blink",
+       "shadow-step"
+      ]
+     },
+     "rows": [
+      "assassin/1/shadow-step",
+      "assassin/3/blink"
+     ]
+    },
+    {
+     "op": "equipment",
+     "text": "May not wear Armor.",
+     "armor_max_points": 0
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "summoner",
+   "classes": [
+    "druid"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "multiply",
+     "text": "Each Enchantment purchased gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+     "field": "uses",
+     "by": 2,
+     "select": {
+      "types": [
+       "Enchantment"
+      ]
+     },
+     "rows": [
+      "druid/1/barkskin",
+      "druid/1/harden-armor",
+      "druid/2/corrosive-mist",
+      "druid/2/gift-of-earth",
+      "druid/2/poison",
+      "druid/3/attuned",
+      "druid/3/bear-strength",
+      "druid/3/gift-of-fire",
+      "druid/3/regeneration",
+      "druid/3/stoneskin",
+      "druid/4/flame-blade",
+      "druid/4/gift-of-water",
+      "druid/4/golem",
+      "druid/4/lycanthropy",
+      "druid/5/essence-graft",
+      "druid/5/gift-of-air",
+      "druid/5/heart-of-the-swarm",
+      "druid/5/ironskin",
+      "druid/5/poison-glands",
+      "druid/5/troll-blood",
+      "druid/6/naturalize-magic",
+      "druid/6/snaring-vines",
+      "druid/6/toxic-blades"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "May not purchase Verbals with a range of 20' or 50'.",
+     "select": {
+      "types": [
+       "Verbal"
+      ],
+      "ranges": [
+       "20'",
+       "50'"
+      ]
+     },
+     "rows": [
+      "druid/1/heat-weapon",
+      "druid/3/dispel-magic",
+      "druid/3/icy-blast",
+      "druid/6/call-lightning"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "May not purchase equipment beyond 2nd level.",
+     "select": {
+      "equipment": true,
+      "min_level": 3
+     },
+     "rows": [
+      "druid/4/equipment-weapon-long",
+      "druid/5/equipment-weapon-great"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "warder",
+   "classes": [
+    "healer"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "multiply",
+     "text": "All abilities purchased in the Protection School give double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+     "field": "uses",
+     "by": 2,
+     "select": {
+      "schools": [
+       "Protection"
+      ]
+     },
+     "rows": [
+      "healer/1/blessing-against-wounds",
+      "healer/1/harden",
+      "healer/2/adaptive-blessing",
+      "healer/3/adaptive-protection",
+      "healer/3/greater-harden",
+      "healer/4/blessing-against-harm",
+      "healer/4/circle-of-protection",
+      "healer/4/imbue",
+      "healer/4/protection-from-projectiles",
+      "healer/5/blessed-aura",
+      "healer/5/enlightened-soul",
+      "healer/6/ancestral-armor",
+      "healer/6/protection-from-magic"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "Player may not purchase any abilities from the Death, Command, or Subdual Schools.",
+     "select": {
+      "schools": [
+       "Death",
+       "Command",
+       "Subdual"
+      ]
+     },
+     "rows": [
+      "healer/2/entangle",
+      "healer/2/hold-person",
+      "healer/3/astral-intervention",
+      "healer/3/iceball",
+      "healer/3/raise-dead",
+      "healer/5/abeyance",
+      "healer/5/steal-life-essence",
+      "healer/5/undead-minion"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": []
+  },
+  {
+   "ability": "warlock",
+   "classes": [
+    "wizard"
+   ],
+   "order": 2,
+   "changes": [
+    {
+     "op": "multiply",
+     "text": "Verbals and Magic Balls purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.",
+     "field": "uses",
+     "by": 2,
+     "select": {
+      "types": [
+       "Verbal",
+       "Magic Ball"
+      ],
+      "schools": [
+       "Death",
+       "Flame"
+      ]
+     },
+     "rows": [
+      "wizard/1/heat-weapon",
+      "wizard/3/dragged-below",
+      "wizard/3/lightning-bolt",
+      "wizard/3/ravage",
+      "wizard/4/destroy-armor",
+      "wizard/4/fireball",
+      "wizard/4/wounding",
+      "wizard/5/pyrotechnics",
+      "wizard/5/steal-life-essence",
+      "wizard/6/finger-of-death"
+     ]
+    },
+    {
+     "op": "forbid_purchase",
+     "text": "Player may not purchase Verbals or Magic Balls from any School other than the Death and Flame Schools.",
+     "select": {
+      "types": [
+       "Verbal",
+       "Magic Ball"
+      ],
+      "not_schools": [
+       "Death",
+       "Flame"
+      ]
+     },
+     "rows": [
+      "wizard/1/banish",
+      "wizard/1/force-barrier",
+      "wizard/1/force-bolt",
+      "wizard/1/mend",
+      "wizard/1/shove",
+      "wizard/2/astral-intervention",
+      "wizard/2/break-concentration",
+      "wizard/2/entangle",
+      "wizard/2/planar-grounding",
+      "wizard/2/release",
+      "wizard/2/suppression-bolt",
+      "wizard/2/teleport",
+      "wizard/3/dispel-magic",
+      "wizard/3/greater-mend",
+      "wizard/3/hold-person",
+      "wizard/3/iceball",
+      "wizard/3/shatter-weapon",
+      "wizard/3/throw",
+      "wizard/4/dimensional-rift",
+      "wizard/4/icy-blast",
+      "wizard/4/shatter",
+      "wizard/4/suppress-aura",
+      "wizard/5/phase-bolt",
+      "wizard/6/elemental-barrage",
+      "wizard/6/sphere-of-annihilation",
+      "wizard/6/word-of-mending"
+     ]
+    }
+   ],
+   "play_rules": [],
+   "unclear": [
+    "The examples only show Verbals. For Magic Balls, double the uses is read as double the balls carried, because the Magic Balls rules treat the number carried as the uses allowed."
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "$schema": "../schema/v1/abilities.schema.json",
- "schema_version": "1.0.0",
+ "schema_version": "1.1.0",
  "edition": {
   "id": "8.08",
   "name": "V8.08 \"Spongy\"",

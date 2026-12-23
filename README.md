@@ -78,7 +78,7 @@ This repository restructures the Amtgard Rules of Play (V8.08 "Spongy") into mar
 
 ## Developer data set
 
-- [`data/`](data/README.md) — class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase limits, frequencies, choices and equipment, for spell list and class builders. Built by `scripts/build_data.py`, checked by `scripts/data_check.py`.
+- [`data/`](data/README.md) — class records and abilities as JSON with a JSON Schema, one folder per edition: levels, costs, purchase limits, frequencies, choices, equipment and what each Archetype changes, for spell list and class builders. Built by `scripts/build_data.py`, checked by `scripts/data_check.py`; `scripts/character.py` checks a character's list with it.
 
 ## Ability metadata
 

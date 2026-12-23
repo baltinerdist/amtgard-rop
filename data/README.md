@@ -1,13 +1,14 @@
 # Developer data set
 
 Class and ability data from the Amtgard Rules of Play as JSON, one folder per rulebook edition. It has what a spell list or class
-builder needs for a legal base list: who gets what, at what level, at what cost and how often.
+builder needs: who gets what, at what level, at what cost and how often, and what Archetypes and Experienced change.
 
 | Path | What it is |
 | --- | --- |
 | [`8.08/classes.json`](8.08/classes.json) | The 12 playable classes: equipment, garb, Look The Part, abilities by level, choices, spell lists, magic point rules, credits per level |
 | [`8.08/abilities.json`](8.08/abilities.json) | All 183 abilities: type, School, range, incantation, materials and rule text |
-| [`schema/v1/`](schema/v1/) | JSON Schema (2020-12) for both files. Every field is described there |
+| [`8.08/modifiers.json`](8.08/modifiers.json) | What each of the 28 Archetypes, and Experienced, changes: abilities, frequencies, costs, purchase bans and equipment |
+| [`schema/v1/`](schema/v1/) | JSON Schema (2020-12) for each file. Every field is described there |
 
 > **Permission:** the rules and this data belong to Amtgard International. Publishing them here does not license them for use in other
 > projects. See [`LICENSE`](../LICENSE).
@@ -27,10 +28,36 @@ A player of level *N* has 5 points from each level 1 to *N*, plus 1 at level *N*
 level or lower. So a list is affordable when, for every level *L*, the total cost of purchases at level *L* and above is no more than
 the points from level *L* and above.
 
+## Applying Archetypes and Experienced
+
+Each entry in `modifiers.json` has a list of `changes`. For most, find the listed `rows` the player has and apply the operation:
+
+| `op` | What to do |
+| --- | --- |
+| `lose` | Remove the rows |
+| `gain` | Add `grant` |
+| `look_the_part` | If the player has Look The Part, its ability becomes `grant` |
+| `replace` | Turn the rows into the ability in `with`, keeping their frequency |
+| `set` | Overwrite the fields in `values`. `charge` alone keeps the uses |
+| `multiply` | Multiply `uses` (and `carry.count`) or `cost` |
+| `forbid_purchase` | The rows may not be bought |
+| `equipment` | Change armor, shield or weapons. A forbidden weapon overrides `all-melee` |
+
+1. Take modifiers by `order`, and `changes` in the order listed.
+2. A change with `pick_rows` affects only the purchase the player names. That is Experienced: one Verbal each time it is bought.
+3. For martial classes, then apply `chargeable_spreads`: if one copy of an ability can be Charged, so can the others.
+4. Check magic points last, with the changed costs.
+5. `frequency.text` is as printed. Rewrite it from the other fields after changing them.
+
+`play_rules` is rule text that matters on the field but does not change the list, such as Combat Caster not needing an empty hand. Show
+it to the player.
+
+[`scripts/character.py`](../scripts/character.py) is a working example that uses only these files. It reports whether a build is legal and
+prints the final list.
+
 ## Not covered yet
 
-* **What Archetypes and Experienced change.** Their rule text is included, but not as data a program can apply (for example Warlock
-  doubling Death and Flame uses, or Priest making Heal free). Lists without them can be checked fully; lists with them cannot.
+* What buying an Equipment trait allows (one more Short weapon, a Small shield ...) is only in its rule text.
 * Peasant, Color and Monster, magic items, and weapon and armor construction rules.
 
 ## Decisions made where the book is unclear
@@ -38,7 +65,10 @@ the points from level *L* and above.
 * The book contradicts itself on two Scout abilities. The class page is used, and both are listed in `source_conflicts`: Evolution
   (class page 1st, ability header 4th) and Pinning Arrow (class page 4th, ability header 5th).
 * `all-melee` is left as printed instead of being expanded into weapon types.
-* `open_questions` are reviewer notes, not official rulings.
+* `unclear` in `modifiers.json` gives each Archetype wording that can be read more than one way, and the reading used: Battlemage, Experienced,
+  Infernal, Sniper and Warlock.
+* Nothing in the book limits a Magic User to one Archetype, so buying two is allowed if the points allow it. The result is the same in either order.
+* `open_questions` and `unclear` are reviewer notes, not official rulings.
 
 ## Versions
 
@@ -48,8 +78,12 @@ field raises the major number and gets a new `schema/v2/` folder. Row and abilit
 ## Rebuilding
 
 ```bash
-python3 scripts/build_data.py     # rebuild from rules/ and metadata/source/records/
-python3 scripts/data_check.py     # schemas, references, and every class row compared with its printed line (pip install jsonschema)
+python3 scripts/build_data.py       # rebuild from rules/ and metadata/source/
+python3 scripts/data_check.py       # schemas, references, every class row and modifier compared with the rule text (pip install jsonschema)
+python3 scripts/character_test.py   # characters worked out by hand, including the book's own examples
 ```
+
+The Archetype and Experienced changes are written by hand in [`metadata/source/modifiers.json`](../metadata/source/modifiers.json), in the
+book's notation, each citing its rule sentences. Update that file when their text changes; the check fails if a sentence is unused or a quote no longer matches.
 
 Do not edit the files in `8.08/` by hand.
